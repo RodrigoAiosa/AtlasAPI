@@ -13,3 +13,108 @@ data_hora_utc,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_http,r
 2026-12-10T19:19:28+00:00,20261210-191928-b652,candidata,toddmotto/public-apis,aztro,https://aztro.sameerkumar.website/,Social,No,404,link_quebrado,HTTP 404
 2026-12-10T19:19:28+00:00,20261210-191928-b652,candidata,toddmotto/public-apis,MetaWeather,https://www.metaweather.com/api/,Weather,No,,link_quebrado,ConnectionError
 2026-12-10T19:19:28+00:00,20261210-191928-b652,fim,,,,,,,concluida,0 APIs adicionadas; 9 com link quebrado; 0 adiadas; total do robô: 39
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,inicio,,,,,,,catalogo_carregado,6196 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,306 APIs na fonte; 166 sem chave; 44 ainda fora do catálogo
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,214 APIs na fonte; 117 sem chave; 46 ainda fora do catálogo
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,fonte,public-apis-dev/public-apis,,,,,,lida,2175 APIs na fonte; 831 sem chave; 0 ainda fora do catálogo
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 9 ainda fora do catálogo
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #10024,Inference,https://inference.net/models/,Machine Learning,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #10022,AI Model Retirement Registry,https://deadlinefix.com/ai-model-retirement#registry-json,Machine Learning,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #10021,CashbackHunter,https://cashbackhunter.com/open-data/,Shopping,No,403,recusada_status_403,acesso negado (pode ser bloqueio de robôs)
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #10018,AirportCodeCheck,https://airportcodecheck.com/airport-api,Transportation,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #10017,EDmedPrices,https://edmedprices.com/assistants,Health,No,429,recusada_status_429,limite de acessos
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #10016,BlockRazor,https://docs.blockrazor.io/transaction-submission/rpc,Blockchain,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #10008,InfraSignals,https://infrasignals.io,Business,No,200,adicionada,redireciona para https://infrasignals.io/
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #10002,WhatIsMyIPer,https://whatismyiper.com/api,Geocoding,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9994,POPS4 Filing Boards,https://www.pops4.com/boards/for-ai,Finance,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9992,Preço FIPE,https://precofipe.com/docs,Vehicle,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9988,Yajurveda,https://vedicscriptures.github.io/docs/yajurveda/,Books,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9978,Christmas Countdown,https://howmanydaysuntil.christmas/christmas-countdown-api/,Calendar,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9973,RegistryHound,https://registryhound.com/docs,Government,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9972,DEPLOY,https://registry.deploy.report/docs/v1,Open Data,No,429,recusada_status_429,limite de acessos
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9971,Nagent Agent Readiness,https://github.com/PWIN-Technologies-Pvt-Ltd/agent-readiness-scanner#rest-api,Development,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9962,Strong Tower Consulting Freight API,https://strongtoweronline.com/api,Transportation,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9958,QED,https://qedsquare.com/api,Science & Math,No,200,adicionada,redireciona para https://qedsquare.com/connect#api
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9957,Receipt Maker Company,https://www.receiptmakercompany.com/developers,Finance,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9951,openipdata,https://openipdata.org/api,Geocoding,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9946,b0ykot,https://hasanbkaylan.github.io/b0ykot.api/,Open Data,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9945,Kashmos,https://kashmos.com/api/,Science & Math,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9939,Suawave,https://suawave.com/docs/,Cryptocurrency,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9935,Jingbifen Sports Data,https://jingbifen.net/api,Sports & Fitness,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9928,Dark Radar,https://darkradar.com/docs/free-api,Security,No,200,adicionada,redireciona para https://docs.darkradar.com/docs/free-api/
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9926,Quadfile,https://www.quadfile.org/api,Open Data,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9922,Global Property Radar,https://github.com/zoftechnology/global-property-radar,Finance,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9921,AI Receptionists,https://aireceptionists.cc/data,Business,No,429,recusada_status_429,limite de acessos
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9915,DOAJ,https://doaj.org/api/v2/docs,Science & Math,No,200,adicionada,redireciona para https://doaj.org/api/v4/docs
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9914,Zenodo,https://developers.zenodo.org/,Science & Math,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9913,Ojo de Fuego,https://ojodefuego.com/api/publico/openapi.json,Jobs,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9912,BestPrintOnDemand,https://bestprintondemand.co/data,Shopping,No,429,recusada_status_429,limite de acessos
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9911,Brainy 48,https://48.brainy.ae/developers,Business,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9907,Cleave Protocol,https://cleave.fi/docs/api,Cryptocurrency,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9901,Encontra CEP,https://encontracep.com.br/desenvolvedores/,Geocoding,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9898,Job Repost Tracker,https://github.com/urbanodx/job-repost-tracker-data,Open Data,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9897,PulsAPI,https://www.pulsapi.com/developers,Development,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9895,Shelf,https://shlf.bid/api,Books,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9894,ZeeProxy,https://zeeproxy.com/api-docs,Development,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9882,EventPics QR,https://event.pics/qr,Development,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9881,Fidem,https://fidemcheck.com/for-agents.html,Shopping,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9878,OpenPlaceRules,https://openplacerules.org/developers/,Open Data,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9876,PLZ-Einwohner,https://retail-data-insights.de/tools/plz-einwohner,Open Data,No,200,adicionada,redireciona para https://retail-data-insights.de/tools/plz-einwohner/
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9875,EU C&I BESS Grid Compliance,https://eu-bess-grid-mcp.srchesterjohn.workers.dev/docs,Open Data,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-apis PR #9871,Ateliq,https://ateliq.co/docs/api/,Finance,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1108,oleg-x402-tools,https://x402.fored.id,Security,No,402,recusada_status_402,a página não respondeu 200
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1103,Agent Valley,https://agentvalley.dev/llms.txt,Games & Comics,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1091,EU Pay Transparency Directive Status,https://salarylens.app/open-data,Open Data,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1090,GTM Hackathons,https://gtmhackathons.com/docs,Events,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1088,vciy,https://vciy.com/mcp,Security,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1069,OnCrew,https://oncrew.ai/press,Open Data,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1063,GLPcompare,https://glpcompare.co/partners,Health,No,429,recusada_status_429,limite de acessos
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1058,GLP1Prices.co,https://glp1prices.co/developers,Health,No,429,recusada_status_429,limite de acessos
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1057,EU Pay Transparency Tracker,https://jobsdato.com/data/eu-pay-transparency-tracker,Open Data,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1049,InfraRabbit,https://infrarabbit.com/api,Development,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1042,Weeple Logistics,https://www.weeple.in/tools/api,Transportation,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1041,TypeMatchup,https://www.typematchup.org/openapi.json,Games & Comics,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1039,Near Fine,https://nearfine.com/docs/api,Books,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1036,AIVideoWatch,https://aivideowatch.com/api-docs,Machine Learning,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1032,Scaff Search,https://search.scaff.dev,Development,No,200,adicionada,redireciona para https://search.scaff.dev/
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1031,Profit & Loss Statement Calculator,https://profitandlossstatementtemplate.com/openapi.json,Business,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1031,SEO Audit Pricing Estimator,https://seoauditpricing.com/openapi.json,Business,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1031,SEO Package Price Calculator,https://seopackageprice.com/openapi.json,Business,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1031,Shot List Planner,https://shotlisttemplate.com/openapi.json,Business,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1030,AI Science Tracker,https://aisciencetracker.org/api/v1/,Science & Math,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1026,WageVitals,https://wagevitals.com/datasets/v1/openapi.json,Jobs,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1020,School Choice Compass,https://schoolchoicecompass.com/open-data/,Education,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1009,BrandShield,https://brand.shipbastion.com,Data Validation,No,200,adicionada,redireciona para https://shipbastion.com/?mode=brand
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1003,Can I Bet In?,https://canibetin.com/data/prices.json,Finance,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1001,MacroDial,https://macrodial.org/api/v1/ai/factors,Finance,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #1000,Free LLM API Hub,https://freellmapihub.com/api/,Machine Learning,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #992,MedCE Hub,https://api.medcehub.com/,Health,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #991,within,https://shopwithin.co/agents,Shopping,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #987,Prince George Pulse,https://princegeorgepulse.ca/developers/,Open Data,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #982,GMAT MX,https://api.gmat.mx/,Education,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #981,Tally,https://tallycatalog.com/docs,Finance,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #967,Some Systems Operational,https://somesystemsoperational.com/api,Development,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #958,Haya,https://haya.merrowa.com/api/index.html,Government,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #957,Jour Tempo,https://jourtempo.fr/api/#english,Environment,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #955,VIN MCP,https://mcp.vin/vin-decoder-api/,Vehicle,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #952,SpaceJobs.Now,https://spacejobs.now/openapi.json,Jobs,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #947,No Stairs Please,https://nostairsplease.com/mcp,Music,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #941,APY Ledger,https://apyledger.com/data,Finance,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #940,Natal Chart Lab,https://natalchartlab.com/astrology-api,Science & Math,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #918,Keukenprijs-index,https://keukeninbeeld.nl/keukenprijs-index,Open Data,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #914,ClockInToday,https://clockintoday.com/developers/,Jobs,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #909,XMRList,https://xmrlist.com/api,Cryptocurrency,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #906,PanelCompare,https://panelcompare.com/api-docs,Shopping,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #903,Datacircle,https://api.datacircle.dev/v1,Business,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #890,SneakerPicks,https://sneakerpicks.nl/data,Shopping,No,200,adicionada,
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,public-api-lists PR #888,FreeAPI Gateway,https://findfreeapi.com,Development,No,200,adicionada,redireciona para https://findfreeapi.com/en
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,toddmotto/public-apis,PlaceKitten,https://placekitten.com/,Animals,No,521,recusada_status_521,a página não respondeu 200
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,toddmotto/public-apis,Zoo Animals,https://zoo-animal-api.herokuapp.com/,Animals,No,404,recusada_status_404,página não existe
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,toddmotto/public-apis,AnonFiles,https://anonfiles.com/docs/api,Cloud Storage & File Sharing,No,,recusada_sem_resposta,ConnectionError
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,toddmotto/public-apis,BayFiles,https://bayfiles.com/docs/api,Cloud Storage & File Sharing,No,,recusada_sem_resposta,ConnectionError
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,toddmotto/public-apis,Age of Empires II,https://age-of-empires-2-api.herokuapp.com,Games & Comics,No,404,recusada_status_404,página não existe
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,toddmotto/public-apis,RPS 101,https://rps101.pythonanywhere.com/api,Games & Comics,No,404,recusada_status_404,página não existe
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,toddmotto/public-apis,Food Standards Agency,http://ratings.food.gov.uk/open-data/en-GB,Government,No,404,recusada_status_404,página não existe
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,toddmotto/public-apis,aztro,https://aztro.sameerkumar.website/,Social,No,404,recusada_status_404,página não existe
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,candidata,toddmotto/public-apis,MetaWeather,https://www.metaweather.com/api/,Weather,No,,recusada_sem_resposta,ConnectionError
+2026-12-10T19:30:06+00:00,20261210-193006-5aed,fim,,,,,,,concluida,82 APIs adicionadas (HTTP 200); 17 recusadas; 0 adiadas; 0 removidas na reconferência; total do robô: 121
