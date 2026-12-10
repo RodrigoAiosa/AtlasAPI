@@ -141,18 +141,21 @@ Algumas fontes não informam autenticação, HTTPS ou CORS; nesses cartões o ca
 
 ## Robô diário de APIs
 
-Todo dia às 06:17 (Brasília) o GitHub Actions roda o `robo/robo_apis.py` (workflow `.github/workflows/robo-apis.yml`):
+Todo dia às 06:17 (Brasília) o GitHub Actions roda o `robo/robo_apis.py` (workflow `.github/workflows/robo-apis.yml`). A regra é ter o máximo de APIs que funcionam:
 
-1. lê as fontes de `robo/fontes.json`: as propostas (pull requests) abertas no repositório public-apis, onde APIs novas são sugeridas todo dia, e outras listas no mesmo formato;
-2. fica só com as APIs **gratuitas e sem chave** (autenticação "No");
-3. descarta as que o catálogo já tem, com a mesma regra de duplicata do site;
-4. testa o link de cada uma (até 50 por dia; as demais ficam para o dia seguinte) e só aceita as que respondem **HTTP 200**. Isso garante que o link abre, não que a API funcione: o link costuma ser a documentação, e sites que bloqueiam robôs (403, 429) ficam de fora;
-5. grava as aprovadas em `dados/apis_robo.json`, que o catálogo lê como a primeira fonte extra;
-6. acrescenta tudo em `dados/robo_log.csv`: uma linha por fonte lida, uma por API testada (`adicionada`, `recusada_status_<código>`, `recusada_sem_resposta` ou `adiada_limite_diario`) e um resumo da execução.
+1. **Procura muito:** lê as fontes de `robo/fontes.json`, que são as propostas (pull requests) abertas nos repositórios public-apis e public-api-lists, onde APIs novas são sugeridas todo dia, e outras listas no mesmo formato.
+2. **Só gratuitas e sem chave:** fica com as APIs de autenticação "No" que o catálogo ainda não tem.
+3. **Testa como um navegador:** abre o link com cabeçalhos de navegador comum, porque muitos sites recusam quem se identifica como robô. Até 300 por dia; o resto fica para o dia seguinte.
+4. **Tenta de novo:** sem resposta, 429 ou erro 5xx ganham mais duas tentativas, depois de 5 e 20 segundos.
+5. **Só entra com HTTP 200.** Isso garante que o link abre, não que a API funcione: o link costuma ser a documentação. Uma API recusada volta a ser testada na execução seguinte, porque continua fora do catálogo.
+6. **Reconfere toda semana:** as APIs que o robô já adicionou são testadas de novo a cada 7 dias. Uma falha só deixa a API no catálogo e anota; duas seguidas tiram a API do catálogo.
+7. **Registra tudo** em `dados/robo_log.csv` e grava as APIs aprovadas em `dados/apis_robo.json`, que o catálogo lê como a primeira fonte extra.
 
-O robô faz o commit no próprio repositório, e a Vercel publica o site atualizado. Para rodar na hora, abra **Actions → Robô diário de APIs → Run workflow**; dá para mudar o limite do dia ali. Para incluir outra lista, acrescente um item em `robo/fontes.json`.
+O robô faz o commit no próprio repositório, e a Vercel publica o site atualizado. Para rodar na hora, abra **Actions → Robô diário de APIs → Run workflow**; dá para mudar o limite do dia ali. Para incluir outra lista ou outro repositório de propostas, acrescente um item em `robo/fontes.json`.
 
-Colunas do log: `data_hora_utc`, `execucao`, `etapa` (inicio, fonte, candidata, fim), `fonte`, `nome`, `url`, `categoria`, `autenticacao`, `status_http`, `resultado`, `detalhe`.
+Colunas do log: `data_hora_utc`, `execucao`, `etapa` (inicio, fonte, reconferencia, candidata, fim), `fonte`, `nome`, `url`, `categoria`, `autenticacao`, `status_http`, `resultado`, `detalhe`.
+
+Valores de `resultado`: `adicionada`; `recusada_status_<código>`; `recusada_sem_resposta`; `adiada_limite_diario`; na reconferência, `mantida`, `falhou_uma_vez` e `removida`.
 
 ## Estrutura do projeto
 

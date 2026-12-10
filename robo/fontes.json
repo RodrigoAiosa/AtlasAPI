@@ -1,8 +1,29 @@
 {
   "_comentario": "Fontes que o robô lê a cada execução. tipo 'lista': um README com tabelas | API | Description | Auth | ...; tipo 'propostas': os pull requests abertos de um repositório desse tipo de lista (APIs sugeridas e ainda não aceitas).",
   "fontes": [
-    {"nome": "Propostas abertas em public-apis/public-apis", "tipo": "propostas", "repositorio": "public-apis/public-apis", "max_propostas": 150},
-    {"nome": "public-apis-dev/public-apis", "tipo": "lista", "repositorio": "public-apis-dev/public-apis", "arquivo": "README.md"},
-    {"nome": "toddmotto/public-apis", "tipo": "lista", "repositorio": "toddmotto/public-apis", "arquivo": "README.md"}
+    {
+      "nome": "Propostas abertas em public-apis/public-apis",
+      "tipo": "propostas",
+      "repositorio": "public-apis/public-apis",
+      "max_propostas": 300
+    },
+    {
+      "nome": "Propostas abertas em public-api-lists/public-api-lists",
+      "tipo": "propostas",
+      "repositorio": "public-api-lists/public-api-lists",
+      "max_propostas": 200
+    },
+    {
+      "nome": "public-apis-dev/public-apis",
+      "tipo": "lista",
+      "repositorio": "public-apis-dev/public-apis",
+      "arquivo": "README.md"
+    },
+    {
+      "nome": "toddmotto/public-apis",
+      "tipo": "lista",
+      "repositorio": "toddmotto/public-apis",
+      "arquivo": "README.md"
+    }
   ]
 }

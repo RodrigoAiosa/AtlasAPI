@@ -9,7 +9,7 @@ on:
     inputs:
       limite:
         description: "Máximo de APIs novas nesta execução"
-        default: "50"
+        default: "300"
 
 permissions:
   contents: write
@@ -21,7 +21,7 @@ concurrency:
 jobs:
   robo:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - name: Baixar repositório
         uses: actions/checkout@v4
@@ -35,7 +35,7 @@ jobs:
         id: robo
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          LIMITE_DIARIO: ${{ github.event.inputs.limite || '50' }}
+          LIMITE_DIARIO: ${{ github.event.inputs.limite || '300' }}
         run: python robo/robo_apis.py
       - name: Salvar no repositório
         env:

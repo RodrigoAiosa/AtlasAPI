@@ -21,6 +21,7 @@ import json
 import os
 import re
 import sys
+import time
 import uuid
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -34,10 +35,22 @@ import catalog  # noqa: E402
 FONTES = RAIZ / "robo" / "fontes.json"
 DADOS = RAIZ / "dados" / "apis_robo.json"
 LOG = RAIZ / "dados" / "robo_log.csv"
-LIMITE_DIARIO = int(os.environ.get("LIMITE_DIARIO", "50"))
+LIMITE_DIARIO = int(os.environ.get("LIMITE_DIARIO", "300"))
+# Reconferência das APIs que o robô já adicionou: a cada N dias, e sai do catálogo
+# depois de FALHAS_PARA_REMOVER testes seguidos sem HTTP 200 (uma falha só pode ser passageira).
+DIAS_ENTRE_RECONFERENCIAS = 7
+FALHAS_PARA_REMOVER = 2
 CAMPOS_LOG = ["data_hora_utc", "execucao", "etapa", "fonte", "nome", "url", "categoria",
               "autenticacao", "status_http", "resultado", "detalhe"]
-NAVEGADOR = {"User-Agent": "Mozilla/5.0 (compatible; API-Atlas-Robo/1.0; +https://github.com/RodrigoAiosa/AtlasAPI)"}
+# Cabeçalhos de navegador comum: muitos sites respondem 403 a quem se identifica como robô.
+NAVEGADOR = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                  "Chrome/131.0 Safari/537.36",
+    "Accept": "text/html,application/json,application/xhtml+xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9,pt-BR;q=0.8",
+}
+# Falhas que costumam ser passageiras: vale tentar de novo antes de recusar.
+PASSAGEIRAS = {None, 408, 425, 429, 500, 502, 503, 504, 520, 521, 522, 523, 524}
 
 
 def ler_tabelas(conteudo: str) -> list[dict]:
@@ -127,7 +140,7 @@ def ler_propostas(fonte: dict) -> list[tuple[str, dict]]:
                 continue
             for item in tabela:
                 if item["url"] in novas:
-                    saida.append((f"public-apis PR #{pr['number']}", item))
+                    saida.append((f"{repo.split('/')[0]} PR #{pr['number']}", item))
     return saida
 
 
@@ -136,7 +149,17 @@ def gratuita_sem_chave(item: dict) -> bool:
 
 
 def testar(url: str) -> tuple[int | None, str]:
-    """Status HTTP do link e um resumo do resultado."""
+    """Status HTTP do link. Falha passageira ganha mais duas tentativas, com espera."""
+    status, detalhe = _uma_tentativa(url)
+    for espera in (5, 20):
+        if status not in PASSAGEIRAS:
+            break
+        time.sleep(espera)
+        status, detalhe = _uma_tentativa(url)
+    return status, detalhe
+
+
+def _uma_tentativa(url: str) -> tuple[int | None, str]:
     try:
         resposta = requests.get(url, headers=NAVEGADOR, timeout=12, allow_redirects=True, stream=True)
         resposta.close()
@@ -149,6 +172,37 @@ MOTIVOS = {
     401: "pede autenticação", 403: "acesso negado (pode ser bloqueio de robôs)", 404: "página não existe",
     405: "método não aceito", 410: "página removida", 429: "limite de acessos",
 }
+
+
+def reconferir(dados: list[dict], agora: dt.datetime, log) -> int | None:
+    """Testa de novo as APIs do robô conferidas há mais de DIAS_ENTRE_RECONFERENCIAS dias.
+
+    Mexe na lista `dados` e devolve quantas saíram, ou None se nenhuma foi testada.
+    """
+    limite = (agora - dt.timedelta(days=DIAS_ENTRE_RECONFERENCIAS)).date().isoformat()
+    vencidas = [api for api in dados if api.get("conferida_em", api.get("adicionada_em", "")) <= limite]
+    if not vencidas:
+        return None
+    with ThreadPoolExecutor(max_workers=10) as grupo:
+        resultados = list(grupo.map(lambda api: testar(api["url"]), vencidas))
+    removidas = 0
+    for api, (status, detalhe) in zip(vencidas, resultados):
+        api["conferida_em"] = agora.date().isoformat()
+        if status == 200:
+            api["falhas_seguidas"] = 0
+            log("reconferencia", "mantida", api.get("fonte_original", ""), api, 200)
+            continue
+        api["falhas_seguidas"] = int(api.get("falhas_seguidas", 0)) + 1
+        motivo = detalhe if status is None else MOTIVOS.get(status, "a página não respondeu 200")
+        if api["falhas_seguidas"] >= FALHAS_PARA_REMOVER:
+            dados.remove(api)
+            removidas += 1
+            log("reconferencia", "removida", api.get("fonte_original", ""), api, status or "",
+                f"{FALHAS_PARA_REMOVER} testes seguidos sem 200: {motivo}")
+        else:
+            log("reconferencia", "falhou_uma_vez", api.get("fonte_original", ""), api, status or "",
+                f"{motivo}; sai do catálogo se falhar de novo na próxima reconferência")
+    return removidas
 
 
 def ler_dados() -> list[dict]:
@@ -202,10 +256,12 @@ def main() -> int:
         resultados = list(grupo.map(lambda par: testar(par[1]["url"]), para_testar))
 
     dados = ler_dados()
+    removidas = reconferir(dados, agora, log)
     adicionadas = 0
     for (fonte, item), (status, detalhe) in zip(para_testar, resultados):
         if status == 200:
-            dados.append({**item, "fonte_original": fonte, "adicionada_em": agora.date().isoformat()})
+            dados.append({**item, "fonte_original": fonte, "adicionada_em": agora.date().isoformat(),
+                          "conferida_em": agora.date().isoformat(), "falhas_seguidas": 0})
             adicionadas += 1
             log("candidata", "adicionada", fonte, item, status, f"redireciona para {detalhe}"[:200] if detalhe else "")
         elif status is None:
@@ -213,11 +269,12 @@ def main() -> int:
         else:
             log("candidata", f"recusada_status_{status}", fonte, item, status, MOTIVOS.get(status, "a página não respondeu 200"))
 
-    if adicionadas:
+    if adicionadas or removidas is not None:
         DADOS.parent.mkdir(exist_ok=True)
         DADOS.write_text(json.dumps(dados, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     log("fim", "concluida", detalhe=f"{adicionadas} APIs adicionadas (HTTP 200); {len(para_testar) - adicionadas} recusadas; "
-                                     f"{max(len(candidatas) - LIMITE_DIARIO, 0)} adiadas; total do robô: {len(dados)}")
+                                     f"{max(len(candidatas) - LIMITE_DIARIO, 0)} adiadas; {removidas or 0} removidas na reconferência; "
+                                     f"total do robô: {len(dados)}")
 
     novo = not LOG.exists()
     LOG.parent.mkdir(exist_ok=True)
