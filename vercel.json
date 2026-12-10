@@ -3,8 +3,15 @@
   "framework": null,
   "buildCommand": "",
   "functions": {
-    "api/catalogo.py": { "maxDuration": 60 },
-    "api/busca.py": { "maxDuration": 20 },
-    "api/previa.py": { "maxDuration": 120 }
+    "api/catalogo.py": {
+      "maxDuration": 60,
+      "includeFiles": "dados/**"
+    },
+    "api/busca.py": {
+      "maxDuration": 20
+    },
+    "api/previa.py": {
+      "maxDuration": 120
+    }
   }
 }

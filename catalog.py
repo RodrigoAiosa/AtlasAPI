@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import json
 import re
+from pathlib import Path
 from urllib.parse import urlsplit
 
 import requests
@@ -33,6 +34,9 @@ def _readme(repo: str) -> tuple[str, str]:
 # "dedupe_host": False vale para listas de conjuntos de dados, em que vários
 # itens diferentes ficam no mesmo domínio.
 EXTRAS = (
+    # APIs gratuitas e sem chave que o robô diário (robo/robo_apis.py) já conferiu.
+    # Fica em primeiro para não ser cortada pelo limite de 10.000 APIs.
+    {"name": "Robô do API Atlas", "format": "robo", "path": "dados/apis_robo.json"},
     {
         "name": "marcelscruz/public-apis",
         "format": "json",
@@ -601,6 +605,22 @@ PARSERS = {
 }
 
 
+def parse_robo(content: str) -> list[dict]:
+    """Lê dados/apis_robo.json, gravado pelo robô diário."""
+    return [{coluna: str(item.get(coluna, "Unknown")) for coluna in COLUMNS if coluna != "source"}
+            for item in json.loads(content)]
+
+
+PARSERS["robo"] = parse_robo
+
+
+def _conteudo(source: dict) -> str:
+    if "path" in source:
+        caminho = Path(__file__).resolve().parent / source["path"]
+        return caminho.read_text(encoding="utf-8") if caminho.exists() else "[]"
+    return fetch(source["urls"])
+
+
 def load() -> tuple[list[dict], list[str]]:
     """Devolve as APIs e a lista de fontes extras que não puderam ser lidas."""
     primary = parse_readme(fetch(PRIMARY["urls"]))
@@ -610,12 +630,12 @@ def load() -> tuple[list[dict], list[str]]:
     failed: list[str] = []
     for source in EXTRAS:
         try:
-            content = fetch(source["urls"])
+            content = _conteudo(source)
             rows = PARSERS[source["format"]](content)
         except (CatalogError, ValueError, KeyError, AttributeError, IndexError):
             rows = []
         if rows:
             extras.append((source["name"], rows, source.get("dedupe_host", True)))
-        else:
+        elif "path" not in source:  # o arquivo do robô vazio não conta como falha
             failed.append(source["name"])
     return merge(primary, extras, PRIMARY["name"]), failed

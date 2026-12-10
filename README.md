@@ -139,6 +139,21 @@ Os diretórios APIs.guru e API Directory incluem APIs e especificações documen
 
 Algumas fontes não informam autenticação, HTTPS ou CORS; nesses cartões o campo aparece como "Não informado". Essas informações podem mudar e devem ser confirmadas na documentação de cada API.
 
+## Robô diário de APIs
+
+Todo dia às 06:17 (Brasília) o GitHub Actions roda o `robo/robo_apis.py` (workflow `.github/workflows/robo-apis.yml`):
+
+1. lê as fontes de `robo/fontes.json`: as propostas (pull requests) abertas no repositório public-apis, onde APIs novas são sugeridas todo dia, e outras listas no mesmo formato;
+2. fica só com as APIs **gratuitas e sem chave** (autenticação "No");
+3. descarta as que o catálogo já tem, com a mesma regra de duplicata do site;
+4. testa se o link de cada uma responde (até 50 por dia; as demais ficam para o dia seguinte);
+5. grava as aprovadas em `dados/apis_robo.json`, que o catálogo lê como a primeira fonte extra;
+6. acrescenta tudo em `dados/robo_log.csv`: uma linha por fonte lida, uma por API testada (adicionada, link quebrado ou adiada) e um resumo da execução.
+
+O robô faz o commit no próprio repositório, e a Vercel publica o site atualizado. Para rodar na hora, abra **Actions → Robô diário de APIs → Run workflow**; dá para mudar o limite do dia ali. Para incluir outra lista, acrescente um item em `robo/fontes.json`.
+
+Colunas do log: `data_hora_utc`, `execucao`, `etapa` (inicio, fonte, candidata, fim), `fonte`, `nome`, `url`, `categoria`, `autenticacao`, `status_http`, `resultado`, `detalhe`.
+
 ## Estrutura do projeto
 
 ```text
@@ -148,6 +163,8 @@ Algumas fontes não informam autenticação, HTTPS ou CORS; nesses cartões o ca
 ├── vercel.json         Configuração das funções da Vercel
 ├── pyproject.toml      Dependências das funções da Vercel
 ├── servidor_local.py   Roda o site no computador, como na Vercel
+├── robo/               Robô diário de APIs e a lista de fontes que ele lê
+├── dados/              APIs encontradas pelo robô e o log das execuções (.csv)
 ├── catalog.py          Leitura e união das fontes do catálogo
 ├── catalog_pt.json     Tradução de categorias e descrições para o português
 ├── catalog_en.json     Tradução para o inglês das descrições que vêm em português
