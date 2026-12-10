@@ -1,1 +1,309 @@
 data_hora_utc,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_http,resultado,detalhe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,inicio,,,,,,,catalogo_carregado,6280 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,306 APIs na fonte; 166 sem chave; 5 ainda fora do catálogo
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,214 APIs na fonte; 117 sem chave; 3 ainda fora do catálogo
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,fonte,public-apis-dev/public-apis,,,,,,lida,2175 APIs na fonte; 831 sem chave; 0 ainda fora do catálogo
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 9 ainda fora do catálogo
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,fonte,Wikidata (endereços de API),,,,,,lida,106095 APIs na fonte; 106095 sem chave ou sem autenticação informada; 2492 ainda fora do catálogo
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,várias,,,,,,adiada_limite_diario,2209 APIs passaram do limite de 300 por dia; voltam nas próximas execuções
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,public-apis PR #10021,CashbackHunter,https://cashbackhunter.com/open-data/,Shopping,No,403,recusada_status_403,acesso negado (pode ser bloqueio de robôs)
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,public-apis PR #10017,EDmedPrices,https://edmedprices.com/assistants,Health,No,429,recusada_status_429,limite de acessos
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,public-apis PR #9972,DEPLOY,https://registry.deploy.report/docs/v1,Open Data,No,429,recusada_status_429,limite de acessos
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,public-apis PR #9921,AI Receptionists,https://aireceptionists.cc/data,Business,No,429,recusada_status_429,limite de acessos
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,public-apis PR #9912,BestPrintOnDemand,https://bestprintondemand.co/data,Shopping,No,429,recusada_status_429,limite de acessos
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,public-api-lists PR #1063,GLPcompare,https://glpcompare.co/partners,Health,No,429,recusada_status_429,limite de acessos
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,public-api-lists PR #1058,GLP1Prices.co,https://glp1prices.co/developers,Health,No,429,recusada_status_429,limite de acessos
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,public-api-lists PR #884,BlockVectra Chain Catalog,https://api.blockvectra.com/v1/chains,Cryptocurrency,No,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,toddmotto/public-apis,PlaceKitten,https://placekitten.com/,Animals,No,521,recusada_status_521,a página não respondeu 200
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,toddmotto/public-apis,Zoo Animals,https://zoo-animal-api.herokuapp.com/,Animals,No,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,toddmotto/public-apis,AnonFiles,https://anonfiles.com/docs/api,Cloud Storage & File Sharing,No,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,toddmotto/public-apis,BayFiles,https://bayfiles.com/docs/api,Cloud Storage & File Sharing,No,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,toddmotto/public-apis,Age of Empires II,https://age-of-empires-2-api.herokuapp.com,Games & Comics,No,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,toddmotto/public-apis,RPS 101,https://rps101.pythonanywhere.com/api,Games & Comics,No,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,toddmotto/public-apis,Food Standards Agency,http://ratings.food.gov.uk/open-data/en-GB,Government,No,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,toddmotto/public-apis,aztro,https://aztro.sameerkumar.website/,Social,No,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,toddmotto/public-apis,MetaWeather,https://www.metaweather.com/api/,Weather,No,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q74343,Duquesne University,https://idp.duq.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q82486,Encyclopedia of Life,https://eol.org/api/reconciliation,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q83259,École Normale Supérieure,https://idp.ens.fr/idp/idp,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q110587,Royal Irish Academy,https://idp.ria.ie/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q112513,SOLEIL,https://idp.synchrotron-soleil.fr/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q113788,Kazan Federal University,https://shib.kpfu.ru/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q115376,West Virginia University,https://idp.wvu.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q122453,University of Stuttgart,https://idp.uni-stuttgart.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q124882,IT University of Copenhagen,https://wayf.itu.dk/saml2/idp/metadata.php,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q127990,Australian National University,https://idp2.anu.edu.au/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q129195,Technische Universität Ilmenau,https://idp.tu-ilmenau.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q130965,Fordham University,https://loginp.fordham.edu/idp/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q131262,University of Bologna,https://shib.unibo.it/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q131626,Smithsonian Institution,https://idp.si.edu/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q132140,Federal University of Minas Gerais,https://cafe.ufmg.br/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,SSLError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q132478,Oxford Brookes University,https://idp.brookes.ac.uk/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,SSLError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q137006,Guangxi Normal University,https://idp.gxnu.edu.cn/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q143451,University of Central Florida,https://idp-prod.cc.ucf.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q149990,University of Rochester,https://shib2.its.rochester.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q151510,Heidelberg University,https://idp.uni-heidelberg.de,Open Data,Unknown,200,adicionada,redireciona para https://idp.uni-heidelberg.de/idp/shibboleth
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q151991,European Southern Observatory,https://idp.eso.org/idp/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q152087,Humboldt-Universität zu Berlin,https://shib-idp.cms.hu-berlin.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q152171,University of Bonn,https://shibboleth.uni-bonn.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q152838,University of Göttingen,https://shibboleth-idp.uni-goettingen.de/uni/shibboleth,Open Data,Unknown,200,adicionada,redireciona para https://shibboleth-idp.uni-goettingen.de/simplesaml/module.php/landingpage/default.php
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q153006,Freie Universität Berlin,https://identity.fu-berlin.de/idp-fub,Open Data,Unknown,200,adicionada,redireciona para https://www.it.fu-berlin.de
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q153012,University of Potsdam,https://idp.uni-potsdam.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q153265,University of Cincinnati,https://login.uc.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q153978,University of Tübingen,https://idp.uni-tuebingen.de/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q154561,University of Jena,https://idp.uni-jena.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q154804,Leipzig University,https://aai.rz.uni-leipzig.de/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q155354,University of Marburg,https://weblogin.uni-marburg.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q156737,Kiel University,https://idp.rz.uni-kiel.de/idp/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q157575,University of Strasbourg,https://idp.unistra.fr/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q158158,TU Dresden,https://idp2.tu-dresden.de/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q159630,Chemnitz University of Technology,https://wtc.tu-chemnitz.de/shibboleth,Open Data,Unknown,200,adicionada,redireciona para https://wtc.tu-chemnitz.de/krb/saml2/idp/metadata.php
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q159895,University of Rostock,https://idp.uni-rostock.de/idp/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q160302,University of Edinburgh,https://idp.ed.ac.uk/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q161057,Fraunhofer Society,https://idp.fraunhofer.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q161562,California Institute of Technology,https://idp.caltech.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q161976,University of Würzburg,https://shibboleth-idp.uni-wuerzburg.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q161982,Johannes Gutenberg University Mainz,https://shib.uni-mainz.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q162684,Charité,https://dfnaai.charite.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q131438439,Botanic Garden and Botanical Museum Berlin,https://berlin.museum-digital.de/json/objects?&s=institution%253A66,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q163804,Städel Museum,https://sammlung.staedelmuseum.de/en/oai,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q165053,Anna University,https://idp.annauniv.edu/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,SSLError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q165528,University of Greifswald,https://idp.uni-greifswald.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q165980,University of Vienna,https://weblogin.univie.ac.at/shibboleth,Open Data,Unknown,403,recusada_status_403,acesso negado (pode ser bloqueio de robôs)
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q168003,University of Applied Sciences and Arts Western Switzerland,https://aai-logon.hes-so.ch/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q168000,American University,https://idp.american.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q168426,University of Münster,https://zividp.uni-muenster.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q170027,University of London,https://idp.london.ac.uk/shibboleth,Open Data,Unknown,200,adicionada,redireciona para https://idp.london.ac.uk/idp/shibboleth
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q170109,Berlin State Library,http://sru.k10plus.de/opac-de-1,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q170288,Université du Québec à Rimouski,http://adfs.uqar.ca/adfs/services/trust,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q171932,Klaipėda State College,https://login.kvk.lt/simplesaml/saml2/idp/metadata.php,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q172266,Biodiversity Heritage Library,https://www.biodiversitylibrary.org/api3?,Open Data,Unknown,200,adicionada,redireciona para https://www.biodiversitylibrary.org/api3
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q174335,French Civil Aviation University,https://idp.enac.fr/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q174570,London School of Economics and Political Science,https://lse.ac.uk/idp,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q178008,Royal College of Physicians of Ireland,https://idp.rcpi.ie/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q178200,Klaipėda University,https://fedi.ku.lt/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q178848,University of Notre Dame,https://login.nd.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q178959,CANARIE,https://idp.canarie.ca/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q178972,Sun Yat-sen University,https://idp.sysu.edu.cn/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q179640,Catholic Private University Linz,https://sso.ku-linz.at/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q180514,Victoria University,https://idpweb1.vu.edu.au/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q180865,University of Toronto,https://idpz.utorauth.utoronto.ca/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q181177,Cranfield University,https://shibboleth.cranfield.ac.uk/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q183170,University of Texas at San Antonio,https://sso.it.utsa.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q185246,Uppsala University,https://weblogin.uu.se/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q186285,University of Copenhagen,http://federation.ku.dk/adfs/services/trust,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q186844,German Union Catalogue of Serials,http://services.dnb.de/sru/zdb,Open Data,Unknown,200,adicionada,redireciona para https://services.dnb.de/sru/zdb
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q188370,Marquette University,https://idp.marquette.edu/idp,Open Data,Unknown,,recusada_sem_resposta,SSLError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q189022,Imperial College London,https://shibboleth.imperial.ac.uk/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q189441,Jagiellonian University,http://sts.uj.edu.pl/adfs/services/trust,Open Data,Unknown,503,recusada_status_503,a página não respondeu 200
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q189928,Berlin Central and Regional Library,https://digital.zlb.de/viewer/oai,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q190080,Carnegie Mellon University,https://login.cmu.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q190336,Minzu University of China,https://idp-lib.muc.edu.cn/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q190593,"OCLC, Inc.",https://worldcat.org,Open Data,Unknown,200,adicionada,redireciona para https://search.worldcat.org/
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q191426,Zeppelin University,https://idp.zu.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q191583,Royal Swedish Academy of Sciences,https://idp.kva.se/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q192775,University of Glasgow,https://idp.gla.ac.uk/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q193196,University College London,https://shib-idp.ucl.ac.uk/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q193510,University of Padua,https://shibidp.cca.unipd.it/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q195046,Worcester Polytechnic Institute,https://idp.wpi.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q195668,Queen Mary University of London,https://idp.shibboleth.qmul.ac.uk/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q197543,Zhejiang University,https://idp.zju.edu.cn/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q197720,University of Electro-Communications,https://shibboleth.cc.uec.ac.jp/idp/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q201492,McGill University,https://shibboleth.mcgill.ca/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q201603,Simon Fraser University,https://idp.sfu.ca/entity,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q202952,Hochschule Mittweida,https://login3.hs-mittweida.de/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q204181,University of Tartu,https://auth.ut.ee/idp/saml2/idp/metadata.php,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q206702,University of Zurich,https://aai-idp.uzh.ch/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q210081,Walters Art Museum,http://api.thewalters.org,Open Data,Unknown,200,adicionada,redireciona para https://api.thewalters.org/
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q212528,University of Texas at Tyler,https://idp.uttyler.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q213322,Victoria and Albert Museum,https://api.vam.ac.uk/v2/objects/search,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q214195,Italian National Institute of Statistics,https://id.istat.it/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q214341,University of Amsterdam,https://secure.uva.nl/cas,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q216273,University of St Andrews,https://idp.st-andrews.ac.uk/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q217439,University of Hawaiʻi System,https://idp.hawaii.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q218506,Lund University,https://idpv3.lu.se/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q219555,New York Public Library,http://api.repo.nypl.org/api/v1/,Open Data,Unknown,200,adicionada,redireciona para https://api.repo.nypl.org:443/api/v1/
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q219564,Karolinska Institutet,https://login.ki.se/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q220144,"SOAS, University of London",https://idp.soas.ac.uk/entity,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q221645,Stockholm University,https://idp.it.su.se/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q221653,Utrecht University,https://namidp.services.uu.nl/nidp/saml2/metadata,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q222450,Zurich University of the Arts,https://aai-logon.zhdk.ch/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q225690,Sur University College,http://adfs.suc.edu.om/adfs/services/trust,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q228640,Zuiderzeemuseum,https://opendata.picturae.com/organization/rce_zzm,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q230899,University of Manchester,https://shib.manchester.ac.uk/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q235034,University of Pittsburgh,https://passport.pitt.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q245247,King's College London,https://kclidp.kcl.ac.uk/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q253439,Royal Netherlands Academy of Arts and Sciences,https://bureau.idp.knaw.nl/simplesaml/saml2/idp/metadata.php,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q254204,Nankai University,https://idp.nankai.edu.cn/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q255285,Pázmány Péter Catholic University,https://idp.ppke.hu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q256507,Bavarian State Library,https://api.digitale-sammlungen.de/iiif/presentation/v2/,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q257655,China Agricultural University,https://idp-lib.cau.edu.cn/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q258464,"Trinity College, Dublin",https://idp.tcd.ie/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q262760,École polytechnique fédérale de Lausanne,https://idp.epfl.ch/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q263655,Newgrounds,https://newgrounds.io,Open Data,Unknown,200,adicionada,redireciona para https://newgrounds.io/
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q265688,c-base,https://www.c-base.org/status.json,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q268411,"Royal Veterinary College, University of London",https://idp.rvc.ac.uk/oala/metadata,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q269192,London Library,https://idp4.londonlibrary.co.uk/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q270272,The Rockefeller University,https://rushib.rockefeller.edu/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q270532,University of Aberdeen,https://shibserv.abdn.ac.uk/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q273263,RWTH Aachen University,https://oauth.campus.rwth-aachen.de/OAuth2Waitress/oauth2.svc,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q273454,École Centrale de Marseille,https://auth.centrale-marseille.fr/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q273461,École Centrale de Lille,https://idp.centralelille.fr/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,SSLError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q273518,School for Advanced Studies in the Social Sciences,https://idp.ehess.fr/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q273523,École Nationale des Ponts et Chaussées,https://rigal.enpc.fr/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q273527,HEC Montréal,https://cas.hec.ca/idp/metadata,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q273564,École nationale d'ingénieurs de Brest,https://idp.enib.fr/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q273570,École des chartes,https://shibboleth03.chartes.psl.eu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q273600,École nationale vétérinaire d'Alfort,https://idp.vet-alfort.fr/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q273604,École normale supérieure Paris-Saclay,https://idp.ens-paris-saclay.fr/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q273619,Polytechnic School of Montreal,https://shibboleth2.polymtl.ca/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q274486,Waseda University,https://iaidp.ia.waseda.jp/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q278044,Vienna University of Economics and Business,https://idp.wu.ac.at/idp/shibboleth,Open Data,Unknown,500,recusada_status_500,a página não respondeu 200
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q280183,Upper Alsace University,https://idp.uha.fr/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q280413,National Center for Scientific Research,https://janus.cnrs.fr/idp,Open Data,Unknown,200,adicionada,redireciona para https://janus.cnrs.fr/idp/
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q280824,Eindhoven University of Technology,http://sts.tue.nl/adfs/services/trust,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q282885,Kochi University of Technology,https://idp.kochi-tech.ac.jp/idp/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q284777,Western Washington University,https://sidp.wwu.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q284992,Darmstadt University of Applied Sciences,https://sso.h-da.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q286216,Leeds College of Music,https://lcmshibboleth.lcm.ac.uk/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q287072,University of Burgundy Europe,https://shibboleth.u-bourgogne.fr/idp/shibboleth,Open Data,Unknown,200,adicionada,redireciona para https://www.ube.fr/en/home/
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q288006,Université TÉLUQ,https://sso.teluq.ca/cas/idp,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q289348,London South Bank University,https://shibboleth.lsbu.ac.uk/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q292969,yr.no,https://developer.yr.no,Open Data,Unknown,200,adicionada,redireciona para https://developer.yr.no/
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q299015,Austrian Academy of Sciences,https://weblogin.oeaw.ac.at/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q300980,Aalto University,https://idp.aalto.fi/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q304872,University of Perpignan,https://federation2.univ-perp.fr/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q304985,Royal College of Music,https://idp.rcm.ac.uk/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q309388,Natural History Museum,http://data.nhm.ac.uk/about/download,Open Data,Unknown,403,recusada_status_403,acesso negado (pode ser bloqueio de robôs)
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q309948,Ruhr University Bochum,https://aai.ruhr-uni-bochum.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q309988,Karlsruhe Institute of Technology,https://idp.scc.kit.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q310695,Technical University of Darmstadt,https://idp.hrz.tu-darmstadt.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q311801,DESY,https://idp.desy.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q312578,University of Music and Theatre Leipzig,https://shib03.hmt-leipzig.de/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q314305,Witten/Herdecke University,https://idp.uni-wh.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q314578,Helmholtz-Zentrum Berlin,https://idp.helmholtz-berlin.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q315175,Academy of Fine Arts Leipzig,https://idp.hgb-leipzig.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q315229,German Sport University Cologne,https://sso.dshs-koeln.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q317070,University of Mannheim,https://idp.uni-mannheim.de/idp/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q317087,University of Lübeck,https://idp.uni-luebeck.de/idp/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q319078,University of Melbourne,https://idp.unimelb.edu.au/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q319333,University of Hildesheim,https://shib-idp.uni-hildesheim.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q319761,Aberystwyth University,https://shibboleth.aber.ac.uk/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q321369,Mannheim Technical University of Applied Sciences,https://login.hs-mannheim.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q323270,"Saxon State and University Library, Dresden",https://login.slub-dresden.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q323945,GEOMAR Helmholtz Centre for Ocean Research Kiel,https://idp.geomar.de/idp/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q326276,Wellcome Trust,https://idp.wellcome.ac.uk/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q326342,Concordia University,https://idpv3.concordia.ca/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q327693,Heilbronn University of Applied Sciences,https://idp.hs-heilbronn.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q328274,Flensburg University of Applied Sciences,https://idp.hs-flensburg.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q332498,Brigham Young University,https://shib.byu.edu/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q333886,Georgetown University,https://shibb-idp.georgetown.edu/idp/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q335841,University of Corsica Pasquale Paoli,https://shibboleth.univ-corse.fr/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q337641,Fermilab,https://idp.fnal.gov/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q348402,Adam Mickiewicz University in Poznań,https://sso.amu.edu.pl/simplesaml/saml2/idp/metadata.php,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q349055,Wayne State University,https://academica.aws.wayne.edu/saml2/trust,Open Data,Unknown,500,recusada_status_500,a página não respondeu 200
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q351857,Paul Scherrer Institute,https://aai-logon.psi.ch/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q354333,Silesian University in Opava,https://idp-cro.slu.cz/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q368643,University of Coimbra,https://idp.uc.pt/idp/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q369839,University of Szeged,https://idp.u-szeged.hu/simplesaml/saml2/idp/metadata.php,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q371467,Scopus,https://api.elsevier.com/content/search/scopus,Open Data,Unknown,401,recusada_status_401,pede autenticação
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q371522,University of Gothenburg,https://idp3.it.gu.se/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q372608,University of Basel,https://aai-logon.unibas.ch/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q375606,"Birkbeck, University of London",https://idp.bbk.ac.uk/openathens,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q378134,UCLouvain,https://idp.uclouvain.be/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q379124,Trinity Laban Conservatoire of Music and Dance,https://oala.trinitylaban.ac.uk/oala/metadata,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q389852,Vilnius Gediminas Technical University,https://sso.vgtu.lt/saml2/idp/metadata.php,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q390287,Eötvös Loránd University,https://idp.elte.hu/auth/saml2/idp/metadata.php,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q390375,National Library of New Zealand,https://natlib.govt.nz/about-us/open-data/digitalnz-api,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q391028,University of British Columbia,https://authentication.ubc.ca,Open Data,Unknown,200,adicionada,redireciona para https://authentication.ubc.ca/
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q391083,Pasteur Institute,https://idp.pasteur.fr/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q391150,Henan University,https://idp.henu.edu.cn/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q391945,Škoda Auto University,https://idp.savs.cz/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q392667,Universidade Wake Forest,https://webauth.wfunet.wfu.edu/saml/saml2/idp/metadata.php,Open Data,Unknown,403,recusada_status_403,acesso negado (pode ser bloqueio de robôs)
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q392904,Polytechnic University of Milan,https://shibidp.polimi.it/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q414221,Academy of Performing Arts,https://idp.amu.cz/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q420747,National Library of Finland,https://data.nationallibrary.fi/,Open Data,Unknown,403,recusada_status_403,acesso negado (pode ser bloqueio de robôs)
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q427553,Oregon Institute of Technology,http://sso.oit.edu/adfs/services/trust,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q429561,Wichita State University,https://shib.wichita.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q429863,Florida Atlantic University,https://sso.fau.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q432637,George Washington University,https://singlesignon.gwu.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q447354,Clausthal University of Technology,https://idp.tu-clausthal.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q447953,University of Wuppertal,https://idp.uni-wuppertal.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q448403,Buckinghamshire New University,https://idp.bucks.ac.uk/entity,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q448807,National Film and Television School,https://idp.nfts.co.uk/openathens,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q455354,German Maritime Museum,https://idp.dsm.museum/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q461340,"Paris Observatory, PSL University",https://shibboleth3.obspm.fr/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q461551,Anton Bruckner University,https://login.bruckneruni.at/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q462723,University of Defence,https://idp.unob.cz/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q464443,Berlin School of Economics and Law,https://identity.hwr-berlin.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q466455,Bern University of Applied Sciences,https://aai-logon.bfh.ch/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q469482,American University of Beirut,https://idp.aub.edu.lb/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q470963,Fuzhou University,https://idp.fzu.edu.cn/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q471732,Swiss National Science Foundation,https://aai-login.snf.ch/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q472316,University of Nottingham,https://idp.nottingham.ac.uk/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q474563,Teylers Museum,https://data.axiell.com/Q474563/dataset,Open Data,Unknown,200,adicionada,redireciona para https://www.ldmax.nl/organisaties/Q110271758
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q475504,Artois University,https://idp.univ-artois.fr/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q478050,National Endowment for the Humanities,https://securegrants.neh.gov/publicquery/main.aspx,Open Data,Unknown,200,adicionada,redireciona para https://appstatus.neh.gov/ErrorPage.htm?aspxerrorpath=/publicquery/main.aspx
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q484108,Ulsan National Institute of Science and Technology,https://kafe.unist.ac.kr/idp/simplesamlphp,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q487556,University of Sydney,https://federation.sydney.edu.au/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q492318,University of Alabama,https://idp.ua.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q492467,University of Auckland,http://iam.auckland.ac.nz/idp,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q494335,Tours University,https://idp.univ-tours.fr/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q495015,Fudan University,https://idpfudan.fudan.edu.cn/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q496327,Hornbostel–Sachs,https://term.museum-digital.de/hornbostel/reconciliation/tag?lang=de,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q498407,University of Latvia,https://lu-idp.lu.lv,Open Data,Unknown,403,recusada_status_403,acesso negado (pode ser bloqueio de robôs)
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q498526,San José State University,https://idp01.sjsu.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q500632,Marine Biological Laboratory,https://idp.mbl.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q500692,University of Bremen,https://idp.uni-bremen.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q501758,University of Florida,https://login.ufl.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q501841,University of Turku,https://sso.utu.fi/sso-idp,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q503424,University of Leeds,https://passport01.leeds.ac.uk/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q503473,University of Geneva,https://idp.unige.ch/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q504723,University of Siegen,https://login.uni-siegen.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q506436,University of Flensburg,https://idp.uni-flensburg.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q516346,Royal Netherlands Meteorological Institute,http://fs.knmi.nl/adfs/services/trust,Open Data,Unknown,503,recusada_status_503,a página não respondeu 200
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q519427,University of Denver,https://my.du.edu/idp,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q519826,Lawrence Livermore National Laboratory,https://eidp.llnl.gov,Open Data,Unknown,403,recusada_status_403,acesso negado (pode ser bloqueio de robôs)
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q521036,Institut national des sciences appliquées de Strasbourg,https://antimoine.insa-strasbourg.fr/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q522187,Savonia University of Applied Sciences,https://idp.savonia.fi/idp/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q524289,Conservatoire national des Arts et Métiers,https://fedcnam.cnam.fr/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q525169,Shanghai Jiao Tong University,https://jaccount.sjtu.edu.cn/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q529572,Furtwangen University,https://idp2.hs-furtwangen.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q530991,Helmut Schmidt University,https://idp.ub.hsu-hh.de/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q531285,University of Newcastle,https://idp.newcastle.edu.au/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q536163,Hochschule für Musik Franz Liszt Weimar,https://shibbo.hfm-weimar.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q537526,Dalarna University,https://login.du.se/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q540672,Auburn University,https://webauth.auburn.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q540751,Anglia Ruskin University,https://idp.anglia.ac.uk/openathens,Open Data,Unknown,,recusada_sem_resposta,SSLError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q541548,University of Neuchâtel,https://aai-login.unine.ch/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q542656,Italian National Institute for Astrophysics,https://idem.ced.inaf.it/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,SSLError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q545540,Anhui University,https://idp.ahu.edu.cn/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q546976,University of Surrey,https://oala.surrey.ac.uk/oala/metadata,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q547867,National and Kapodistrian University of Athens,https://idp.uoa.gr/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q554425,FH Münster,https://idp.fh-muenster.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q556098,Pace University,https://shibboleth.pace.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q565400,Max Planck Institute for Informatics,https://idp.mpi-inf.mpg.de/mpii-idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q568554,University of Caen Normandy,https://idp3.unicaen.fr/idp/shibboleth,Open Data,Unknown,200,adicionada,redireciona para https://www.unicaen.fr/
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q571293,Sorbonne Nouvelle-Paris 3,https://idp.univ-paris3.fr/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,SSLError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q572968,University of Pau and Pays de l'Adour,https://idp.univ-pau.fr/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q573954,University of Limerick,https://idp.ul.ie/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q573975,Bauhaus-Universität Weimar,https://shibbo.scc.uni-weimar.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q574571,University of Regensburg,https://shibboleth-idp.uni-regensburg.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q578326,University of Jyväskylä,https://login.jyu.fi/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q579611,Haverford College,https://idp.haverford.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q585777,Brookhaven National Laboratory,https://idp.bnl.gov/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q586904,Federal University of Rio de Janeiro,https://shibboleth.ufrj.br/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q587503,Seijo University,https://asura.seijo.ac.jp/idp/shibboleth,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q593321,University of Genoa,https://unigepass.unige.it/idp,Open Data,Unknown,404,recusada_status_404,página não existe
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q593556,University of the Aegean,https://idp.aegean.gr/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q597236,Washington State University,https://shibidp.wsu.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q597758,University of Oldenburg,https://idp.uni-oldenburg.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q600634,Pontifícia Universidade Católica do Rio Grande do Sul,https://shibboleth01.pucrs.br/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q603686,Hong Kong Baptist University,https://buidp01.hkbu.edu.hk/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q604470,Shandong University,https://idp.sdu.edu.cn/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q604487,Tallinn University of Technology,https://idp.ttu.ee/simplesaml/saml2/idp/metadata.php,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q606815,University of Pannonia,https://idp.uni-pannon.hu/simplesaml/saml2/idp/metadata.php,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q611723,Toronto Metropolitan University,https://idp.ccs.ryerson.ca/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q614203,Anhui Normal University,https://idp.ahnu.edu.cn/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,candidata,Wikidata Q616905,University of Augsburg,https://idp.rz.uni-augsburg.de/simplesaml/saml2/idp/metadata.php,Open Data,Unknown,200,adicionada,
+2026-12-10T20:11:26+00:00,20261210-201126-42cb,fim,,,,,,,concluida,173 APIs adicionadas (HTTP 200); 127 recusadas; 2209 adiadas; 0 removidas na reconferência; total do robô: 294
