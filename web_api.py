@@ -11,6 +11,7 @@ import datetime as dt
 import json
 from concurrent.futures import ThreadPoolExecutor
 from http.server import BaseHTTPRequestHandler
+from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 
@@ -257,7 +258,8 @@ def script(dados: dict, idioma: str) -> dict:
 
 def _ler_fonte(fonte: dict) -> list[dict]:
     try:
-        return catalog.PARSERS[fonte["format"]](catalog.fetch(fonte["urls"]))
+        # _conteudo lê da internet ou, para o arquivo do robô, do próprio repositório.
+        return catalog.PARSERS[fonte["format"]](catalog._conteudo(fonte))
     except (catalog.CatalogError, ValueError, KeyError, AttributeError, IndexError):
         return []
 
@@ -314,7 +316,16 @@ def catalogo(idioma: str) -> dict:
             registro["s"] = codigo
         apis.append(registro)
     aviso = i18n.t("sources_partial", sources=", ".join(falhas)) if falhas else ""
-    return {"apis": apis, "aviso": aviso}
+    return {"apis": apis, "aviso": aviso, "atualizacao": _ultima_atualizacao()}
+
+
+def _ultima_atualizacao() -> dict:
+    """Data e hora da última execução do robô diário (dados/ultima_atualizacao.json)."""
+    try:
+        caminho = Path(__file__).resolve().parent / "dados" / "ultima_atualizacao.json"
+        return json.loads(caminho.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
 
 
 # ---------- HTTP ----------

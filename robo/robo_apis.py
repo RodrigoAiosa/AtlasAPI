@@ -35,6 +35,7 @@ import catalog  # noqa: E402
 FONTES = RAIZ / "robo" / "fontes.json"
 DADOS = RAIZ / "dados" / "apis_robo.json"
 LOG = RAIZ / "dados" / "robo_log.csv"
+ULTIMA = RAIZ / "dados" / "ultima_atualizacao.json"
 LIMITE_DIARIO = int(os.environ.get("LIMITE_DIARIO", "300"))
 # Reconferência das APIs que o robô já adicionou: a cada N dias, e sai do catálogo
 # depois de FALHAS_PARA_REMOVER testes seguidos sem HTTP 200 (uma falha só pode ser passageira).
@@ -283,6 +284,12 @@ def main() -> int:
         if novo:
             escritor.writeheader()
         escritor.writerows(registro)
+
+    # Data e hora da execução, mostradas no topo do site.
+    ULTIMA.write_text(json.dumps({
+        "data_hora_utc": agora.isoformat(), "adicionadas": adicionadas, "removidas": removidas or 0,
+        "total_robo": len(dados),
+    }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     print(registro[-1]["detalhe"])
     saida = os.environ.get("GITHUB_OUTPUT")

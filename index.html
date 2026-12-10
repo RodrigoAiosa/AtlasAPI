@@ -68,6 +68,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .stat strong { font-size: clamp(2rem, 4.5vw, 2.75rem); line-height: 1; letter-spacing: -.04em; font-weight: 800; color: var(--purple); font-variant-numeric: tabular-nums; }
 .stat span { color: var(--muted); font-size: .74rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 .stat-div { width: 1px; height: 2.6rem; background: #e1e4ec; }
+.atualizado { margin: .9rem 0 0; color: var(--faint); font-size: .8rem; display: inline-flex; align-items: center; gap: .45rem; }
+.atualizado i { width: 7px; height: 7px; border-radius: 50%; background: #2fb67c; display: inline-block; }
+body.compacto .hero p.atualizado:not([hidden]) { display: inline-flex; margin-top: .3rem; font-size: .72rem; }
 .skeleton { display: inline-block; width: 90px; height: 2.4rem; border-radius: 8px; background: linear-gradient(90deg, #eef0f5, #f6f7fa, #eef0f5); background-size: 200% 100%; animation: shimmer 1.2s infinite; }
 @keyframes shimmer { to { background-position: -200% 0; } }
 
@@ -309,6 +312,7 @@ footer nav a:hover { color: var(--purple); }
     <h1><span data-t="hero_l1" style="color:inherit"></span><br><span data-t="hero_l2"></span></h1>
     <p data-t="hero_sub"></p>
     <div class="stats" id="stats"><span class="skeleton"></span><div class="stat-div"></div><span class="skeleton" style="width:60px"></span></div>
+    <p class="atualizado" id="atualizado" hidden></p>
   </header>
 
   <nav class="tabs" role="tablist">
@@ -539,7 +543,7 @@ async function carregarCatalogo() {
   try {
     const { dados } = await api(`/api/catalogo?lang=${pedidoLang}`);
     if (pedidoLang !== S.lang) return;
-    S.apis = dados.apis || []; S.catErro = dados.erro ? dados : null;
+    S.apis = dados.apis || []; S.catErro = dados.erro ? dados : null; S.atualizacao = dados.atualizacao || {};
     S.indice = S.apis.map(a => fold([a.n, a.d, a.d0, a.c, a.c0, a.a, a.h, a.o].join(" ")));
     $("#catAviso").innerHTML = dados.aviso ? `<p class="note">${esc(dados.aviso)}</p>` : "";
   } catch (erro) {
@@ -549,7 +553,21 @@ async function carregarCatalogo() {
   desenharCatalogo();
 }
 
+function desenharAtualizacao() {
+  const el = $("#atualizado"), info = S.atualizacao || {};
+  const quando = info.data_hora_utc ? new Date(info.data_hora_utc) : null;
+  if (!quando || isNaN(quando)) { el.hidden = true; return; }
+  // Data e hora no fuso e no formato do visitante.
+  const data = new Intl.DateTimeFormat(S.lang === "pt" ? "pt-BR" : "en-US", { dateStyle: "short", timeStyle: "short" }).format(quando);
+  const n = Number(info.adicionadas || 0);
+  const novas = n ? ` · ${n === 1 ? t("updated_new_one") : t("updated_new", { n: num(n) })}` : "";
+  el.innerHTML = `<i aria-hidden="true"></i>${esc(t("updated_at", { date: data }) + novas)}`;
+  el.title = quando.toISOString();
+  el.hidden = false;
+}
+
 function desenharStats() {
+  desenharAtualizacao();
   if (!S.apis || !S.apis.length) { $("#stats").innerHTML = ""; return; }
   const cats = new Set(S.apis.map(a => a.c)).size;
   $("#stats").innerHTML = `<div class="stat"><strong>${num(S.apis.length)}</strong><span>${esc(t("stat_apis"))}</span></div>
