@@ -148,6 +148,46 @@ def ler_propostas(fonte: dict) -> list[tuple[str, dict]]:
     return saida
 
 
+# Wikidata: itens com a propriedade "endereço da API" (P6269), sem data de encerramento (P576).
+CONSULTA_WIKIDATA = """
+SELECT ?item ?itemLabel ?itemDescription ?endpoint WHERE {
+  ?item wdt:P6269 ?endpoint .
+  FILTER(STRSTARTS(STR(?endpoint), "http"))
+  FILTER NOT EXISTS { ?item wdt:P576 [] }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,pt,es,fr,de". }
+}
+"""
+
+
+def ler_wikidata(fonte: dict) -> list[tuple[str, dict]]:
+    """APIs cadastradas no Wikidata. A autenticação não é informada lá: fica "Unknown"."""
+    resposta = requests.get(
+        "https://query.wikidata.org/sparql", params={"query": CONSULTA_WIKIDATA, "format": "json"},
+        # A política do Wikidata pede um User-Agent que identifique o robô e um contato.
+        headers={"User-Agent": "API-Atlas-Robo/1.0 (https://github.com/RodrigoAiosa/AtlasAPI)",
+                 "Accept": "application/sparql-results+json"},
+        timeout=120,
+    )
+    resposta.raise_for_status()
+    ignorar = re.compile(fonte.get("ignorar_urls", r"/api\.php$"), re.I)
+    saida, vistos = [], set()
+    for linha in resposta.json()["results"]["bindings"]:
+        url = linha["endpoint"]["value"].strip()
+        nome = linha.get("itemLabel", {}).get("value", "").strip()
+        item_id = linha["item"]["value"].rsplit("/", 1)[-1]
+        # Sem rótulo, o serviço devolve o próprio código (Q123): não serve como nome.
+        if not nome or re.fullmatch(r"Q\d+", nome) or ignorar.search(url) or url in vistos:
+            continue
+        vistos.add(url)
+        descricao = linha.get("itemDescription", {}).get("value", "")
+        saida.append((f"Wikidata {item_id}", {
+            "name": nome, "description": descricao[:300], "auth": "Unknown",
+            "https": "Yes" if url.startswith("https") else "No", "cors": "Unknown",
+            "url": url, "category": fonte.get("categoria", "Open Data"),
+        }))
+    return saida
+
+
 def gratuita_sem_chave(item: dict) -> bool:
     return item["auth"].strip().casefold() in {"no", "none", "não", "nao"}
 
@@ -235,26 +275,35 @@ def main() -> int:
 
     candidatas: list[tuple[str, dict]] = []
     for fonte in json.loads(FONTES.read_text(encoding="utf-8"))["fontes"]:
-        leitor = ler_propostas if fonte.get("tipo") == "propostas" else ler_lista
+        leitor = {"propostas": ler_propostas, "wikidata": ler_wikidata}.get(fonte.get("tipo"), ler_lista)
         try:
             itens = leitor(fonte)
         except (catalog.CatalogError, requests.RequestException, ValueError, KeyError) as erro:
             detalhe = getattr(erro, "detail", "") or f"{type(erro).__name__}: {erro}"
             log("fonte", "fonte_indisponivel", fonte["nome"], detalhe=detalhe[:200])
             continue
-        livres = [(origem, i) for origem, i in itens if gratuita_sem_chave(i)]
+        # Fontes que não informam a autenticação (Wikidata) entram pelo teste do link.
+        aceita_sem_info = bool(fonte.get("aceita_autenticacao_nao_informada"))
+        livres = [(origem, i) for origem, i in itens
+                  if gratuita_sem_chave(i) or (aceita_sem_info and i["auth"] == "Unknown")]
         # merge() devolve o catálogo mais o que for novo; o que vem depois de `atuais` é novidade.
         origem_por_url = {catalog._url_key(i["url"]): origem for origem, i in livres}
         novas = catalog.merge(atuais + [c for _, c in candidatas], [(fonte["nome"], [i for _, i in livres], True)])
         novas = novas[len(atuais) + len(candidatas):]
         log("fonte", "lida", fonte["nome"],
-            detalhe=f"{len(itens)} APIs na fonte; {len(livres)} sem chave; {len(novas)} ainda fora do catálogo")
+            detalhe=f"{len(itens)} APIs na fonte; {len(livres)} sem chave" + (" ou sem autenticação informada" if aceita_sem_info else "") + f"; {len(novas)} ainda fora do catálogo")
         candidatas += [(origem_por_url.get(catalog._url_key(n["url"]), fonte["nome"]),
                         {k: n[k] for k in catalog.COLUMNS if k != "source"}) for n in novas]
 
     para_testar = candidatas[:LIMITE_DIARIO]
-    for fonte, item in candidatas[LIMITE_DIARIO:]:
-        log("candidata", "adiada_limite_diario", fonte, item, detalhe=f"limite de {LIMITE_DIARIO} por dia; volta na próxima execução")
+    adiadas = candidatas[LIMITE_DIARIO:]
+    if len(adiadas) <= 50:
+        for fonte, item in adiadas:
+            log("candidata", "adiada_limite_diario", fonte, item, detalhe=f"limite de {LIMITE_DIARIO} por dia; volta na próxima execução")
+    else:
+        # Muitas adiadas (Wikidata): uma linha de resumo em vez de milhares.
+        log("candidata", "adiada_limite_diario", "várias",
+            detalhe=f"{len(adiadas)} APIs passaram do limite de {LIMITE_DIARIO} por dia; voltam nas próximas execuções")
 
     with ThreadPoolExecutor(max_workers=10) as grupo:
         resultados = list(grupo.map(lambda par: testar(par[1]["url"]), para_testar))

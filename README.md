@@ -143,8 +143,8 @@ Algumas fontes não informam autenticação, HTTPS ou CORS; nesses cartões o ca
 
 Todo dia às 06:17 (Brasília) o GitHub Actions roda o `robo/robo_apis.py` (workflow `.github/workflows/robo-apis.yml`). A regra é ter o máximo de APIs que funcionam:
 
-1. **Procura muito:** lê as fontes de `robo/fontes.json`, que são as propostas (pull requests) abertas nos repositórios public-apis e public-api-lists, onde APIs novas são sugeridas todo dia, e outras listas no mesmo formato.
-2. **Só gratuitas e sem chave:** fica com as APIs de autenticação "No" que o catálogo ainda não tem.
+1. **Procura muito:** lê as fontes de `robo/fontes.json`, nesta ordem: as propostas (pull requests) abertas nos repositórios public-apis e public-api-lists, onde APIs novas são sugeridas todo dia; outras listas no mesmo formato; e o **Wikidata**, com os itens que têm "endereço da API" (propriedade P6269) e não foram encerrados. Do Wikidata ficam de fora os endereços `api.php` (milhares de wikis), e as APIs entram com autenticação "não informada", porque o Wikidata não traz essa informação.
+2. **Só gratuitas e sem chave:** fica com as APIs de autenticação "No" que o catálogo ainda não tem (no Wikidata, as de autenticação não informada, que precisam passar no teste do link).
 3. **Testa como um navegador:** abre o link com cabeçalhos de navegador comum, porque muitos sites recusam quem se identifica como robô. Até 300 por dia; o resto fica para o dia seguinte.
 4. **Tenta de novo:** sem resposta, 429 ou erro 5xx ganham mais duas tentativas, depois de 5 e 20 segundos.
 5. **Só entra com HTTP 200.** Isso garante que o link abre, não que a API funcione: o link costuma ser a documentação. Uma API recusada volta a ser testada na execução seguinte, porque continua fora do catálogo.

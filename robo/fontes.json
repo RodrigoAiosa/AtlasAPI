@@ -1,5 +1,5 @@
 {
-  "_comentario": "Fontes que o robô lê a cada execução. tipo 'lista': um README com tabelas | API | Description | Auth | ...; tipo 'propostas': os pull requests abertos de um repositório desse tipo de lista (APIs sugeridas e ainda não aceitas).",
+  "_comentario": "Fontes que o robô lê a cada execução, na ordem em que são testadas. tipo 'lista': um README com tabelas | API | Description | Auth | ...; tipo 'propostas': os pull requests abertos de um repositório desse tipo de lista; tipo 'wikidata': itens do Wikidata com endereço de API (P6269). 'aceita_autenticacao_nao_informada': true deixa entrar APIs sem autenticação informada, desde que o link responda 200.",
   "fontes": [
     {
       "nome": "Propostas abertas em public-apis/public-apis",
@@ -24,6 +24,13 @@
       "tipo": "lista",
       "repositorio": "toddmotto/public-apis",
       "arquivo": "README.md"
+    },
+    {
+      "nome": "Wikidata (endereços de API)",
+      "tipo": "wikidata",
+      "aceita_autenticacao_nao_informada": true,
+      "categoria": "Open Data",
+      "ignorar_urls": "/api\\.php$"
     }
   ]
 }
