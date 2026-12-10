@@ -146,9 +146,9 @@ Todo dia às 06:17 (Brasília) o GitHub Actions roda o `robo/robo_apis.py` (work
 1. lê as fontes de `robo/fontes.json`: as propostas (pull requests) abertas no repositório public-apis, onde APIs novas são sugeridas todo dia, e outras listas no mesmo formato;
 2. fica só com as APIs **gratuitas e sem chave** (autenticação "No");
 3. descarta as que o catálogo já tem, com a mesma regra de duplicata do site;
-4. testa se o link de cada uma responde (até 50 por dia; as demais ficam para o dia seguinte);
+4. testa o link de cada uma (até 50 por dia; as demais ficam para o dia seguinte) e só aceita as que respondem **HTTP 200**. Isso garante que o link abre, não que a API funcione: o link costuma ser a documentação, e sites que bloqueiam robôs (403, 429) ficam de fora;
 5. grava as aprovadas em `dados/apis_robo.json`, que o catálogo lê como a primeira fonte extra;
-6. acrescenta tudo em `dados/robo_log.csv`: uma linha por fonte lida, uma por API testada (adicionada, link quebrado ou adiada) e um resumo da execução.
+6. acrescenta tudo em `dados/robo_log.csv`: uma linha por fonte lida, uma por API testada (`adicionada`, `recusada_status_<código>`, `recusada_sem_resposta` ou `adiada_limite_diario`) e um resumo da execução.
 
 O robô faz o commit no próprio repositório, e a Vercel publica o site atualizado. Para rodar na hora, abra **Actions → Robô diário de APIs → Run workflow**; dá para mudar o limite do dia ali. Para incluir outra lista, acrescente um item em `robo/fontes.json`.
 

@@ -5,7 +5,8 @@ A cada execução:
    requests) abertas no repositório public-apis, onde APIs novas aparecem todo dia;
 2. fica só com as APIs que não pedem chave nem cadastro (Auth = "No");
 3. descarta o que o catálogo já tem (mesma regra de duplicata do site);
-4. testa se o link de cada candidata responde;
+4. testa o link de cada candidata: só entra a que responder HTTP 200
+   (a página abriu; não garante que a API funcione, mas o link do catálogo funciona);
 5. grava as aprovadas em dados/apis_robo.json, que o catálogo lê como fonte;
 6. acrescenta o registro da execução em dados/robo_log.csv.
 
@@ -37,8 +38,6 @@ LIMITE_DIARIO = int(os.environ.get("LIMITE_DIARIO", "50"))
 CAMPOS_LOG = ["data_hora_utc", "execucao", "etapa", "fonte", "nome", "url", "categoria",
               "autenticacao", "status_http", "resultado", "detalhe"]
 NAVEGADOR = {"User-Agent": "Mozilla/5.0 (compatible; API-Atlas-Robo/1.0; +https://github.com/RodrigoAiosa/AtlasAPI)"}
-# Códigos que mostram que o site existe, mas recusa robôs ou pede outro método: a API continua válida.
-RESTRICAO = {401, 403, 405, 406, 429}
 
 
 def ler_tabelas(conteudo: str) -> list[dict]:
@@ -146,6 +145,12 @@ def testar(url: str) -> tuple[int | None, str]:
         return None, type(erro).__name__
 
 
+MOTIVOS = {
+    401: "pede autenticação", 403: "acesso negado (pode ser bloqueio de robôs)", 404: "página não existe",
+    405: "método não aceito", 410: "página removida", 429: "limite de acessos",
+}
+
+
 def ler_dados() -> list[dict]:
     try:
         return json.loads(DADOS.read_text(encoding="utf-8"))
@@ -199,18 +204,19 @@ def main() -> int:
     dados = ler_dados()
     adicionadas = 0
     for (fonte, item), (status, detalhe) in zip(para_testar, resultados):
-        if status is not None and (status < 400 or status in RESTRICAO):
+        if status == 200:
             dados.append({**item, "fonte_original": fonte, "adicionada_em": agora.date().isoformat()})
             adicionadas += 1
-            nota = "site recusa robôs, mas existe" if status in RESTRICAO else (f"redireciona para {detalhe}" if detalhe else "")
-            log("candidata", "adicionada", fonte, item, status, nota[:200])
+            log("candidata", "adicionada", fonte, item, status, f"redireciona para {detalhe}"[:200] if detalhe else "")
+        elif status is None:
+            log("candidata", "recusada_sem_resposta", fonte, item, "", detalhe)
         else:
-            log("candidata", "link_quebrado", fonte, item, status or "", detalhe or f"HTTP {status}")
+            log("candidata", f"recusada_status_{status}", fonte, item, status, MOTIVOS.get(status, "a página não respondeu 200"))
 
     if adicionadas:
         DADOS.parent.mkdir(exist_ok=True)
         DADOS.write_text(json.dumps(dados, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    log("fim", "concluida", detalhe=f"{adicionadas} APIs adicionadas; {len(para_testar) - adicionadas} com link quebrado; "
+    log("fim", "concluida", detalhe=f"{adicionadas} APIs adicionadas (HTTP 200); {len(para_testar) - adicionadas} recusadas; "
                                      f"{max(len(candidatas) - LIMITE_DIARIO, 0)} adiadas; total do robô: {len(dados)}")
 
     novo = not LOG.exists()
