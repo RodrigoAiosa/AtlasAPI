@@ -1,1 +1,57 @@
-[]
+[
+ {
+  "name": "Espresso Map",
+  "description": "US and Canadian cafés searchable by house espresso, machine and location",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "No",
+  "url": "https://espressomap.app/agents",
+  "category": "Food & Drink",
+  "fonte_original": "public-apis PR #10176",
+  "adicionada_em": "2026-12-10"
+ },
+ {
+  "name": "CertifiedData",
+  "description": "Verify signed Ed25519 certificates and receipts for datasets and AI artifacts",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://certifieddata.io/docs/api",
+  "category": "Security",
+  "fonte_original": "public-apis PR #10175",
+  "adicionada_em": "2026-12-10"
+ },
+ {
+  "name": "CaibaoCT",
+  "description": "China A-share statutory financial forensics, TTM cashflow and commodity spreads",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://caibaoct.com/openapi.json",
+  "category": "Finance",
+  "fonte_original": "public-apis PR #10170",
+  "adicionada_em": "2026-12-10"
+ },
+ {
+  "name": "Friedrich & Clement",
+  "description": "Open public tenders in all 27 EU countries, incl. below-threshold national portals, plus TED trends",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://friedrich-clement.com/developers",
+  "category": "Government",
+  "fonte_original": "public-apis PR #10169",
+  "adicionada_em": "2026-12-10"
+ },
+ {
+  "name": "CurveCheck",
+  "description": "Free pump.fun rug-risk score with plain-English reasons for any token address, plus SVG badge",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://memecoin-launch-production.up.railway.app/api",
+  "category": "Cryptocurrency",
+  "fonte_original": "public-apis PR #10167",
+  "adicionada_em": "2026-12-10"
+ }
+]
