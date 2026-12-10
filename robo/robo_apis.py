@@ -36,6 +36,9 @@ FONTES = RAIZ / "robo" / "fontes.json"
 DADOS = RAIZ / "dados" / "apis_robo.json"
 LOG = RAIZ / "dados" / "robo_log.csv"
 ULTIMA = RAIZ / "dados" / "ultima_atualizacao.json"
+HISTORICO = RAIZ / "dados" / "robo_historico.csv"
+CAMPOS_HISTORICO = ["data_hora_utc", "execucao", "num_api_anterior", "num_api_atual", "variacao", "adicionadas",
+                    "recusadas", "adiadas", "removidas", "total_robo", "fontes_fora_do_ar"]
 LIMITE_DIARIO = int(os.environ.get("LIMITE_DIARIO", "300"))
 # Reconferência das APIs que o robô já adicionou: a cada N dias, e sai do catálogo
 # depois de FALHAS_PARA_REMOVER testes seguidos sem HTTP 200 (uma falha só pode ser passageira).
@@ -284,6 +287,21 @@ def main() -> int:
         if novo:
             escritor.writeheader()
         escritor.writerows(registro)
+
+    # Histórico: uma linha por execução, com o tamanho do catálogo antes e depois.
+    anterior = len(atuais)
+    atual = anterior + adicionadas - (removidas or 0)
+    novo_historico = not HISTORICO.exists()
+    with HISTORICO.open("a", newline="", encoding="utf-8") as arquivo:
+        escritor = csv.DictWriter(arquivo, fieldnames=CAMPOS_HISTORICO)
+        if novo_historico:
+            escritor.writeheader()
+        escritor.writerow({
+            "data_hora_utc": agora.isoformat(), "execucao": execucao, "num_api_anterior": anterior,
+            "num_api_atual": atual, "variacao": atual - anterior, "adicionadas": adicionadas,
+            "recusadas": len(para_testar) - adicionadas, "adiadas": max(len(candidatas) - LIMITE_DIARIO, 0),
+            "removidas": removidas or 0, "total_robo": len(dados), "fontes_fora_do_ar": "; ".join(falhas),
+        })
 
     # Data e hora da execução, mostradas no topo do site.
     ULTIMA.write_text(json.dumps({
