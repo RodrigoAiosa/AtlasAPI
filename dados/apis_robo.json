@@ -53,5 +53,115 @@
   "category": "Cryptocurrency",
   "fonte_original": "public-apis PR #10167",
   "adicionada_em": "2026-12-10"
+ },
+ {
+  "name": "TradeAnswers",
+  "description": "South African tax, interest rate, inflation and JSE reference data",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://www.tradeanswers.co.za/open-data-api.html",
+  "category": "Finance",
+  "fonte_original": "public-apis PR #10164",
+  "adicionada_em": "2026-12-10"
+ },
+ {
+  "name": "IsMarketUp Climate",
+  "description": "Daily crypto market index from -4 to +4, with full history in JSON and CSV",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://ismarketup.com/climate",
+  "category": "Cryptocurrency",
+  "fonte_original": "public-apis PR #10163",
+  "adicionada_em": "2026-12-10"
+ },
+ {
+  "name": "CheckedPromo",
+  "description": "Promo codes for hosting, AI tools and eSIMs, each with its last check date and method",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://checkedpromo.com/feed/",
+  "category": "Shopping",
+  "fonte_original": "public-apis PR #10158",
+  "adicionada_em": "2026-12-10"
+ },
+ {
+  "name": "The Nursing Directory",
+  "description": "US nurse pay by metro and state, travel nurse per diem by ZIP, nursing school costs",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://thenursingdirectory.com/api",
+  "category": "Health",
+  "fonte_original": "public-apis PR #10153",
+  "adicionada_em": "2026-12-10"
+ },
+ {
+  "name": "Careerscape",
+  "description": "Open U.S. staffing jobs with pay, plus monthly job and application numbers, as JSON and CSV",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://data.cs-recruiters.com/api/",
+  "category": "Jobs",
+  "fonte_original": "public-apis PR #10146",
+  "adicionada_em": "2026-12-10"
+ },
+ {
+  "name": "Library of Alexandria",
+  "description": "Search 200,000+ classics in 25 languages, read-only REST API (OpenAPI 3.1)",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://libraryofalexandria.com/pages/developers",
+  "category": "Books",
+  "fonte_original": "public-apis PR #10145",
+  "adicionada_em": "2026-12-10"
+ },
+ {
+  "name": "AI Token Price",
+  "description": "AI model API prices, price history and daily price index",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://aitokenprice.com/data",
+  "category": "Open Data",
+  "fonte_original": "public-apis PR #10144",
+  "adicionada_em": "2026-12-10"
+ },
+ {
+  "name": "US Holiday Reference",
+  "description": "US federal holidays, observances, and daylight saving dates as free JSON",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://api.usefulgoodsco.com/",
+  "category": "Calendar",
+  "fonte_original": "public-apis PR #10143",
+  "adicionada_em": "2026-12-10"
+ },
+ {
+  "name": "Pricemend",
+  "description": "Quoted retail return policies, price-adjustment rules and statutory rights across 20 countries",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://pricemend.com/docs",
+  "category": "Shopping",
+  "fonte_original": "public-apis PR #10139",
+  "adicionada_em": "2026-12-10"
+ },
+ {
+  "name": "Strata Solana Token Safety",
+  "description": "Mint and freeze authority, top-10 holder share and a 0-100 safety score for any Solana token",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://strataagent.pythonanywhere.com/tools/token-check",
+  "category": "Cryptocurrency",
+  "fonte_original": "public-apis PR #10138",
+  "adicionada_em": "2026-12-10"
  }
 ]
