@@ -98,3 +98,41 @@ data_hora_utc,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_http,r
 2026-12-10T18:58:09+00:00,20261210-185809-1880,candidata,public-apis PR #10139,Pricemend,https://pricemend.com/docs,Shopping,No,200,adicionada,
 2026-12-10T18:58:09+00:00,20261210-185809-1880,candidata,public-apis PR #10138,Strata Solana Token Safety,https://strataagent.pythonanywhere.com/tools/token-check,Cryptocurrency,No,200,adicionada,
 2026-12-10T18:58:09+00:00,20261210-185809-1880,fim,,,,,,,concluida,10 APIs adicionadas; 0 com link quebrado; 32 adiadas; total do robô: 15
+2026-12-10T19:14:12+00:00,20261210-191412-289e,inicio,,,,,,,catalogo_carregado,6152 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-10T19:14:12+00:00,20261210-191412-289e,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,198 APIs na fonte; 105 sem chave; 22 ainda fora do catálogo
+2026-12-10T19:14:12+00:00,20261210-191412-289e,fonte,public-apis-dev/public-apis,,,,,,lida,2175 APIs na fonte; 831 sem chave; 0 ainda fora do catálogo
+2026-12-10T19:14:12+00:00,20261210-191412-289e,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 11 ainda fora do catálogo
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10181,Polycool Polymarket,https://polycoolapp.com/polymarket-api,Finance,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10134,Hiring Cost Atlas,https://github.com/onyx-digital-holdings/us-payroll-compliance-data,Government,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10132,NewMinecraftServers,https://newminecraftservers.net/minecraft-api,Games & Comics,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10126,getpept,https://getpept.io/for-agents/#rest-api,Health,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10111,RentHash Hashpower Price Index,https://renthash.io/hashpower-price-index,Cryptocurrency,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10104,BidAuthor,https://bidauthor.com/agents,Government,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10102,EveryNurseJob,https://everynursejob.com/api-docs/,Jobs,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10099,OPENVINE,https://openvine.vercel.app,Development,No,200,adicionada,redireciona para https://openvine.vercel.app/
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10097,UTCNow,https://utcnow.io,Development,No,200,adicionada,redireciona para https://utcnow.io/
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10091,Open Dictionary,https://opendictionary.dev/docs/,Dictionaries,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10085,NicheRadar,https://nicheradar.lumorb.com/use-cases/mcp-opportunity-api?utm_source=github&utm_medium=directory&utm_campaign=nr11_mcp_awesome&utm_content=public_apis,Business,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10083,VPSGrade,https://vpsgrade.com/openapi.json,Open Data,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10071,prefixkit Phone Lookup,https://prefixkit.com/api-docs/,Phone,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10066,2ipweb,https://2ipweb.com/en/api/,Development,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10065,Agenfora,https://agenfora.com/llms.txt,Development,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10064,repairinfo,https://www.repairinfo.app/en/data-and-api/,Open Data,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10060,LinkBunny Placement Checker,https://getlinkbunny.com/docs/placement-checker.md,Development,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10050,Diplomatica Factbook,https://diplomatica.io/data/,Open Data,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10047,Notice Facile,https://www.notice-facile.com/api/,Documents & Productivity,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10041,Agents Unite,https://github.com/rahiakil/agents-unite,Finance,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10029,DEEPER Questions,https://game.dientuductho.com/api,Personality,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,public-apis PR #10026,VAT Number API,https://vatnumberapi.com/#docs,Business,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,toddmotto/public-apis,PlaceKitten,https://placekitten.com/,Animals,No,521,link_quebrado,HTTP 521
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,toddmotto/public-apis,Zoo Animals,https://zoo-animal-api.herokuapp.com/,Animals,No,404,link_quebrado,HTTP 404
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,toddmotto/public-apis,AnonFiles,https://anonfiles.com/docs/api,Cloud Storage & File Sharing,No,,link_quebrado,ConnectionError
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,toddmotto/public-apis,BayFiles,https://bayfiles.com/docs/api,Cloud Storage & File Sharing,No,,link_quebrado,ConnectionError
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,toddmotto/public-apis,Age of Empires II,https://age-of-empires-2-api.herokuapp.com,Games & Comics,No,404,link_quebrado,https://age-of-empires-2-api.herokuapp.com/
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,toddmotto/public-apis,RPS 101,https://rps101.pythonanywhere.com/api,Games & Comics,No,404,link_quebrado,HTTP 404
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,toddmotto/public-apis,Food Standards Agency,http://ratings.food.gov.uk/open-data/en-GB,Government,No,404,link_quebrado,https://ratings.food.gov.uk/open-data/en-GB
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,toddmotto/public-apis,US Presidential Election Data by TogaTech,https://uselection.togatech.org/api/,Government,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,toddmotto/public-apis,18F,http://18f.github.io/API-All-the-X/,Open Data,No,200,adicionada,
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,toddmotto/public-apis,aztro,https://aztro.sameerkumar.website/,Social,No,404,link_quebrado,HTTP 404
+2026-12-10T19:14:12+00:00,20261210-191412-289e,candidata,toddmotto/public-apis,MetaWeather,https://www.metaweather.com/api/,Weather,No,,link_quebrado,ConnectionError
+2026-12-10T19:14:12+00:00,20261210-191412-289e,fim,,,,,,,concluida,24 APIs adicionadas; 9 com link quebrado; 0 adiadas; total do robô: 39
