@@ -39,7 +39,8 @@ ULTIMA = RAIZ / "dados" / "ultima_atualizacao.json"
 HISTORICO = RAIZ / "dados" / "robo_historico.csv"
 CAMPOS_HISTORICO = ["data_hora_utc", "execucao", "num_api_anterior", "num_api_atual", "variacao", "adicionadas",
                     "recusadas", "adiadas", "removidas", "total_robo", "fontes_fora_do_ar"]
-LIMITE_DIARIO = int(os.environ.get("LIMITE_DIARIO", "300"))
+LIMITE_DIARIO = int(os.environ.get("LIMITE_DIARIO", "1000"))
+TESTES_SIMULTANEOS = 30
 # Reconferência das APIs que o robô já adicionou: a cada N dias, e sai do catálogo
 # depois de FALHAS_PARA_REMOVER testes seguidos sem HTTP 200 (uma falha só pode ser passageira).
 DIAS_ENTRE_RECONFERENCIAS = 7
@@ -54,7 +55,8 @@ NAVEGADOR = {
     "Accept-Language": "en-US,en;q=0.9,pt-BR;q=0.8",
 }
 # Falhas que costumam ser passageiras: vale tentar de novo antes de recusar.
-PASSAGEIRAS = {None, 408, 425, 429, 500, 502, 503, 504, 520, 521, 522, 523, 524}
+# Site sem resposta ganha uma tentativa a mais; limite de acessos e erro do servidor, duas.
+PASSAGEIRAS = {408, 425, 429, 500, 502, 503, 504, 520, 521, 522, 523, 524}
 
 
 def ler_tabelas(conteudo: str) -> list[dict]:
@@ -123,13 +125,18 @@ def ler_propostas(fonte: dict) -> list[tuple[str, dict]]:
         propostas += lote
         if len(lote) < 100 or len(propostas) >= maximo:
             break
-    for pr in propostas[:maximo]:
-        if pr.get("draft") or not pr.get("head", {}).get("repo"):
-            continue
+    propostas = [pr for pr in propostas[:maximo] if not pr.get("draft") and pr.get("head", {}).get("repo")]
+
+    def arquivos_da(pr):
         try:
-            arquivos = _github(f"repos/{repo}/pulls/{pr['number']}/files?per_page=30")
+            return pr, _github(f"repos/{repo}/pulls/{pr['number']}/files?per_page=30")
         except requests.RequestException:
-            continue
+            return pr, []
+
+    # As propostas são lidas em paralelo (uma chamada à API do GitHub por proposta).
+    with ThreadPoolExecutor(max_workers=10) as grupo:
+        lidas = list(grupo.map(arquivos_da, propostas))
+    for pr, arquivos in lidas:
         for arquivo in arquivos:
             if not arquivo["filename"].lower().endswith("readme.md") or "patch" not in arquivo:
                 continue
@@ -193,8 +200,11 @@ def gratuita_sem_chave(item: dict) -> bool:
 
 
 def testar(url: str) -> tuple[int | None, str]:
-    """Status HTTP do link. Falha passageira ganha mais duas tentativas, com espera."""
+    """Status HTTP do link. Falha passageira ganha novas tentativas, com espera."""
     status, detalhe = _uma_tentativa(url)
+    if status is None:
+        time.sleep(3)
+        return _uma_tentativa(url)
     for espera in (5, 20):
         if status not in PASSAGEIRAS:
             break
@@ -205,7 +215,7 @@ def testar(url: str) -> tuple[int | None, str]:
 
 def _uma_tentativa(url: str) -> tuple[int | None, str]:
     try:
-        resposta = requests.get(url, headers=NAVEGADOR, timeout=12, allow_redirects=True, stream=True)
+        resposta = requests.get(url, headers=NAVEGADOR, timeout=10, allow_redirects=True, stream=True)
         resposta.close()
         return resposta.status_code, resposta.url if resposta.url != url else ""
     except requests.RequestException as erro:
@@ -227,7 +237,7 @@ def reconferir(dados: list[dict], agora: dt.datetime, log) -> int | None:
     vencidas = [api for api in dados if api.get("conferida_em", api.get("adicionada_em", "")) <= limite]
     if not vencidas:
         return None
-    with ThreadPoolExecutor(max_workers=10) as grupo:
+    with ThreadPoolExecutor(max_workers=TESTES_SIMULTANEOS) as grupo:
         resultados = list(grupo.map(lambda api: testar(api["url"]), vencidas))
     removidas = 0
     for api, (status, detalhe) in zip(vencidas, resultados):
@@ -270,7 +280,9 @@ def main() -> int:
         })
 
     # Catálogo atual, já com o que o robô adicionou antes (dados/apis_robo.json entra como fonte).
-    atuais, falhas = catalog.load()
+    # O mesmo carregador do site, que lê as fontes do catálogo em paralelo.
+    import web_api
+    atuais, falhas = web_api.carregar_catalogo()
     log("inicio", "catalogo_carregado", detalhe=f"{len(atuais)} APIs no catálogo; fontes fora do ar: {', '.join(falhas) or 'nenhuma'}")
 
     candidatas: list[tuple[str, dict]] = []
@@ -305,7 +317,7 @@ def main() -> int:
         log("candidata", "adiada_limite_diario", "várias",
             detalhe=f"{len(adiadas)} APIs passaram do limite de {LIMITE_DIARIO} por dia; voltam nas próximas execuções")
 
-    with ThreadPoolExecutor(max_workers=10) as grupo:
+    with ThreadPoolExecutor(max_workers=TESTES_SIMULTANEOS) as grupo:
         resultados = list(grupo.map(lambda par: testar(par[1]["url"]), para_testar))
 
     dados = ler_dados()

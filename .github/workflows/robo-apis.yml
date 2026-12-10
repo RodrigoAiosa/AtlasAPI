@@ -9,7 +9,7 @@ on:
     inputs:
       limite:
         description: "Máximo de APIs novas nesta execução"
-        default: "300"
+        default: "1000"
 
 permissions:
   contents: write
@@ -30,12 +30,12 @@ jobs:
         with:
           python-version: "3.12"
       - name: Instalar dependências
-        run: python -m pip install "requests>=2.31"
+        run: python -m pip install "requests>=2.31" "pandas>=2.0"
       - name: Procurar APIs novas
         id: robo
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          LIMITE_DIARIO: ${{ github.event.inputs.limite || '300' }}
+          LIMITE_DIARIO: ${{ github.event.inputs.limite || '1000' }}
         run: python robo/robo_apis.py
       - name: Salvar no repositório
         env:
