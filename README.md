@@ -145,7 +145,7 @@ Todo dia às 06:17 (Brasília) o GitHub Actions roda o `robo/robo_apis.py` (work
 
 1. **Procura muito:** lê as fontes de `robo/fontes.json`, nesta ordem: as propostas (pull requests) abertas nos repositórios public-apis e public-api-lists, onde APIs novas são sugeridas todo dia; outras listas no mesmo formato; e o **Wikidata**, com os itens que têm "endereço da API" (propriedade P6269) e não foram encerrados. Do Wikidata ficam de fora os endereços `api.php` (milhares de wikis), e as APIs entram com autenticação "não informada", porque o Wikidata não traz essa informação.
 2. **Só gratuitas e sem chave:** fica com as APIs de autenticação "No" que o catálogo ainda não tem (no Wikidata, as de autenticação não informada, que precisam passar no teste do link).
-3. **Testa como um navegador:** abre o link com cabeçalhos de navegador comum, porque muitos sites recusam quem se identifica como robô. Até 1.000 por dia, 30 ao mesmo tempo; o resto fica para o dia seguinte.
+3. **Testa como um navegador:** abre o link com cabeçalhos de navegador comum, porque muitos sites recusam quem se identifica como robô. Até 3.000 por dia, 30 ao mesmo tempo; o resto fica para o dia seguinte.
 4. **Tenta de novo:** site sem resposta ganha mais uma tentativa depois de 3 segundos; 429 e erros 5xx ganham mais duas, depois de 5 e 20 segundos.
 5. **Só entra com HTTP 200.** Isso garante que o link abre, não que a API funcione: o link costuma ser a documentação. Uma API recusada volta a ser testada na execução seguinte, porque continua fora do catálogo.
 6. **Reconfere toda semana:** as APIs que o robô já adicionou são testadas de novo a cada 7 dias. Uma falha só deixa a API no catálogo e anota; duas seguidas tiram a API do catálogo.

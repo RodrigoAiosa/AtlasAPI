@@ -9,7 +9,7 @@ on:
     inputs:
       limite:
         description: "Máximo de APIs novas nesta execução"
-        default: "1000"
+        default: "3000"
 
 permissions:
   contents: write
@@ -35,7 +35,7 @@ jobs:
         id: robo
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          LIMITE_DIARIO: ${{ github.event.inputs.limite || '1000' }}
+          LIMITE_DIARIO: ${{ github.event.inputs.limite || '3000' }}
         run: python robo/robo_apis.py
       - name: Salvar no repositório
         env:

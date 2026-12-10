@@ -39,7 +39,7 @@ ULTIMA = RAIZ / "dados" / "ultima_atualizacao.json"
 HISTORICO = RAIZ / "dados" / "robo_historico.csv"
 CAMPOS_HISTORICO = ["data_hora_utc", "execucao", "num_api_anterior", "num_api_atual", "variacao", "adicionadas",
                     "recusadas", "adiadas", "removidas", "total_robo", "fontes_fora_do_ar"]
-LIMITE_DIARIO = int(os.environ.get("LIMITE_DIARIO", "1000"))
+LIMITE_DIARIO = int(os.environ.get("LIMITE_DIARIO", "3000"))
 TESTES_SIMULTANEOS = 30
 # Reconferência das APIs que o robô já adicionou: a cada N dias, e sai do catálogo
 # depois de FALHAS_PARA_REMOVER testes seguidos sem HTTP 200 (uma falha só pode ser passageira).
