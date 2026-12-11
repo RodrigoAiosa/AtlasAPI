@@ -5,6 +5,9 @@ name: Robô diário de APIs
 on:
   schedule:
     - cron: "17 9 * * *"   # 06:17 em Brasília
+    # Reserva: o GitHub às vezes atrasa ou pula horários agendados. Se a execução
+    # das 06:17 já rodou hoje, esta termina sem fazer nada.
+    - cron: "43 11 * * *"  # 08:43 em Brasília
   workflow_dispatch:
     inputs:
       limite:
@@ -25,19 +28,35 @@ jobs:
     steps:
       - name: Baixar repositório
         uses: actions/checkout@v4
+      - name: Conferir se já rodou hoje
+        id: hoje
+        run: |
+          pular=false
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "43 11 * * *" ]; then
+            ultima=$(python3 -c "import json; print(json.load(open('dados/ultima_atualizacao.json'))['data_hora_utc'][:10])" 2>/dev/null || echo "")
+            if [ "$ultima" = "$(date -u +%Y-%m-%d)" ]; then
+              pular=true
+              echo "O robô já rodou hoje ($ultima). A execução reserva não é necessária." >> "$GITHUB_STEP_SUMMARY"
+            fi
+          fi
+          echo "pular=$pular" >> "$GITHUB_OUTPUT"
       - name: Configurar Python
+        if: steps.hoje.outputs.pular != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Instalar dependências
+        if: steps.hoje.outputs.pular != 'true'
         run: python -m pip install "requests>=2.31" "pandas>=2.0"
       - name: Procurar APIs novas
+        if: steps.hoje.outputs.pular != 'true'
         id: robo
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           LIMITE_DIARIO: ${{ github.event.inputs.limite || '3000' }}
         run: python robo/robo_apis.py
       - name: Salvar no repositório
+        if: steps.hoje.outputs.pular != 'true'
         env:
           ADICIONADAS: ${{ steps.robo.outputs.adicionadas }}
         run: |
