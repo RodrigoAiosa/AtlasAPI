@@ -18172,5 +18172,70 @@
   "adicionada_em": "2026-12-10",
   "conferida_em": "2026-12-10",
   "falhas_seguidas": 0
+ },
+ {
+  "name": "ErgoScan",
+  "description": "Ergo blockchain explorer API: blocks, transactions, addresses, tokens and mempool",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://api.ergoscan.me/docs",
+  "category": "Blockchain",
+  "fonte_original": "public-apis PR #10209",
+  "adicionada_em": "2026-12-11",
+  "conferida_em": "2026-12-11",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Technize",
+  "description": "Laptop RAM, SSD and battery upgrade facts per model, from linuxhw hardware reports, CC BY 4.0",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://www.technize.com/api/v1/openapi.json",
+  "category": "Open Data",
+  "fonte_original": "public-apis PR #10206",
+  "adicionada_em": "2026-12-11",
+  "conferida_em": "2026-12-11",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "HowMuchCouldIEarn",
+  "description": "Historical monthly-investing (DCA) results and yearly returns for Bitcoin, S&P 500, gold and more",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://www.howmuchcouldiearn.com/openapi.json",
+  "category": "Finance",
+  "fonte_original": "public-apis PR #10204",
+  "adicionada_em": "2026-12-11",
+  "conferida_em": "2026-12-11",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Boxline",
+  "description": "Live NY Fed SOFR, ECB ESTR, US Treasury 3M-5Y curve, and IBKR SPX/ESTX50 box-spread quotes",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://useboxline.com/api-docs",
+  "category": "Finance",
+  "fonte_original": "public-apis PR #10192",
+  "adicionada_em": "2026-12-11",
+  "conferida_em": "2026-12-11",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "CashbackHunter",
+  "description": "Best cashback rates and top sites per store in 5 countries, daily (CC BY 4.0)",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://cashbackhunter.com/open-data/",
+  "category": "Shopping",
+  "fonte_original": "public-apis PR #10021",
+  "adicionada_em": "2026-12-11",
+  "conferida_em": "2026-12-11",
+  "falhas_seguidas": 0
  }
 ]

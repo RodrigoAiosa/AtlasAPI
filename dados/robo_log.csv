@@ -2651,3 +2651,31 @@ data_hora_utc,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_http,r
 2026-12-10T20:32:53+00:00,20261210-203253-1608,candidata,Wikidata Q49165,Amherst College,https://shibidp.amherst.edu/idp/shibboleth,Open Data,Unknown,200,adicionada,
 2026-12-10T20:32:53+00:00,20261210-203253-1608,candidata,Wikidata Q49206,University of Connecticut,https://shibboleth.uconn.edu/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectionError
 2026-12-10T20:32:53+00:00,20261210-203253-1608,fim,,,,,,,concluida,1110 APIs adicionadas (HTTP 200); 1227 recusadas; 0 adiadas; 0 removidas na reconferência; total do robô: 1404
+2026-12-11T12:01:50+00:00,20261211-120150-7379,inicio,,,,,,,catalogo_carregado,7571 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-11T12:01:50+00:00,20261211-120150-7379,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,298 APIs na fonte; 165 sem chave; 10 ainda fora do catálogo
+2026-12-11T12:01:50+00:00,20261211-120150-7379,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,214 APIs na fonte; 117 sem chave; 2 ainda fora do catálogo
+2026-12-11T12:01:50+00:00,20261211-120150-7379,fonte,public-apis-dev/public-apis,,,,,,lida,2184 APIs na fonte; 834 sem chave; 0 ainda fora do catálogo
+2026-12-11T12:01:50+00:00,20261211-120150-7379,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 9 ainda fora do catálogo
+2026-12-11T12:01:50+00:00,20261211-120150-7379,fonte,Wikidata (endereços de API),,,,,,fonte_indisponivel,JSONDecodeError: Invalid control character at: line 833104 column 55 (char 25877762)
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,public-apis PR #10209,ErgoScan,https://api.ergoscan.me/docs,Blockchain,No,200,adicionada,
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,public-apis PR #10206,Technize,https://www.technize.com/api/v1/openapi.json,Open Data,No,200,adicionada,
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,public-apis PR #10204,HowMuchCouldIEarn,https://www.howmuchcouldiearn.com/openapi.json,Finance,No,200,adicionada,
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,public-apis PR #10192,Boxline,https://useboxline.com/api-docs,Finance,No,200,adicionada,
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,public-apis PR #10188,RideMyPark,https://ridemypark.com/developers,Sports & Fitness,No,403,recusada_status_403,acesso negado (pode ser bloqueio de robôs)
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,public-apis PR #10021,CashbackHunter,https://cashbackhunter.com/open-data/,Shopping,No,200,adicionada,
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,public-apis PR #10017,EDmedPrices,https://edmedprices.com/assistants,Health,No,429,recusada_status_429,limite de acessos
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,public-apis PR #9972,DEPLOY,https://registry.deploy.report/docs/v1,Open Data,No,429,recusada_status_429,limite de acessos
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,public-apis PR #9921,AI Receptionists,https://aireceptionists.cc/data,Business,No,429,recusada_status_429,limite de acessos
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,public-apis PR #9912,BestPrintOnDemand,https://bestprintondemand.co/data,Shopping,No,429,recusada_status_429,limite de acessos
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,public-api-lists PR #1063,GLPcompare,https://glpcompare.co/partners,Health,No,429,recusada_status_429,limite de acessos
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,public-api-lists PR #1058,GLP1Prices.co,https://glp1prices.co/developers,Health,No,429,recusada_status_429,limite de acessos
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,toddmotto/public-apis,PlaceKitten,https://placekitten.com/,Animals,No,521,recusada_status_521,a página não respondeu 200
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,toddmotto/public-apis,Zoo Animals,https://zoo-animal-api.herokuapp.com/,Animals,No,404,recusada_status_404,página não existe
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,toddmotto/public-apis,AnonFiles,https://anonfiles.com/docs/api,Cloud Storage & File Sharing,No,,recusada_sem_resposta,ConnectionError
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,toddmotto/public-apis,BayFiles,https://bayfiles.com/docs/api,Cloud Storage & File Sharing,No,,recusada_sem_resposta,ConnectionError
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,toddmotto/public-apis,Age of Empires II,https://age-of-empires-2-api.herokuapp.com,Games & Comics,No,404,recusada_status_404,página não existe
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,toddmotto/public-apis,RPS 101,https://rps101.pythonanywhere.com/api,Games & Comics,No,404,recusada_status_404,página não existe
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,toddmotto/public-apis,Food Standards Agency,http://ratings.food.gov.uk/open-data/en-GB,Government,No,404,recusada_status_404,página não existe
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,toddmotto/public-apis,aztro,https://aztro.sameerkumar.website/,Social,No,404,recusada_status_404,página não existe
+2026-12-11T12:01:50+00:00,20261211-120150-7379,candidata,toddmotto/public-apis,MetaWeather,https://www.metaweather.com/api/,Weather,No,,recusada_sem_resposta,ConnectionError
+2026-12-11T12:01:50+00:00,20261211-120150-7379,fim,,,,,,,concluida,5 APIs adicionadas (HTTP 200); 16 recusadas; 0 adiadas; 0 removidas na reconferência; total do robô: 1409
