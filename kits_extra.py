@@ -616,8 +616,8 @@ df = df.rename(columns={"time": "data_hora"})
 df["data_hora"] = pd.to_datetime(df["data_hora"], errors="coerce")
 df["cidade"] = CIDADE
 df["latitude"] = LATITUDE
-        df["longitude"] = LONGITUDE
-        df = df[["data_hora", "cidade", "latitude", "longitude", "pm2_5", "pm10", "nitrogen_dioxide", "ozone"]]''',
+df["longitude"] = LONGITUDE
+df = df[["data_hora", "cidade", "latitude", "longitude", "pm2_5", "pm10", "nitrogen_dioxide", "ozone"]]''',
     },
     {
         "id": "cervejarias",
@@ -766,15 +766,14 @@ resposta = requests.get(
     timeout=30,
 )
 resposta.raise_for_status()
-df = pd.DataFrame(resposta.json().get("items", [])).rename(columns={
+# Só os campos usados. A API também traz "url" e "forks", que repetiriam nomes depois de renomear.
+origem = {
     "id": "repositorio_id", "name": "nome", "full_name": "nome_completo", "description": "descricao",
     "language": "linguagem", "stargazers_count": "estrelas", "forks_count": "forks",
     "open_issues_count": "issues_abertas", "created_at": "data", "updated_at": "ultima_atualizacao",
     "html_url": "url",
-})
-colunas = ["repositorio_id", "nome", "nome_completo", "descricao", "linguagem", "estrelas", "forks",
-           "issues_abertas", "data", "ultima_atualizacao", "url"]
-df = df.reindex(columns=colunas)
+}
+df = pd.DataFrame(resposta.json().get("items", [])).reindex(columns=list(origem)).rename(columns=origem)
 for coluna in ["data", "ultima_atualizacao"]:
     df[coluna] = pd.to_datetime(df[coluna], utc=True, errors="coerce").dt.date''',
     },
