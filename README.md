@@ -8,7 +8,7 @@ O catálogo local combina fontes públicas de APIs e especificações OpenAPI, c
 
 ## Como o projeto funciona
 
-O site é uma página única (`index.html`) que conversa com funções Python na pasta `api/`, publicadas pela Vercel. As funções usam os módulos de lógica (`catalog.py`, `kits.py`, `kits_extra.py`, `kits_ibge.py`, `montador.py`, `i18n.py`). O site tem quatro abas: Catálogo de APIs, Kits Power BI, Montador de Projeto e Gerador Python.
+O site é uma página única (`index.html`) que conversa com funções Python na pasta `api/`, publicadas pela Vercel. As funções usam os módulos de lógica (`catalog.py`, `kits.py`, `kits_extra.py`, `kits_ibge.py`, `montador.py`, `projeto_python.py`, `i18n.py`). O site tem quatro abas: Catálogo de APIs, Kits Power BI, Montador de Projeto e Gerador Python.
 
 ## O que o site oferece
 
@@ -78,7 +78,16 @@ Participam 34 dos 36 kits; ficam fora "Municípios do Brasil" e "Deputados feder
 
 ### Gerador Python
 
-Para as demais APIs do catálogo: cole a URL de um endpoint que devolve JSON e receba o script em `requests` + `pandas`, com opção de chave de API no cabeçalho ou na URL.
+**Projeto Python.** A mesma escolha de kits do Montador, mas o download é um projeto Python completo (`AtlasPython.zip`), pronto para rodar:
+
+- `coletores/`: um módulo por kit, com a função `coletar()` que devolve um DataFrame (os parâmetros escolhidos no site ficam no início da função);
+- `main.py`: roda todos os coletores e salva cada tabela em `dados/`, em CSV ou num Excel com uma aba por tabela (`--tabelas`, `--formato csv excel`, `--saida`, `--listar`); uma API fora do ar não interrompe as outras;
+- `config.py`, `README.md`, `requirements.txt`, `requirements-dev.txt`, `pyproject.toml` e `.gitignore`;
+- `tests/`: testes com pytest, um de estrutura (sem internet) e um de integração por tabela (`pytest -m integracao`).
+
+Aqui entram todos os kits, inclusive os que ficam fora do Montador (Municípios do Brasil e Deputados federais). A lógica fica em `projeto_python.py`.
+
+**Script para um endpoint qualquer.** Para as demais APIs do catálogo: cole a URL de um endpoint que devolve JSON e receba o script em `requests` + `pandas`, com opção de chave de API no cabeçalho ou na URL.
 
 ### Experiência de uso no site
 
@@ -328,6 +337,17 @@ curl -X POST "$BASE_URL/api/projeto" \
   -H "Content-Type: application/json" \
   -o projeto.zip \
   -d '{"titulo":"Indicadores econômicos","kits":[{"id":"bcb","valores":{"SERIE":433,"DATA_INICIAL":"2024-01-01","DATA_FINAL":"2024-12-31"}}],"baixar":true,"lang":"pt"}'
+```
+
+### `POST /api/projeto_python`
+
+Mesmo corpo do `/api/projeto` (até 40 escolhas; aceita todos os kits). Sem `baixar`, devolve `tabelas`, `arquivos` e `requisitos` do projeto Python; com `"baixar": true`, devolve o `AtlasPython.zip`.
+
+```bash
+curl -X POST "$BASE_URL/api/projeto_python" \
+  -H "Content-Type: application/json" \
+  -o AtlasPython.zip \
+  -d '{"titulo":"Inflação e clima","kits":[{"id":"ipca"},{"id":"clima"}],"baixar":true,"lang":"pt"}'
 ```
 
 ### `POST /api/script`

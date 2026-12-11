@@ -26,6 +26,21 @@ jobs:
         run: |
           npm install --no-save --silent @microsoft/powerquery-parser
           python tests/coletar_m.py | node tests/validar_m.js
+      - name: Validar o projeto Python gerado
+        run: |
+          python - <<'PY'
+          import ast, io, zipfile
+          import kits, web_api
+
+          for idioma in ("pt", "en"):
+              pacote, erro = web_api.zip_python([{"id": k["id"]} for k in kits.KITS], "Teste", idioma)
+              assert not erro, erro
+              arquivos = zipfile.ZipFile(io.BytesIO(pacote))
+              for nome in arquivos.namelist():
+                  if nome.endswith(".py"):
+                      ast.parse(arquivos.read(nome).decode("utf-8"), nome)
+          print(f"OK: projeto Python com {len(kits.KITS)} kits compila nos dois idiomas.")
+          PY
       - name: Validar catálogo e kits do Power BI
         run: |
           python - <<'PY'

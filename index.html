@@ -395,7 +395,22 @@ footer nav a:hover { color: var(--purple); }
 
   <!-- ═══ GERADOR PYTHON ═══ -->
   <section class="panel" id="p-python" role="tabpanel" aria-labelledby="t-python" hidden>
-    <div class="heading"><h2 data-t="gen_title"></h2><span data-t="gen_sub"></span></div>
+    <div class="heading"><h2 data-t="py_title"></h2><span data-t="py_sub"></span></div>
+    <p class="intro" data-t="py_intro"></p>
+    <div class="grupo-top"><h4 style="margin:.2rem 0 .6rem;font-size:.9rem" data-t="py_select"></h4><button class="linkbtn" id="pyLimpar" data-t="ux_clear_selection"></button></div>
+    <div id="pyPicks"></div>
+    <div id="pyParams"></div>
+    <div id="pyCorpo">
+      <div class="fields" style="grid-template-columns:minmax(0,420px);margin-top:1rem"><div class="field"><label for="pyTitulo" data-t="py_project_title"></label><input type="text" id="pyTitulo" maxlength="60"></div></div>
+      <div id="pyErro"></div>
+      <div id="pyResumo"></div>
+      <p class="note" data-t="py_how"></p>
+      <div id="pySucesso"></div>
+    </div>
+    <div id="pyVazio"></div>
+    <div class="acao-fixa" id="pyAcao"><span class="contagem" id="pyContagem" aria-live="polite"></span><button class="btn btn-primary" id="pyBaixar" data-t="py_download"></button></div>
+
+    <div class="heading" style="margin-top:2.6rem"><h2 data-t="gen_section"></h2><span data-t="gen_sub"></span></div>
     <p class="intro" data-t="gen_intro"></p>
     <div class="field" style="margin-bottom:14px"><label for="genUrl" data-t="gen_url"></label><input type="url" id="genUrl" data-t-ph="gen_url_ph" autocomplete="off"></div>
     <div class="fields">
@@ -434,6 +449,7 @@ const S = {
   apisio: null,
   kit: null, valores: {}, sub: "m", previaKey: null, todasCats: false,
   mont: { ids: [], valores: {}, titulo: null },
+  py: { ids: [], valores: {}, titulo: null },
 };
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
@@ -501,7 +517,7 @@ $("#lang").addEventListener("change", async e => {
   await carregarConfig(e.target.value);
   S.apis = null; S.previaKey = null; $("#previaOut").innerHTML = "";
   carregarCatalogo();
-  montarKits(); montarMontador(); gerarScript();
+  montarKits(); montarMontador(); montarPython(); gerarScript();
 });
 
 /* ── Abas ── */
@@ -926,6 +942,97 @@ $("#montBaixar").addEventListener("click", async () => {
 });
 
 /* ============================================================
+   PROJETO PYTHON (mesma escolha de kits do Montador; sai um projeto Python)
+   ============================================================ */
+function montarPython() {
+  if (!S.py.iniciado) { S.py.ids = [...S.cfg.padrao_montador]; S.py.iniciado = true; }
+  if (S.py.titulo === null || S.py.tituloPadrao) { S.py.titulo = t("py_default_title"); S.py.tituloPadrao = true; }
+  $("#pyTitulo").value = S.py.titulo;
+  // Todos os kits entram: cada um já tem o código Python.
+  $("#pyPicks").innerHTML = S.cfg.temas.map(tema => {
+    const doTema = S.cfg.kits.filter(k => k.tema === tema.id);
+    if (!doTema.length) return "";
+    const marcados = doTema.filter(k => S.py.ids.includes(k.id)).length;
+    return `<div class="grupo"><div class="grupo-top"><h5>${esc(tema.nome)} <span>· ${marcados}/${doTema.length}</span></h5>
+      <button class="linkbtn" data-tema="${tema.id}">${esc(t("ux_select_theme"))}</button></div>
+      <div class="picks">${doTema.map(k => `<label class="pick"><input type="checkbox" value="${k.id}"${S.py.ids.includes(k.id) ? " checked" : ""}> <span>${k.icone}  ${esc(k.titulo)}</span></label>`).join("")}</div></div>`;
+  }).join("");
+  const abertos = new Set($$("#pyParams details[open]").map(d => d.dataset.kit));
+  $("#pyParams").innerHTML = S.py.ids.map(id => S.cfg.kits.find(k => k.id === id)).filter(k => k && k.parametros.length)
+    .map(k => `<details class="params" data-kit="${k.id}"${abertos.has(k.id) ? " open" : ""}><summary>${k.icone}  ${esc(k.titulo)}</summary>
+      <div class="fields">${k.parametros.map(p => campoHtml(k, p, "py", (S.py.valores[k.id] || {})[p.chave])).join("")}</div></details>`).join("");
+  atualizarPython();
+}
+
+function lerPython() {
+  $$("#pyParams [data-chave]").forEach(el => {
+    (S.py.valores[el.dataset.kit] ||= {})[el.dataset.chave] = lerCampo(el);
+  });
+  return S.py.ids.map(id => ({ id, valores: S.py.valores[id] || {} }));
+}
+
+let pedidoPy = 0;
+const atualizarPython = debounce(async () => {
+  const vazio = !S.py.ids.length;
+  $("#pyCorpo").hidden = vazio;
+  $("#pyLimpar").hidden = vazio;
+  $("#pyAcao").hidden = vazio;
+  $("#pyContagem").textContent = S.py.ids.length === 1 ? t("ux_selected_one") : t("ux_selected", { n: S.py.ids.length });
+  $("#pySucesso").innerHTML = "";
+  $("#pyVazio").innerHTML = vazio ? `<div class="alert info">${esc(t("mont_empty"))}</div>` : "";
+  if (vazio) return;
+  const meu = ++pedidoPy;
+  $("#pyResumo").classList.add("atualizando");
+  const { dados } = await api("/api/projeto_python", { kits: lerPython(), titulo: S.py.titulo });
+  if (meu !== pedidoPy) return;
+  $("#pyResumo").classList.remove("atualizando");
+  if (dados.erro) {
+    $("#pyErro").innerHTML = `<div class="alert warn">${esc(dados.erro)}</div>`;
+    $("#pyResumo").innerHTML = ""; $("#pyBaixar").disabled = true; return;
+  }
+  $("#pyErro").innerHTML = ""; $("#pyBaixar").disabled = false;
+  const tabelas = dados.tabelas.map(x => `<li><code>${esc(x.nome)}</code> · ${esc(x.titulo)} <span class="auto">· ${esc(x.modulo)}</span></li>`).join("");
+  const arquivos = dados.arquivos.map(a => `<li><code>${esc(a)}</code></li>`).join("");
+  const reqs = dados.requisitos.map(r => `<li><code>${esc(r)}</code></li>`).join("");
+  $("#pyResumo").innerHTML = `<div class="summary">
+      <div><h4>${esc(t("py_tables"))}</h4><ul>${tabelas}</ul><h4>${esc(t("py_reqs"))}</h4><ul>${reqs}</ul></div>
+      <div><h4>${esc(t("py_files"))}</h4><ul>${arquivos}</ul></div></div>`;
+}, 260);
+
+function redesenharPython() { const rolagem = window.scrollY; montarPython(); window.scrollTo(0, rolagem); }
+$("#pyPicks").addEventListener("change", e => {
+  const id = e.target.value;
+  if (e.target.checked) { if (!S.py.ids.includes(id)) S.py.ids.push(id); }
+  else S.py.ids = S.py.ids.filter(x => x !== id);
+  lerPython(); redesenharPython();
+});
+$("#pyPicks").addEventListener("click", e => {
+  const b = e.target.closest("[data-tema]"); if (!b) return;
+  lerPython();
+  S.cfg.kits.filter(k => k.tema === b.dataset.tema).forEach(k => { if (!S.py.ids.includes(k.id)) S.py.ids.push(k.id); });
+  redesenharPython();
+});
+$("#pyLimpar").addEventListener("click", () => { lerPython(); S.py.ids = []; redesenharPython(); });
+$("#pyParams").addEventListener("input", atualizarPython);
+$("#pyParams").addEventListener("change", atualizarPython);
+$("#pyTitulo").addEventListener("input", e => { S.py.titulo = e.target.value; S.py.tituloPadrao = false; atualizarPython(); });
+
+$("#pyBaixar").addEventListener("click", async () => {
+  const botao = $("#pyBaixar"), rotulo = botao.textContent;
+  botao.disabled = true; botao.innerHTML = `<span class="spinner"></span> ${esc(rotulo)}`;
+  try {
+    const r = await api("/api/projeto_python", { kits: lerPython(), titulo: S.py.titulo, baixar: true });
+    if (r.blob) {
+      baixar(r.blob, "AtlasPython.zip");
+      $("#pySucesso").innerHTML = `<div class="sucesso" role="status"><strong>✓ ${esc(t("ux_done_title"))}</strong>
+        <ol>${t("py_done_steps").split("|").map(p => `<li>${esc(p)}</li>`).join("")}</ol></div>`;
+      $("#pySucesso").scrollIntoView({ block: "center" });
+    }
+    else $("#pyErro").innerHTML = `<div class="alert warn">${esc(r.dados?.erro || t("err_load"))}</div>`;
+  } finally { botao.disabled = false; botao.textContent = rotulo; }
+});
+
+/* ============================================================
    GERADOR PYTHON
    ============================================================ */
 const gerarScript = debounce(async () => {
@@ -969,6 +1076,7 @@ $("#topo").addEventListener("click", e => { e.preventDefault(); window.scrollTo(
   carregarCatalogo();
   montarKits();
   montarMontador();
+  montarPython();
   gerarScript();
 })();
 </script>

@@ -1,7 +1,7 @@
 """Ponte entre o código do API Atlas e as funções da Vercel (pasta api/).
 
 As funções chamam os módulos de lógica (catalog, kits, kits_extra,
-kits_ibge, kits_i18n, montador e i18n) e devolvem JSON ou o .zip do projeto.
+kits_ibge, kits_i18n, montador, projeto_python e i18n) e devolvem JSON ou o .zip do projeto.
 
 Cada requisição define o idioma em `usar_idioma` antes de chamar a lógica.
 """
@@ -19,6 +19,7 @@ import catalog
 import i18n
 import kits
 import montador
+import projeto_python
 
 PAGINA_PREVIA = 200
 LIMITE_CSV = 8_000_000  # bytes; acima disso a prévia não traz o CSV completo
@@ -237,6 +238,43 @@ def zip_projeto(escolhas: list[dict], titulo: str, idioma: str) -> tuple[bytes |
     if erro:
         return None, erro
     return montador.compactar(montador.arquivos(plano, montador._leiame(plano))), None
+
+
+# ---------- Projeto Python ----------
+
+def _itens_python(escolhas: list[dict], titulo: str) -> tuple[list | None, str, str | None]:
+    """Kits escolhidos -> itens do projeto Python. Aceita todos os kits (cada um tem o código Python)."""
+    por_id = {kit["id"]: kit for kit in kits.KITS}
+    selecao = []
+    for escolha in escolhas:
+        kit = por_id.get(str(escolha.get("id")))
+        if not kit:
+            continue
+        try:
+            valores, _ = valores_do_kit(kit, escolha.get("valores"))
+        except ValueError as erro:
+            return None, "", f"{kits.tr(kit, 'titulo')}: {erro}"
+        selecao.append((kit, valores))
+    if not selecao:
+        return None, "", i18n.t("mont_empty")
+    titulo = (titulo or "").strip()[:60] or i18n.t("py_default_title")
+    return projeto_python.planejar(selecao), titulo, None
+
+
+def resumo_python(escolhas: list[dict], titulo: str, idioma: str) -> dict:
+    usar_idioma(idioma)
+    itens, titulo, erro = _itens_python(escolhas, titulo)
+    if erro:
+        return {"erro": erro}
+    return projeto_python.resumo(itens, titulo)
+
+
+def zip_python(escolhas: list[dict], titulo: str, idioma: str) -> tuple[bytes | None, str | None]:
+    usar_idioma(idioma)
+    itens, titulo, erro = _itens_python(escolhas, titulo)
+    if erro:
+        return None, erro
+    return projeto_python.compactar(projeto_python.arquivos(itens, titulo)), None
 
 
 # ---------- Gerador Python ----------
