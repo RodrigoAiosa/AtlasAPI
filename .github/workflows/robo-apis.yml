@@ -8,6 +8,7 @@ on:
     # Reserva: o GitHub às vezes atrasa ou pula horários agendados. Se a execução
     # das 06:17 já rodou hoje, esta termina sem fazer nada.
     - cron: "43 11 * * *"  # 08:43 em Brasília
+    - cron: "40 12 * * *"  # 09:40 em Brasília (teste; remover depois)
   workflow_dispatch:
     inputs:
       limite:
