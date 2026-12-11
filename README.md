@@ -159,12 +159,12 @@ Todo dia às 06:17 (Brasília) o GitHub Actions roda o `robo/robo_apis.py` (work
 5. **Só entra com HTTP 200.** Isso garante que o link abre, não que a API funcione: o link costuma ser a documentação. Uma API recusada volta a ser testada na execução seguinte, porque continua fora do catálogo.
 6. **Reconfere toda semana:** as APIs que o robô já adicionou são testadas de novo a cada 7 dias. Uma falha só deixa a API no catálogo e anota; duas seguidas tiram a API do catálogo.
 7. **Registra tudo** em `dados/robo_log.csv` e grava as APIs aprovadas em `dados/apis_robo.json`, que o catálogo lê como a primeira fonte extra.
-8. **Guarda o histórico** em `dados/robo_historico.csv`, uma linha por execução: `data_hora_utc`, `execucao`, `num_api_anterior` e `num_api_atual` (tamanho do catálogo antes e depois), `variacao`, `adicionadas`, `recusadas`, `adiadas`, `removidas`, `total_robo` e `fontes_fora_do_ar`. Esse arquivo é separado do log para não se perder quando o log for limpo.
+8. **Guarda o histórico** em `dados/robo_historico.csv`, uma linha por execução: `data_hora_brasilia` (horário de Brasília), `execucao`, `num_api_anterior` e `num_api_atual` (tamanho do catálogo antes e depois), `variacao`, `adicionadas`, `recusadas`, `adiadas`, `removidas`, `total_robo` e `fontes_fora_do_ar`. Esse arquivo é separado do log para não se perder quando o log for limpo.
 9. **Marca a hora:** grava `dados/ultima_atualizacao.json` com a data e a hora da execução e quantas APIs entraram. O site mostra essa informação abaixo dos números do topo, no fuso e no formato de quem visita.
 
 O robô faz o commit no próprio repositório, e a Vercel publica o site atualizado. Para rodar na hora, abra **Actions → Robô diário de APIs → Run workflow**; dá para mudar o limite do dia ali. Para incluir outra lista ou outro repositório de propostas, acrescente um item em `robo/fontes.json`.
 
-Colunas do log: `data_hora_utc`, `execucao`, `etapa` (inicio, fonte, reconferencia, candidata, fim), `fonte`, `nome`, `url`, `categoria`, `autenticacao`, `status_http`, `resultado`, `detalhe`.
+Colunas do log: `data_hora_brasilia` (horário de Brasília), `execucao`, `etapa` (inicio, fonte, reconferencia, candidata, fim), `fonte`, `nome`, `url`, `categoria`, `autenticacao`, `status_http`, `resultado`, `detalhe`.
 
 Valores de `resultado`: `adicionada`; `recusada_status_<código>`; `recusada_sem_resposta`; `adiada_limite_diario`; na reconferência, `mantida`, `falhou_uma_vez` e `removida`.
 

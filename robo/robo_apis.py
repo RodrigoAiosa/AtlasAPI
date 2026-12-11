@@ -23,6 +23,7 @@ import re
 import sys
 import time
 import uuid
+from zoneinfo import ZoneInfo
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -37,7 +38,7 @@ DADOS = RAIZ / "dados" / "apis_robo.json"
 LOG = RAIZ / "dados" / "robo_log.csv"
 ULTIMA = RAIZ / "dados" / "ultima_atualizacao.json"
 HISTORICO = RAIZ / "dados" / "robo_historico.csv"
-CAMPOS_HISTORICO = ["data_hora_utc", "execucao", "num_api_anterior", "num_api_atual", "variacao", "adicionadas",
+CAMPOS_HISTORICO = ["data_hora_brasilia", "execucao", "num_api_anterior", "num_api_atual", "variacao", "adicionadas",
                     "recusadas", "adiadas", "removidas", "total_robo", "fontes_fora_do_ar"]
 LIMITE_DIARIO = int(os.environ.get("LIMITE_DIARIO", "3000"))
 TESTES_SIMULTANEOS = 30
@@ -45,7 +46,7 @@ TESTES_SIMULTANEOS = 30
 # depois de FALHAS_PARA_REMOVER testes seguidos sem HTTP 200 (uma falha só pode ser passageira).
 DIAS_ENTRE_RECONFERENCIAS = 7
 FALHAS_PARA_REMOVER = 2
-CAMPOS_LOG = ["data_hora_utc", "execucao", "etapa", "fonte", "nome", "url", "categoria",
+CAMPOS_LOG = ["data_hora_brasilia", "execucao", "etapa", "fonte", "nome", "url", "categoria",
               "autenticacao", "status_http", "resultado", "detalhe"]
 # Cabeçalhos de navegador comum: muitos sites respondem 403 a quem se identifica como robô.
 NAVEGADOR = {
@@ -268,13 +269,16 @@ def ler_dados() -> list[dict]:
 
 def main() -> int:
     agora = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
-    execucao = agora.strftime("%Y%m%d-%H%M%S-") + uuid.uuid4().hex[:4]
+    # Os CSVs mostram o horário de Brasília; o arquivo lido pelo site continua em UTC.
+    brasilia = agora.astimezone(ZoneInfo("America/Sao_Paulo"))
+    data_hora_brasilia = brasilia.strftime("%Y-%m-%d %H:%M:%S")
+    execucao = brasilia.strftime("%Y%m%d-%H%M%S-") + uuid.uuid4().hex[:4]
     registro: list[dict] = []
 
     def log(etapa, resultado, fonte="", item=None, status="", detalhe=""):
         item = item or {}
         registro.append({
-            "data_hora_utc": agora.isoformat(), "execucao": execucao, "etapa": etapa, "fonte": fonte,
+            "data_hora_brasilia": data_hora_brasilia, "execucao": execucao, "etapa": etapa, "fonte": fonte,
             "nome": item.get("name", ""), "url": item.get("url", ""), "categoria": item.get("category", ""),
             "autenticacao": item.get("auth", ""), "status_http": status, "resultado": resultado, "detalhe": detalhe,
         })
@@ -358,7 +362,7 @@ def main() -> int:
         if novo_historico:
             escritor.writeheader()
         escritor.writerow({
-            "data_hora_utc": agora.isoformat(), "execucao": execucao, "num_api_anterior": anterior,
+            "data_hora_brasilia": data_hora_brasilia, "execucao": execucao, "num_api_anterior": anterior,
             "num_api_atual": atual, "variacao": atual - anterior, "adicionadas": adicionadas,
             "recusadas": len(para_testar) - adicionadas, "adiadas": max(len(candidatas) - LIMITE_DIARIO, 0),
             "removidas": removidas or 0, "total_robo": len(dados), "fontes_fora_do_ar": "; ".join(falhas),
