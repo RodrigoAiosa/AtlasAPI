@@ -66,10 +66,10 @@ As consultas ao Banco Central (kits Selic, IPCA e dólar e Expectativas de merca
 Junta vários kits em um projeto do Power BI (`.pbip`) pronto para abrir. A pessoa escolhe os kits e baixa um `.zip` com:
 
 - uma consulta em Power Query por tabela;
-- a tabela calendário (`dCalendario`) e as dimensões compartilhadas de municípios (`dCenso2022`) e de UFs (`dUF`), incluídas quando necessárias;
+- a tabela calendário (`dCalendario`) e as dimensões compartilhadas de municípios (`dCenso2022`) e de UFs (`dUF`, com sigla e região, ligada também à `dCenso2022`), incluídas quando necessárias;
 - os relacionamentos entre as chaves em comum (`data`, `municipio_id`, `uf_id`, `pais_iso3`, `pais_iso2`); os indicadores de países, o Our World in Data e os feriados no mundo se ligam à dimensão `dPais` quando o kit Países está no projeto;
 - as medidas DAX de cada kit, inclusive as que só fazem sentido quando dois kits estão juntos, como PIB per capita, reunidas na tabela `Medidas` em pastas por tema e, dentro delas, subpastas por kit;
-- uma página de relatório por kit, com cartões, gráficos e tabelas iniciais, mais uma página de resumo;
+- uma página de relatório por kit, com cartões, gráficos e tabelas iniciais, mais uma página de resumo; quando o projeto tem dados por estado ou município, o resumo traz também o mapa dos estados e um filtro por região;
 - uma capa com o título do projeto, os números do modelo, as páginas agrupadas por tema e as fontes dos dados;
 - um design por tema: cada página tem cabeçalho, cor de destaque e fundo próprios do tema do kit (economia, trabalho e renda, municípios, agronegócio, calendário e clima, internacional, conhecimento e pesquisa); com mais de seis temas, a capa organiza os blocos em quatro por linha;
 - as consultas em `.pq`, os scripts em Python e as medidas em `.dax`, para reaproveitar em outro arquivo.
