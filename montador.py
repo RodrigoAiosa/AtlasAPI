@@ -84,14 +84,41 @@ in
     Resultado'''
 
 M_UF = '''let
-    Fonte = Json.Document(Web.Contents("https://apisidra.ibge.gov.br", [
-        RelativePath = "values/t/4099/n3/all/v/4099/p/last"
-    ])),
-    // A primeira linha da resposta traz os nomes das colunas.
-    Tabela = Table.PromoteHeaders(Table.FromRecords(Fonte), [PromoteAllScalars = true]),
-    Colunas = Table.SelectColumns(Tabela, {"Unidade da Federação (Código)", "Unidade da Federação"}),
-    Renomeada = Table.RenameColumns(Colunas, {{"Unidade da Federação (Código)", "uf_id"}, {"Unidade da Federação", "uf_nome"}}),
-    Resultado = Table.TransformColumnTypes(Renomeada, {{"uf_id", Int64.Type}, {"uf_nome", type text}})
+    // As 27 unidades da federação com sigla e região. Lista fixa: não depende de API.
+    Fonte = #table(
+        type table [uf_id = Int64.Type, uf = text, uf_nome = text, regiao = text],
+        {
+            {11, "RO", "Rondônia", "Norte"},
+            {12, "AC", "Acre", "Norte"},
+            {13, "AM", "Amazonas", "Norte"},
+            {14, "RR", "Roraima", "Norte"},
+            {15, "PA", "Pará", "Norte"},
+            {16, "AP", "Amapá", "Norte"},
+            {17, "TO", "Tocantins", "Norte"},
+            {21, "MA", "Maranhão", "Nordeste"},
+            {22, "PI", "Piauí", "Nordeste"},
+            {23, "CE", "Ceará", "Nordeste"},
+            {24, "RN", "Rio Grande do Norte", "Nordeste"},
+            {25, "PB", "Paraíba", "Nordeste"},
+            {26, "PE", "Pernambuco", "Nordeste"},
+            {27, "AL", "Alagoas", "Nordeste"},
+            {28, "SE", "Sergipe", "Nordeste"},
+            {29, "BA", "Bahia", "Nordeste"},
+            {31, "MG", "Minas Gerais", "Sudeste"},
+            {32, "ES", "Espírito Santo", "Sudeste"},
+            {33, "RJ", "Rio de Janeiro", "Sudeste"},
+            {35, "SP", "São Paulo", "Sudeste"},
+            {41, "PR", "Paraná", "Sul"},
+            {42, "SC", "Santa Catarina", "Sul"},
+            {43, "RS", "Rio Grande do Sul", "Sul"},
+            {50, "MS", "Mato Grosso do Sul", "Centro-Oeste"},
+            {51, "MT", "Mato Grosso", "Centro-Oeste"},
+            {52, "GO", "Goiás", "Centro-Oeste"},
+            {53, "DF", "Distrito Federal", "Centro-Oeste"}
+        }
+    ),
+    // Nome com o país, para o mapa localizar o estado sem ambiguidade.
+    Resultado = Table.AddColumn(Fonte, "estado_mapa", each [uf_nome] & ", Brasil", type text)
 in
     Resultado'''
 
@@ -100,7 +127,9 @@ CALENDARIO = {
     "esquema": [("Data", "date"), ("Ano", "int64"), ("Mes", "int64"), ("NomeMes", "string"),
                 ("Trimestre", "int64"), ("AnoMes", "int64")],
 }
-DIM_UF = {"nome": "dUF", "m": M_UF, "dax": "", "esquema": [("uf_id", "int64"), ("uf_nome", "string")]}
+DIM_UF = {"nome": "dUF", "m": M_UF, "dax": "",
+          "esquema": [("uf_id", "int64"), ("uf", "string"), ("uf_nome", "string"), ("regiao", "string"),
+                      ("estado_mapa", "string")]}
 DIM_MUNICIPIO = "censo2022"  # uma linha por município: serve de dimensão geográfica
 
 # Coluna calculada que só existe quando o kit de feriados entra no projeto.
@@ -237,7 +266,9 @@ def planejar(selecao: list[tuple[dict, dict]]) -> dict:
     if {"populacao", "pib_municipios"} <= ids:
         avisos.append("aviso_anos")
     extras = []
-    if any("uf_id" in colunas_de(i) for i in itens):
+    # dUF é a dimensão de estados (sigla, nome e região): entra com dados por UF ou por município.
+    com_uf = any("uf_id" in colunas_de(i) for i in itens) or DIM_MUNICIPIO in ids
+    if com_uf:
         extras.append(dict(DIM_UF, automatica=True))
     com_data = [i for i in itens if ("data", "date") in i["esquema"]]
     extras.append(dict(CALENDARIO, automatica=True))
@@ -255,6 +286,9 @@ def planejar(selecao: list[tuple[dict, dict]]) -> dict:
             relacionamentos.append((item["nome"], "pais_iso3", "dPais", "pais_iso3"))
         if item["kit"]["id"] == "feriados_mundo" and "paises" in ids:
             relacionamentos.append((item["nome"], "pais_iso2", "dPais", "pais_iso2"))
+
+    if com_uf and DIM_MUNICIPIO in ids:
+        relacionamentos.append(("dCenso2022", "uf", "dUF", "uf"))
 
     ligadas = {a for a, _, _, _ in relacionamentos} | {c for _, _, c, _ in relacionamentos}
     soltas = [i["nome"] for i in itens if i["nome"] not in ligadas]
@@ -282,6 +316,12 @@ def modelo(plano: dict) -> dict:
     tabelas = []
     for item in plano["tabelas"]:
         tabela = _tabela(item["nome"], item["esquema"], item["m"])
+        if item["nome"] == "dUF":
+            for coluna in tabela["columns"]:
+                if coluna["name"] == "estado_mapa":
+                    coluna["dataCategory"] = "StateOrProvince"
+                if coluna["name"] == "uf_nome":
+                    coluna["dataCategory"] = "StateOrProvince"
         if item["nome"] == "dCalendario":
             tabela["dataCategory"] = "Time"
             tabela["columns"][0]["isKey"] = True
@@ -705,12 +745,100 @@ def _pagina_pergunta(pergunta: str, por_kit: list[tuple], dono: dict, tabelas: s
                    _cabecalho(pagina, titulo, tema, t("mont_page_question")) + visuais, tema["fundo"])
 
 
+def _grade_area(quantidade: int, x: int, largura_area: int, y: int, altura_area: int, colunas: int) -> list[tuple]:
+    """Caixas em grade dentro de uma área da página (x, largura, y, altura)."""
+    if not quantidade:
+        return []
+    linhas = -(-quantidade // colunas)
+    largura = (largura_area - MARGEM * (colunas - 1)) // colunas
+    altura = min(130, (altura_area - MARGEM * (linhas - 1)) // linhas)
+    return [(x + (i % colunas) * (largura + MARGEM), y + (i // colunas) * (altura + MARGEM), largura, altura)
+            for i in range(quantidade)]
+
+
+def _segmentacao_regiao(pagina: str, indice: int, caixa: tuple) -> dict:
+    """Filtro por região (Norte, Nordeste, Centro-Oeste, Sudeste, Sul) em lista suspensa."""
+    consulta = _Consulta()
+    ref = consulta.coluna("dUF", "regiao")
+    titulo = t("mont_filter_region")
+    return _container(pagina, indice, "regiao", {
+        "visualType": "slicer",
+        "projections": {"Values": [{"queryRef": ref, "active": True}]},
+        "prototypeQuery": consulta.pronta(),
+        "drillFilterOtherVisuals": True,
+        "objects": {
+            "data": _props(mode=_lit("Dropdown")),
+            "header": _props(show=_lit(True), text=_lit(titulo), fontColor=_cor(_TEXTO_SUAVE),
+                             fontFamily=_lit(_FONTE), textSize=_lit(10)),
+            "items": _props(fontColor=_cor(_TEXTO), fontFamily=_lit(_FONTE), textSize=_lit(11)),
+            "selection": _props(selectAllCheckboxEnabled=_lit(True), singleSelect=_lit(False)),
+        },
+        "vcObjects": _moldura(None),
+    }, caixa)
+
+
+def _mapa_estados(pagina: str, indice: int, medida: str, tema: dict, caixa: tuple) -> dict:
+    """Mapa dos estados (filled map) colorido pela medida: tom claro = menor valor, escuro = maior."""
+    consulta = _Consulta()
+    local = consulta.coluna("dUF", "estado_mapa")
+    valor = consulta.medida(TABELA_MEDIDAS, medida)
+    escala = {"FillRule": {
+        "Input": {"Measure": {"Expression": {"SourceRef": {"Entity": TABELA_MEDIDAS}}, "Property": medida}},
+        "FillRule": {"linearGradient2": {
+            "min": {"color": {"Literal": {"Value": f"'{tema['cor_clara']}'"}}},
+            "max": {"color": {"Literal": {"Value": f"'{tema['cor']}'"}}},
+            "nullColoringStrategy": {"strategy": {"Literal": {"Value": "'asZero'"}}},
+        }},
+    }}
+    titulo = t("mont_map_title", measure=medida)
+    return _container(pagina, indice, "mapa", {
+        "visualType": "filledMap",
+        "projections": {"Category": [{"queryRef": local, "active": True}], "Tooltips": [{"queryRef": valor}]},
+        "prototypeQuery": consulta.pronta(),
+        "drillFilterOtherVisuals": True,
+        "objects": {
+            "dataPoint": [{"properties": {"fill": {"solid": {"color": {"expr": escala}}}},
+                           "selector": {"data": [{"dataViewWildcard": {"matchingOption": 1}}]}}],
+            "legend": _props(show=_lit(False)),
+            "mapControls": _props(autoZoom=_lit(True)),
+        },
+        "vcObjects": _moldura(titulo),
+    }, caixa)
+
+
+def _pagina_resumo(destaques: list[tuple], geograficas: list[tuple], tabelas: set) -> dict:
+    """Resumo: cartões principais e, com dados por estado ou município, mapa dos estados e filtro por região."""
+    tema = TEMAS["resumo"]
+    pagina = f"ReportSection{_id('pagina', 'resumo')}"
+    inicio = MARGEM + CABECALHO + MARGEM
+    disponivel = ALTURA - inicio - MARGEM
+    visuais = _cabecalho(pagina, t("mont_page_summary"), tema)
+    if "dUF" in tabelas and geograficas:
+        largura_mapa = 470
+        x_mapa = LARGURA - MARGEM - largura_mapa
+        largura_cartoes = x_mapa - 2 * MARGEM
+        destaques = destaques[:9]
+        caixas = _grade_area(len(destaques), MARGEM, largura_cartoes, inicio, disponivel, colunas=3 if len(destaques) > 4 else 2)
+        visuais += [_cartao(pagina, 2 + i, m, tb, caixa, cor) for i, ((m, tb, cor), caixa) in enumerate(zip(destaques, caixas))]
+        altura_filtro = 64
+        visuais.append(_segmentacao_regiao(pagina, 40, (x_mapa, inicio, largura_mapa, altura_filtro)))
+        medida, chave = geograficas[0]
+        topo_mapa = inicio + altura_filtro + MARGEM
+        visuais.append(_mapa_estados(pagina, 41, medida, TEMAS[chave],
+                                     (x_mapa, topo_mapa, largura_mapa, ALTURA - topo_mapa - MARGEM)))
+    else:
+        destaques = destaques[:12]
+        caixas = _grade(len(destaques), inicio, 130, colunas=4)
+        visuais += [_cartao(pagina, 2 + i, m, tb, caixa, cor) for i, ((m, tb, cor), caixa) in enumerate(zip(destaques, caixas))]
+    return _pagina(pagina, t("mont_page_summary"), 1, visuais, tema["fundo"])
+
+
 def paginas(plano: dict) -> list[dict]:
     """Capa, página de resumo com os principais cartões e uma página por kit, no design do seu tema."""
     dono = {m["name"]: TABELA_MEDIDAS for m in plano["medidas"]}
     tabelas = {tb["nome"] for tb in plano["tabelas"]}
     inicio = MARGEM + CABECALHO + MARGEM
-    resultado, destaques, por_kit = [], [], []
+    resultado, destaques, por_kit, geograficas = [], [], [], []
     for item in plano["tabelas"]:
         kit = item.get("kit", {})
         spec = VISUAIS.get(kit.get("id"))
@@ -723,6 +851,8 @@ def paginas(plano: dict) -> list[dict]:
         titulo = kits.tr(kit, "titulo") if lang() != "pt" else kit["titulo"]
         cartoes = [m for m in spec["cartoes"] if m in dono]
         destaques += [(m, dono[m], cor) for m in cartoes[:2]]
+        if cartoes and {"municipio_id", "uf_id"} & {nome for nome, _ in item["esquema"]}:
+            geograficas.append((cartoes[0], chave))  # medida que pode colorir o mapa dos estados
         visuais = [_cartao(pagina, 2 + i, m, dono[m], caixa, cor)
                    for i, (m, caixa) in enumerate(zip(cartoes, _grade(len(cartoes), inicio, ALTURA_CARTAO)))]
         topo = inicio + (ALTURA_CARTAO + MARGEM if cartoes else 0)
@@ -739,13 +869,7 @@ def paginas(plano: dict) -> list[dict]:
         # A pergunta substitui o resumo: cartões e gráficos dos kits que respondem a ela.
         secoes.append(_pagina_pergunta(plano["pergunta"], por_kit, dono, tabelas))
     elif len(resultado) > 1 and destaques:
-        tema = TEMAS["resumo"]
-        pagina = f"ReportSection{_id('pagina', 'resumo')}"
-        destaques = destaques[:12]
-        caixas = _grade(len(destaques), inicio, 130, colunas=4)
-        cartoes = [_cartao(pagina, 2 + i, m, tb, caixa, cor) for i, ((m, tb, cor), caixa) in enumerate(zip(destaques, caixas))]
-        secoes.append(_pagina(pagina, t("mont_page_summary"), 1,
-                              _cabecalho(pagina, t("mont_page_summary"), tema) + cartoes, tema["fundo"]))
+        secoes.append(_pagina_resumo(destaques, geograficas, tabelas))
     for nome, titulo, visuais, fundo, _ in resultado:
         secoes.append(_pagina(nome, titulo, len(secoes) + 1, visuais, fundo))
     if secoes:
