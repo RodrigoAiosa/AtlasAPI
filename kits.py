@@ -303,8 +303,8 @@ DIVIDE ( [Faturamento], [População] )''',
         {"Valor", "populacao"}
     }),
     // O nome vem como "São Paulo (SP)".
-    ComMunicipio = Table.AddColumn(Renomeada, "municipio", each Text.BeforeDelimiter([municipio_uf], " (", {0, RelativePosition.FromEnd}), type text),
-    ComUF = Table.AddColumn(ComMunicipio, "uf", each Text.BetweenDelimiters([municipio_uf], "(", ")", {0, RelativePosition.FromEnd}, 0), type text),
+    ComMunicipio = Table.AddColumn(Renomeada, "municipio", each let t = Text.Trim([municipio_uf]) in if Text.EndsWith(t, ")") then Text.BeforeDelimiter(t, " (", {0, RelativePosition.FromEnd}) else Text.BeforeDelimiter(t, " - ", {0, RelativePosition.FromEnd}), type text),
+    ComUF = Table.AddColumn(ComMunicipio, "uf", each Text.End(Text.TrimEnd(Text.Trim([municipio_uf]), ")"), 2), type text),
     Numeros = Table.TransformColumns(ComUF, {
         {"municipio_id", Int64.From, Int64.Type},
         {"ano", Int64.From, Int64.Type},
@@ -330,7 +330,8 @@ df = pd.DataFrame(dados[1:]).rename(columns=dados[0])
 df = df[["Município (Código)", "Município", "Ano", "Valor"]]
 df.columns = ["municipio_id", "municipio_uf", "ano", "populacao"]
 # O nome vem como "São Paulo (SP)".
-df[["municipio", "uf"]] = df["municipio_uf"].str.extract(r"^(.*) \\((\\w{2})\\)$")
+df["uf"] = df["municipio_uf"].str.strip().str.rstrip(")").str[-2:]
+df["municipio"] = df["municipio_uf"].str.strip().str.replace(r"\\s*(\\(\\w{2}\\)|-\\s*\\w{2})$", "", regex=True)
 df["municipio_id"] = df["municipio_id"].astype(int)
 df["ano"] = df["ano"].astype(int)
 df["populacao"] = pd.to_numeric(df["populacao"], errors="coerce").astype("Int64")

@@ -87,9 +87,9 @@ def _codigos(caminho, territorio, periodo, dimensoes, medidas, inteiros, paramet
         passo = "Medidas"
     if territorio == "municipio":
         m += [
-            '    // O nome vem como "São Paulo (SP)".',
-            f'    ComMunicipio = Table.AddColumn({passo}, "municipio", each Text.BeforeDelimiter([municipio_uf], " (", {{0, RelativePosition.FromEnd}}), type text),',
-            '    ComUF = Table.AddColumn(ComMunicipio, "uf", each Text.BetweenDelimiters([municipio_uf], "(", ")", {0, RelativePosition.FromEnd}, 0), type text),',
+            '    // O nome vem como "São Paulo (SP)" ou "São Paulo - SP", conforme a versão da API.',
+            f'    ComMunicipio = Table.AddColumn({passo}, "municipio", each let t = Text.Trim([municipio_uf]) in if Text.EndsWith(t, ")") then Text.BeforeDelimiter(t, " (", {{0, RelativePosition.FromEnd}}) else Text.BeforeDelimiter(t, " - ", {{0, RelativePosition.FromEnd}}), type text),',
+            '    ComUF = Table.AddColumn(ComMunicipio, "uf", each Text.End(Text.TrimEnd(Text.Trim([municipio_uf]), ")"), 2), type text),',
         ]
         passo = "ComUF"
     if periodo == "mes":
@@ -147,8 +147,9 @@ def _codigos(caminho, territorio, periodo, dimensoes, medidas, inteiros, paramet
     else:
         py.append(f'df = df.rename(columns={{"valor": "{medidas}"}})')
     if territorio == "municipio":
-        py += ['# O nome vem como "São Paulo (SP)".',
-               'df[["municipio", "uf"]] = df["municipio_uf"].str.extract(r"^(.*) \\((\\w{2})\\)$")']
+        py += ['# O nome vem como "São Paulo (SP)" ou "São Paulo - SP", conforme a versão da API.',
+               'df["uf"] = df["municipio_uf"].str.strip().str.rstrip(")").str[-2:]',
+               'df["municipio"] = df["municipio_uf"].str.strip().str.replace(r"\\s*(\\(\\w{2}\\)|-\\s*\\w{2})$", "", regex=True)']
     if periodo == "mes":
         py += ['# O mês vem como "202609".', 'df["data"] = pd.to_datetime(df["mes_id"], format="%Y%m")']
     if periodo == "trimestre":
@@ -368,6 +369,27 @@ Municípios Abaixo de 90% =
 CALCULATE ( COUNTROWS ( fAlfabetizacao ), fAlfabetizacao[taxa_alfabetizacao] < 90 )''',
     ),
     _kit(
+        "renda_municipios", "💵", "Renda per capita por município (Censo 2022)", "10295",
+        "Rendimento nominal mensal domiciliar per capita, médio e mediano, de cada município no Censo 2022.",
+        "Fato", "fRendaMunicipio",
+        "values/t/10295/n6/all/v/13431,13534/p/2022/c2/6794/c86/95251/c58/95253", "municipio", "ano",
+        {"13431": "renda_media_per_capita", "13534": "renda_mediana_per_capita"},
+        observacao="Uma linha por município (cerca de 5.570), em reais de 2022, para o total da população. São "
+                   "resultados preliminares da amostra do Censo; o IBGE não divulga essa renda por município todo ano.",
+        ponte="Relacione pelo código do município (municipio_id) com o kit Municípios do Brasil. Sobre uma base "
+              "gerada no BI Data Generator, a renda per capita ajuda a separar cidades por poder de compra e "
+              "comparar o ticket médio com a renda local.",
+        visuais=["Mapa da renda per capita por município", "Os 20 municípios de maior e de menor renda",
+                 "Dispersão de renda per capita x alfabetização"],
+        dax='''Renda per Capita Média = AVERAGE ( fRendaMunicipio[renda_media_per_capita] )
+
+Renda per Capita Mediana = AVERAGE ( fRendaMunicipio[renda_mediana_per_capita] )
+
+Municípios Abaixo de Meio Salário Mínimo =
+-- Salário mínimo de 2022: R$ 1.212
+CALCULATE ( COUNTROWS ( fRendaMunicipio ), fRendaMunicipio[renda_media_per_capita] < 606 )''',
+    ),
+    _kit(
         "comercio", "🛒", "Vendas do comércio varejista", "8880",
         "Índice mensal de volume de vendas do comércio varejista no Brasil, pela Pesquisa Mensal de Comércio.",
         "Fato", "fComercio",
@@ -488,6 +510,17 @@ KITS_EN = {
         "ponte": "A social indicator to enrich the municipality dimension: relate by municipio_id and segment the "
                  "results of a BI Data Generator dataset by literacy band.",
         "visuais": ["Literacy rate map", "The 20 municipalities with the lowest rate", "Literacy vs. GDP per capita scatter plot"],
+    },
+    "renda_municipios": {
+        "titulo": "Income per capita by municipality (2022 Census)",
+        "resumo": "Average and median monthly nominal household income per capita of every municipality in the 2022 Census.",
+        "observacao": "One row per municipality (about 5,570), in 2022 reais, for the whole population. These are "
+                      "preliminary sample results of the Census; IBGE does not publish this income by municipality every year.",
+        "ponte": "Relate it by the municipality code (municipio_id) to the Municipalities of Brazil kit. Over a dataset "
+                 "generated in BI Data Generator, income per capita helps split cities by purchasing power and compare "
+                 "the average ticket with local income.",
+        "visuais": ["Income per capita map by municipality", "The 20 richest and poorest municipalities",
+                    "Income per capita vs. literacy scatter plot"],
     },
     "comercio": {
         "titulo": "Retail sales (Brazil)",

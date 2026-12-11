@@ -34,7 +34,7 @@ As regras ficam em `pergunta.py` e não usam IA. A aba existia na versão antiga
 
 ### Kits Power BI
 
-35 kits de APIs; a maioria não exige cadastro nem chave. Os kits com limites específicos os explicam junto aos parâmetros. Em cada kit a pessoa ajusta os parâmetros (período, cidade, moeda, produto, assunto) e recebe:
+36 kits de APIs; a maioria não exige cadastro nem chave. Os kits com limites específicos os explicam junto aos parâmetros. Em cada kit a pessoa ajusta os parâmetros (período, cidade, moeda, produto, assunto) e recebe:
 
 - a consulta em **Power Query (M)**, com colunas nomeadas e tipadas, no formato `RelativePath` que o Power BI Service aceita na atualização agendada;
 - o mesmo resultado em **Python** (`requests` + `pandas`);
@@ -47,7 +47,7 @@ As regras ficam em `pergunta.py` e não usam IA. A aba existia na versão antiga
 | Economia do Brasil | Selic, IPCA e dólar | Banco Central (SGS) |
 | | IPCA: inflação mensal · INPC: inflação mensal · PIB trimestral do Brasil · Vendas do comércio varejista · Produção industrial | IBGE (SIDRA) |
 | Trabalho e renda | Taxa de desemprego por UF · Rendimento médio do trabalho | IBGE (SIDRA) |
-| Municípios | Municípios do Brasil · População por município · Censo 2022: população, área e densidade · PIB dos municípios · Taxa de alfabetização por município | IBGE |
+| Municípios | Municípios do Brasil · População por município · Censo 2022: população, área e densidade · PIB dos municípios · Taxa de alfabetização por município · Renda per capita por município (Censo 2022) | IBGE |
 | Agronegócio | Produção agrícola por UF · Rebanhos por UF | IBGE (SIDRA) |
 | Calendário e clima | Feriados nacionais · Clima histórico · Previsão do tempo para até 16 dias · Qualidade do ar | BrasilAPI · Open-Meteo |
 | Política | Deputados federais | Câmara dos Deputados |
@@ -74,7 +74,7 @@ Junta vários kits em um projeto do Power BI (`.pbip`) pronto para abrir. A pess
 - um design por tema: cada página tem cabeçalho, cor de destaque e fundo próprios do tema do kit (economia, trabalho e renda, municípios, agronegócio, calendário e clima, internacional, conhecimento e pesquisa); com mais de seis temas, a capa organiza os blocos em quatro por linha;
 - as consultas em `.pq`, os scripts em Python e as medidas em `.dax`, para reaproveitar em outro arquivo.
 
-Participam 28 dos 30 kits; ficam fora "Municípios do Brasil" e "Deputados federais", cujas colunas vêm direto da API, sem nomes fixos.
+Participam 34 dos 36 kits; ficam fora "Municípios do Brasil" e "Deputados federais", cujas colunas vêm direto da API, sem nomes fixos.
 
 ### Gerador Python
 

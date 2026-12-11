@@ -709,7 +709,7 @@ function lerCampo(el) { return el.type === "number" ? (el.value === "" ? null : 
 function montarKits() {
   const kits = S.cfg.kits;
   const atual = S.kit && kits.find(k => k.id === S.kit.id) ? S.kit.id : kits[0].id;
-  // Hick/Miller: os 30 kits aparecem em grupos por tema.
+  // Hick/Miller: os kits aparecem em grupos por tema.
   $("#kitSel").innerHTML = S.cfg.temas.map(tema => `<optgroup label="${esc(tema.nome)}">${kits.filter(k => k.tema === tema.id)
     .map(k => `<option value="${k.id}">${k.icone}  ${esc(k.titulo)}</option>`).join("")}</optgroup>`).join("");
   $("#kitSel").value = atual;

@@ -37,6 +37,8 @@ PALAVRAS = {
                r"\bmoedas?\b", r"\bexchange rate", r"\bcurrenc", r"\bdollar"],
     "pib_trimestral": [r"\bcrescimento economico", r"\beconomia brasileira", r"\brecessao", r"\beconomic growth"],
     "desemprego": [r"\bdesempreg", r"\bdesocupac", r"\bmercado de trabalho", r"\bemprego\b", r"\bunemploy"],
+    "renda_municipios": [r"\brenda\b.{0,30}\bper capita", r"\brenda\b.{0,30}\bmunicip", r"\brenda\b.{0,30}\bcidades?\b",
+                         r"\bincome per capita", r"\bincome\b.{0,30}\bmunicipal"],
     "rendimento": [r"\brenda\b", r"\bsalari(?!o minimo)", r"\brendimento", r"\bremunerac", r"\bincome\b", r"\bwages?\b"],
     "populacao": [r"\bpopulac", r"\bhabitantes", r"\bdemograf", r"\bper capita", r"\bpopulation"],
     "censo2022": [r"\bcenso\b", r"\bdensidade", r"\bcensus\b", r"\bdensity"],
