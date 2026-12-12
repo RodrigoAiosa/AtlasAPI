@@ -18952,5 +18952,18 @@
   "adicionada_em": "2026-12-12",
   "conferida_em": "2026-12-12",
   "falhas_seguidas": 0
+ },
+ {
+  "name": "TimeAPI.io",
+  "description": "Free time and timezone API with no key required",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://timeapi.io/",
+  "category": "Development",
+  "fonte_original": "public-apis PR #10250",
+  "adicionada_em": "2026-12-12",
+  "conferida_em": "2026-12-12",
+  "falhas_seguidas": 0
  }
 ]

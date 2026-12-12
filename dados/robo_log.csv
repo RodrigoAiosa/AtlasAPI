@@ -3971,3 +3971,26 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-11 23:30:48,20261211-233048-b6ce,candidata,Wikidata Q48183,German Wikipedia,https://de.wikipedia.org/w/rest.php,Open Data,Unknown,429,recusada_status_429,limite de acessos
 2026-12-11 23:30:48,20261211-233048-b6ce,candidata,Wikidata Q49089,University of Maryland Eastern Shore,https://sso.umes.edu/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
 2026-12-11 23:30:48,20261211-233048-b6ce,fim,,,,,,,concluida,48 APIs adicionadas (HTTP 200); 1185 recusadas; 0 adiadas; 0 removidas na reconferência; total do robô: 1464
+2026-12-12 01:39:08,20261212-013908-4e19,inicio,,,,,,,catalogo_carregado,7665 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-12 01:39:08,20261212-013908-4e19,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,297 APIs na fonte; 159 sem chave; 4 ainda fora do catálogo
+2026-12-12 01:39:08,20261212-013908-4e19,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,214 APIs na fonte; 116 sem chave; 3 ainda fora do catálogo
+2026-12-12 01:39:08,20261212-013908-4e19,fonte,public-apis-dev/public-apis,,,,,,lida,2197 APIs na fonte; 837 sem chave; 0 ainda fora do catálogo
+2026-12-12 01:39:08,20261212-013908-4e19,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 9 ainda fora do catálogo
+2026-12-12 01:39:08,20261212-013908-4e19,fonte,Wikidata (endereços de API),,,,,,fonte_indisponivel,ChunkedEncodingError: Response ended prematurely
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,public-apis PR #10250,TimeAPI.io,https://timeapi.io/,Development,No,200,adicionada,
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,public-apis PR #10188,RideMyPark,https://ridemypark.com/developers,Sports & Fitness,No,403,recusada_status_403,acesso negado (pode ser bloqueio de robôs)
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,public-apis PR #10017,EDmedPrices,https://edmedprices.com/assistants,Health,No,429,recusada_status_429,limite de acessos
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,public-apis PR #9972,DEPLOY,https://registry.deploy.report/docs/v1,Open Data,No,429,recusada_status_429,limite de acessos
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,public-api-lists PR #1064,BestPrintOnDemand,https://bestprintondemand.co/data,Shopping,No,429,recusada_status_429,limite de acessos
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,public-api-lists PR #1063,GLPcompare,https://glpcompare.co/partners,Health,No,429,recusada_status_429,limite de acessos
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,public-api-lists PR #1058,GLP1Prices.co,https://glp1prices.co/developers,Health,No,429,recusada_status_429,limite de acessos
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,toddmotto/public-apis,PlaceKitten,https://placekitten.com/,Animals,No,521,recusada_status_521,a página não respondeu 200
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,toddmotto/public-apis,Zoo Animals,https://zoo-animal-api.herokuapp.com/,Animals,No,404,recusada_status_404,página não existe
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,toddmotto/public-apis,AnonFiles,https://anonfiles.com/docs/api,Cloud Storage & File Sharing,No,,recusada_sem_resposta,ConnectionError
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,toddmotto/public-apis,BayFiles,https://bayfiles.com/docs/api,Cloud Storage & File Sharing,No,,recusada_sem_resposta,ConnectionError
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,toddmotto/public-apis,Age of Empires II,https://age-of-empires-2-api.herokuapp.com,Games & Comics,No,404,recusada_status_404,página não existe
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,toddmotto/public-apis,RPS 101,https://rps101.pythonanywhere.com/api,Games & Comics,No,404,recusada_status_404,página não existe
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,toddmotto/public-apis,Food Standards Agency,http://ratings.food.gov.uk/open-data/en-GB,Government,No,404,recusada_status_404,página não existe
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,toddmotto/public-apis,aztro,https://aztro.sameerkumar.website/,Social,No,404,recusada_status_404,página não existe
+2026-12-12 01:39:08,20261212-013908-4e19,candidata,toddmotto/public-apis,MetaWeather,https://www.metaweather.com/api/,Weather,No,,recusada_sem_resposta,ConnectionError
+2026-12-12 01:39:08,20261212-013908-4e19,fim,,,,,,,concluida,1 APIs adicionadas (HTTP 200); 15 recusadas; 0 adiadas; 0 removidas na reconferência; total do robô: 1465
