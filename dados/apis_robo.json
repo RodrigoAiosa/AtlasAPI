@@ -18965,5 +18965,44 @@
   "adicionada_em": "2026-12-12",
   "conferida_em": "2026-12-12",
   "falhas_seguidas": 0
+ },
+ {
+  "name": "OpenSlotKids",
+  "description": "Licensed child care openings in Texas, confirmed by the providers themselves",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://openslotkids.com",
+  "category": "Government",
+  "fonte_original": "public-apis PR #10257",
+  "adicionada_em": "2026-12-12",
+  "conferida_em": "2026-12-12",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Pet Import Guide",
+  "description": "Pet import rules for 350 routes, checked against official sources",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://petimportguide.com/api/",
+  "category": "Animals",
+  "fonte_original": "public-apis PR #10256",
+  "adicionada_em": "2026-12-12",
+  "conferida_em": "2026-12-12",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "VisaPhotos",
+  "description": "Visa & passport photo specifications for 112 countries: dimensions, DPI, head-position ratios, background colors, glasses/headwear rules. Free JSON API, no key",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://visaphotos.fly.dev/api-docs/",
+  "category": "Photography",
+  "fonte_original": "public-apis PR #10255",
+  "adicionada_em": "2026-12-12",
+  "conferida_em": "2026-12-12",
+  "falhas_seguidas": 0
  }
 ]

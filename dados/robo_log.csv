@@ -3994,3 +3994,28 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-12 01:39:08,20261212-013908-4e19,candidata,toddmotto/public-apis,aztro,https://aztro.sameerkumar.website/,Social,No,404,recusada_status_404,página não existe
 2026-12-12 01:39:08,20261212-013908-4e19,candidata,toddmotto/public-apis,MetaWeather,https://www.metaweather.com/api/,Weather,No,,recusada_sem_resposta,ConnectionError
 2026-12-12 01:39:08,20261212-013908-4e19,fim,,,,,,,concluida,1 APIs adicionadas (HTTP 200); 15 recusadas; 0 adiadas; 0 removidas na reconferência; total do robô: 1465
+2026-12-12 04:07:48,20261212-040748-194d,inicio,,,,,,,catalogo_carregado,7666 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-12 04:07:48,20261212-040748-194d,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,299 APIs na fonte; 161 sem chave; 6 ainda fora do catálogo
+2026-12-12 04:07:48,20261212-040748-194d,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,214 APIs na fonte; 116 sem chave; 3 ainda fora do catálogo
+2026-12-12 04:07:48,20261212-040748-194d,fonte,public-apis-dev/public-apis,,,,,,lida,2197 APIs na fonte; 837 sem chave; 0 ainda fora do catálogo
+2026-12-12 04:07:48,20261212-040748-194d,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 9 ainda fora do catálogo
+2026-12-12 04:07:48,20261212-040748-194d,fonte,Wikidata (endereços de API),,,,,,fonte_indisponivel,HTTPError: 500 Server Error: Internal Server Error for url: https://query.wikidata.org/sparql?query=%0ASELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fendpoint+WHERE+%7B%0A++%3Fitem+wdt%3AP6269+%3Fe
+2026-12-12 04:07:48,20261212-040748-194d,candidata,public-apis PR #10257,OpenSlotKids,https://openslotkids.com,Government,No,200,adicionada,redireciona para https://openslotkids.com/
+2026-12-12 04:07:48,20261212-040748-194d,candidata,public-apis PR #10256,Pet Import Guide,https://petimportguide.com/api/,Animals,No,200,adicionada,
+2026-12-12 04:07:48,20261212-040748-194d,candidata,public-apis PR #10255,VisaPhotos,https://visaphotos.fly.dev/api-docs/,Photography,No,200,adicionada,
+2026-12-12 04:07:48,20261212-040748-194d,candidata,public-apis PR #10188,RideMyPark,https://ridemypark.com/developers,Sports & Fitness,No,403,recusada_status_403,acesso negado (pode ser bloqueio de robôs)
+2026-12-12 04:07:48,20261212-040748-194d,candidata,public-apis PR #10017,EDmedPrices,https://edmedprices.com/assistants,Health,No,429,recusada_status_429,limite de acessos
+2026-12-12 04:07:48,20261212-040748-194d,candidata,public-apis PR #9972,DEPLOY,https://registry.deploy.report/docs/v1,Open Data,No,429,recusada_status_429,limite de acessos
+2026-12-12 04:07:48,20261212-040748-194d,candidata,public-api-lists PR #1064,BestPrintOnDemand,https://bestprintondemand.co/data,Shopping,No,429,recusada_status_429,limite de acessos
+2026-12-12 04:07:48,20261212-040748-194d,candidata,public-api-lists PR #1063,GLPcompare,https://glpcompare.co/partners,Health,No,429,recusada_status_429,limite de acessos
+2026-12-12 04:07:48,20261212-040748-194d,candidata,public-api-lists PR #1058,GLP1Prices.co,https://glp1prices.co/developers,Health,No,429,recusada_status_429,limite de acessos
+2026-12-12 04:07:48,20261212-040748-194d,candidata,toddmotto/public-apis,PlaceKitten,https://placekitten.com/,Animals,No,521,recusada_status_521,a página não respondeu 200
+2026-12-12 04:07:48,20261212-040748-194d,candidata,toddmotto/public-apis,Zoo Animals,https://zoo-animal-api.herokuapp.com/,Animals,No,404,recusada_status_404,página não existe
+2026-12-12 04:07:48,20261212-040748-194d,candidata,toddmotto/public-apis,AnonFiles,https://anonfiles.com/docs/api,Cloud Storage & File Sharing,No,,recusada_sem_resposta,ConnectionError
+2026-12-12 04:07:48,20261212-040748-194d,candidata,toddmotto/public-apis,BayFiles,https://bayfiles.com/docs/api,Cloud Storage & File Sharing,No,,recusada_sem_resposta,ConnectionError
+2026-12-12 04:07:48,20261212-040748-194d,candidata,toddmotto/public-apis,Age of Empires II,https://age-of-empires-2-api.herokuapp.com,Games & Comics,No,404,recusada_status_404,página não existe
+2026-12-12 04:07:48,20261212-040748-194d,candidata,toddmotto/public-apis,RPS 101,https://rps101.pythonanywhere.com/api,Games & Comics,No,404,recusada_status_404,página não existe
+2026-12-12 04:07:48,20261212-040748-194d,candidata,toddmotto/public-apis,Food Standards Agency,http://ratings.food.gov.uk/open-data/en-GB,Government,No,404,recusada_status_404,página não existe
+2026-12-12 04:07:48,20261212-040748-194d,candidata,toddmotto/public-apis,aztro,https://aztro.sameerkumar.website/,Social,No,404,recusada_status_404,página não existe
+2026-12-12 04:07:48,20261212-040748-194d,candidata,toddmotto/public-apis,MetaWeather,https://www.metaweather.com/api/,Weather,No,,recusada_sem_resposta,ConnectionError
+2026-12-12 04:07:48,20261212-040748-194d,fim,,,,,,,concluida,3 APIs adicionadas (HTTP 200); 15 recusadas; 0 adiadas; 0 removidas na reconferência; total do robô: 1468
