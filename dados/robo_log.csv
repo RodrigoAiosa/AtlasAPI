@@ -6422,3 +6422,35 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-13 02:39:55,20261213-023955-42ce,candidata,Wikidata Q48183,German Wikipedia,https://de.wikipedia.org/w/rest.php,Open Data,Unknown,429,recusada_status_429,limite de acessos
 2026-12-13 02:39:55,20261213-023955-42ce,candidata,Wikidata Q49089,University of Maryland Eastern Shore,https://sso.umes.edu/idp/shibboleth,Open Data,Unknown,,recusada_sem_resposta,ConnectTimeout
 2026-12-13 02:39:55,20261213-023955-42ce,fim,,,,,,,concluida,4 APIs adicionadas (HTTP 200); 1184 recusadas; 0 adiadas; 0 removidas na reconferência; total do robô: 1488
+2026-12-13 14:32:08,20261213-143208-aadf,inicio,,,,,,,catalogo_carregado,7717 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-13 14:32:08,20261213-143208-aadf,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,298 APIs na fonte; 162 sem chave; 11 ainda fora do catálogo
+2026-12-13 14:32:08,20261213-143208-aadf,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,214 APIs na fonte; 122 sem chave; 5 ainda fora do catálogo
+2026-12-13 14:32:08,20261213-143208-aadf,fonte,public-apis-dev/public-apis,,,,,,lida,2227 APIs na fonte; 856 sem chave; 0 ainda fora do catálogo
+2026-12-13 14:32:08,20261213-143208-aadf,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 9 ainda fora do catálogo
+2026-12-13 14:32:08,20261213-143208-aadf,fonte,Wikidata (endereços de API),,,,,,fonte_indisponivel,JSONDecodeError: Invalid control character at: line 1857216 column 41 (char 58113282)
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-apis PR #10341,Common Crawl,https://index.commoncrawl.org/,Development,No,200,adicionada,
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-apis PR #10332,asicordx Developer Tools API,https://tool.asicordx.com/dev/api.html,Development,No,200,adicionada,
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-apis PR #10328,LLM Latency Tracker,https://llmlatency.dev/data,Machine Learning,No,200,adicionada,
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-apis PR #10327,Passport Photo Requirements,https://visaphotos.app/openapi.json,Open Data,No,200,adicionada,
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-apis PR #10325,Motor Yearbook,https://motoryearbook.com/developers,Vehicle,No,200,adicionada,
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-apis PR #10323,Beautiful Trains,https://beautifultrains.app/developers,Transportation,No,200,adicionada,
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-apis PR #10321,Internet Aesthetics,https://internetaesthetics.com/agents/#files,Art & Design,No,200,adicionada,
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-apis PR #10316,AI Pricing Guru,https://www.aipricing.guru/api-docs/,Machine Learning,No,200,adicionada,
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-apis PR #10315,Zenless Zone Zero Codes,https://zenlesscodes.com/about/#api,Games & Comics,No,200,adicionada,
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-apis PR #10310,CagePixel,https://cagepixel.com/api/,Games & Comics,No,200,adicionada,
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-apis PR #10188,RideMyPark,https://ridemypark.com/developers,Sports & Fitness,No,403,recusada_status_403,acesso negado (pode ser bloqueio de robôs)
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-api-lists PR #1058,GLP1Prices.co,https://glp1prices.co/developers,Health,No,429,recusada_status_429,limite de acessos
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-api-lists PR #1134,compare.ac,https://compare.ac/data,Open Data,No,429,recusada_status_429,limite de acessos
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-api-lists PR #1131,PeptideCompare.co,https://peptidecompare.co/developers,Health,No,429,recusada_status_429,limite de acessos
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-api-lists PR #1064,BestPrintOnDemand,https://bestprintondemand.co/data,Shopping,No,429,recusada_status_429,limite de acessos
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,public-api-lists PR #1063,GLPcompare,https://glpcompare.co/partners,Health,No,429,recusada_status_429,limite de acessos
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,toddmotto/public-apis,PlaceKitten,https://placekitten.com/,Animals,No,521,recusada_status_521,a página não respondeu 200
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,toddmotto/public-apis,Zoo Animals,https://zoo-animal-api.herokuapp.com/,Animals,No,404,recusada_status_404,página não existe
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,toddmotto/public-apis,AnonFiles,https://anonfiles.com/docs/api,Cloud Storage & File Sharing,No,,recusada_sem_resposta,ConnectionError
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,toddmotto/public-apis,BayFiles,https://bayfiles.com/docs/api,Cloud Storage & File Sharing,No,,recusada_sem_resposta,ConnectionError
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,toddmotto/public-apis,Age of Empires II,https://age-of-empires-2-api.herokuapp.com,Games & Comics,No,404,recusada_status_404,página não existe
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,toddmotto/public-apis,RPS 101,https://rps101.pythonanywhere.com/api,Games & Comics,No,404,recusada_status_404,página não existe
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,toddmotto/public-apis,Food Standards Agency,http://ratings.food.gov.uk/open-data/en-GB,Government,No,404,recusada_status_404,página não existe
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,toddmotto/public-apis,aztro,https://aztro.sameerkumar.website/,Social,No,404,recusada_status_404,página não existe
+2026-12-13 14:32:08,20261213-143208-aadf,candidata,toddmotto/public-apis,MetaWeather,https://www.metaweather.com/api/,Weather,No,,recusada_sem_resposta,ConnectionError
+2026-12-13 14:32:08,20261213-143208-aadf,fim,,,,,,,concluida,10 APIs adicionadas (HTTP 200); 15 recusadas; 0 adiadas; 0 removidas na reconferência; total do robô: 1498
