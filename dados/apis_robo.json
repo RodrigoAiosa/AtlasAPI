@@ -19212,5 +19212,57 @@
   "adicionada_em": "2026-12-13",
   "conferida_em": "2026-12-13",
   "falhas_seguidas": 0
+ },
+ {
+  "name": "NPIData",
+  "description": "U.S. Healthcare NPI lookup unifying CMS NPPES v2.1, Medicare PECOS, Part B & OIG LEIE exclusions",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://npidata.net/api-docs/",
+  "category": "Health",
+  "fonte_original": "public-apis PR #10306",
+  "adicionada_em": "2026-12-13",
+  "conferida_em": "2026-12-13",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "AwardClaw",
+  "description": "US credit card welcome offer history, live transfer bonuses, bonuses since 2016, transfer partners",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://www.awardclaw.com/mcp",
+  "category": "Finance",
+  "fonte_original": "public-apis PR #10302",
+  "adicionada_em": "2026-12-13",
+  "conferida_em": "2026-12-13",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "PublicHolidaysEU",
+  "description": "Public holidays for 27 European countries, 2025-2028, from primary government sources",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://www.publicholidayseu.com/sources#api",
+  "category": "Calendar",
+  "fonte_original": "public-apis PR #10301",
+  "adicionada_em": "2026-12-13",
+  "conferida_em": "2026-12-13",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "API Bharat",
+  "description": "Free Indian APIs for PIN codes, IFSC, GST, RTO, holidays and location data",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://apibharat.com/docs",
+  "category": "Government",
+  "fonte_original": "public-apis PR #10261",
+  "adicionada_em": "2026-12-13",
+  "conferida_em": "2026-12-13",
+  "falhas_seguidas": 0
  }
 ]
