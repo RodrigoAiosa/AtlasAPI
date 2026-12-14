@@ -337,8 +337,13 @@ def catalogo(idioma: str) -> dict:
         return {"erro": i18n.t(erro.key), "dica": i18n.t("err_hint"), "apis": []}
     saude = _saude()
     estados = saude.get("apis", {})
-    apis = []
+    apis, removidas = [], 0
     for item in linhas:
+        # Fora do ar em dois testes semanais seguidos: sai do site até o link voltar.
+        estado = estados.get(catalog._url_key(str(item.get("url") or "")), {}) if item.get("url") else {}
+        if estado.get("e") == "fora" and int(estado.get("f", 1)) >= 2:
+            removidas += 1
+            continue
         descricao = str(item.get("description") or "")
         categoria = str(item.get("category") or "")
         registro = {
@@ -360,7 +365,7 @@ def catalogo(idioma: str) -> dict:
             registro["st"] = 1 if e == "online" else 0
         apis.append(registro)
     aviso = i18n.t("sources_partial", sources=", ".join(falhas)) if falhas else ""
-    resumo_saude = {"conferida_em": saude["conferida_em"]} if saude.get("conferida_em") else {}
+    resumo_saude = {"conferida_em": saude["conferida_em"], "removidas": removidas} if saude.get("conferida_em") else {}
     return {"apis": apis, "aviso": aviso, "atualizacao": _ultima_atualizacao(), "saude": resumo_saude}
 
 

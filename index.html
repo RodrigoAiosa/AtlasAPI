@@ -605,7 +605,8 @@ function badge(rotulo, valor) {
 }
 
 // Teste semanal do link: a.st = 1 (online), 0 (fora do ar); sem a.st, não deu para confirmar.
-try { S.esconderFora = localStorage.getItem("esconderFora") === "1"; } catch { S.esconderFora = false; }
+// Por padrão as APIs fora do ar ficam escondidas; o visitante pode mostrar (a escolha fica no navegador).
+try { S.esconderFora = localStorage.getItem("esconderFora") !== "0"; } catch { S.esconderFora = true; }
 const visivel = a => !(S.esconderFora && a.st === 0);
 function dataCurta(iso) {
   const d = iso ? new Date(iso) : null;
@@ -620,7 +621,9 @@ function seloSaude(a) {
 function barraSaude() {
   const fora = (S.apis || []).filter(a => a.st === 0).length;
   if (!S.saude?.conferida_em) return "";
-  return `<div class="saude-barra"><span>${esc(t("health_summary", { date: dataCurta(S.saude.conferida_em) }))}</span>
+  const saiu = Number(S.saude.removidas || 0);
+  const resumo = t("health_summary", { date: dataCurta(S.saude.conferida_em) }) + (saiu ? " " + t("health_removed", { n: num(saiu) }) : "");
+  return `<div class="saude-barra"><span>${esc(resumo)}</span>
     ${fora ? `<label><input type="checkbox" id="esconderFora"${S.esconderFora ? " checked" : ""}>${esc(t("health_hide", { n: num(fora) }))}</label>` : ""}</div>`;
 }
 

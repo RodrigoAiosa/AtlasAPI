@@ -8,7 +8,9 @@ esconder as quebradas, se o visitante quiser.
 Estados:
 - online: o link respondeu 2xx (depois de seguir os redirecionamentos);
 - fora: o link não existe mais (404, 410), o site não responde ou dá erro de servidor,
-  mesmo depois das novas tentativas e de um segundo teste no fim da execução;
+  mesmo depois das novas tentativas e de um segundo teste no fim da execução.
+  "f" conta os testes semanais seguidos em que ficou fora; com SEMANAS_PARA_SAIR,
+  a API deixa de aparecer no site (volta sozinha se o link voltar a responder);
 - incerto: o site respondeu, mas recusou o teste (401, 403, 405, 429 e outros 4xx).
   Muitos sites bloqueiam robôs; isso não quer dizer que a API esteja fora do ar,
   então essas ficam sem selo.
@@ -36,6 +38,8 @@ CAMPOS_HISTORICO = ["data_hora_brasilia", "testadas", "online", "fora", "incerto
 TESTES_SIMULTANEOS = 50
 # Quem falhou no primeiro teste ganha um segundo, alguns minutos depois, antes de ser marcado "fora".
 ESPERA_SEGUNDO_TESTE = 60
+# Testes semanais seguidos fora do ar para a API sair do site.
+SEMANAS_PARA_SAIR = 2
 
 
 def estado(status: int | None) -> str:
@@ -84,7 +88,9 @@ def main() -> int:
         # Desde quando está fora do ar (para saber se é queda recente ou link morto há tempo).
         if e == "fora":
             antes = anteriores.get(chave, {})
-            registro["desde"] = antes.get("desde") if antes.get("e") == "fora" and antes.get("desde") else agora.date().isoformat()
+            seguida = antes.get("e") == "fora"
+            registro["desde"] = antes.get("desde") if seguida and antes.get("desde") else agora.date().isoformat()
+            registro["f"] = int(antes.get("f", 1)) + 1 if seguida else 1
         saida[chave] = registro
 
     SAUDE.parent.mkdir(exist_ok=True)
