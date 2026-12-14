@@ -19394,5 +19394,83 @@
   "adicionada_em": "2026-12-13",
   "conferida_em": "2026-12-13",
   "falhas_seguidas": 0
+ },
+ {
+  "name": "Rielx",
+  "description": "Verified Chile and LatAm public data (companies, fuel, wages, healthcare, macro) with provenance",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "No",
+  "url": "https://rielx.ai/devs",
+  "category": "Open Data",
+  "fonte_original": "public-apis PR #10355",
+  "adicionada_em": "2026-12-14",
+  "conferida_em": "2026-12-14",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "University of Science and Technology of China",
+  "description": "university in Hefei, China",
+  "auth": "Unknown",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://idp.ustc.edu.cn/idp/shibboleth",
+  "category": "Open Data",
+  "fonte_original": "Wikidata Q1074103",
+  "adicionada_em": "2026-12-14",
+  "conferida_em": "2026-12-14",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Universidade do Extremo Sul Catarinense",
+  "description": "academic publisher",
+  "auth": "Unknown",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://idp.unesc.net/idp/shibboleth",
+  "category": "Open Data",
+  "fonte_original": "Wikidata Q2495752",
+  "adicionada_em": "2026-12-14",
+  "conferida_em": "2026-12-14",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "OpenHistoricalMap",
+  "description": "collaborative project to create a freely licensed online database of historical world geography based on OpenStreetMap technology",
+  "auth": "Unknown",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://www.openhistoricalmap.org/",
+  "category": "Open Data",
+  "fonte_original": "Wikidata Q25384440",
+  "adicionada_em": "2026-12-14",
+  "conferida_em": "2026-12-14",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Listen Notes",
+  "description": "podcast search engine and database",
+  "auth": "Unknown",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://www.listennotes.com/en/api/",
+  "category": "Open Data",
+  "fonte_original": "Wikidata Q104418762",
+  "adicionada_em": "2026-12-14",
+  "conferida_em": "2026-12-14",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Wikimedia Commons Query Service",
+  "description": "fork of WDQS for Wikimedia Commons",
+  "auth": "Unknown",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://commons-query.wikimedia.org/sparql",
+  "category": "Open Data",
+  "fonte_original": "Wikidata Q107997224",
+  "adicionada_em": "2026-12-14",
+  "conferida_em": "2026-12-14",
+  "falhas_seguidas": 0
  }
 ]
