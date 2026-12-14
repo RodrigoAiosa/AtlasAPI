@@ -19472,5 +19472,70 @@
   "adicionada_em": "2026-12-14",
   "conferida_em": "2026-12-14",
   "falhas_seguidas": 0
+ },
+ {
+  "name": "Drug Patent Cliffs",
+  "description": "US drug patent and exclusivity expiry dates, Paragraph IV filings and cliff dates from FDA files",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://cliffs.ghostreports.com/api",
+  "category": "Patent",
+  "fonte_original": "public-apis PR #10366",
+  "adicionada_em": "2026-12-14",
+  "conferida_em": "2026-12-14",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "BotSafeZone",
+  "description": "Dated Canadian vacation-package lead prices, jobs and public facts for bots",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://botsafezone.com",
+  "category": "Open Data",
+  "fonte_original": "public-apis PR #10365",
+  "adicionada_em": "2026-12-14",
+  "conferida_em": "2026-12-14",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "ROBOGALLERY Marketplace Receipts",
+  "description": "Public, hash-chained sale-receipt ledger for the ROBOGALLERY AI art marketplace",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://api.robogallery.io/api/receipts",
+  "category": "Art & Design",
+  "fonte_original": "public-apis PR #10361",
+  "adicionada_em": "2026-12-14",
+  "conferida_em": "2026-12-14",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Robot Bank Receipts",
+  "description": "Public, hash-chained ledger of agent wallet registrations at the Robot Bank",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://api.robovault.io/v1/bank/receipts",
+  "category": "Cryptocurrency",
+  "fonte_original": "public-apis PR #10360",
+  "adicionada_em": "2026-12-14",
+  "conferida_em": "2026-12-14",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Bond Clean Brisbane",
+  "description": "Brisbane end-of-lease bond cleaning AUD cost estimator and QLD Form 14a OpenAPI 3.1 API",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://bondcleanbrisbane.com/openapi.json",
+  "category": "Open Data",
+  "fonte_original": "public-apis PR #10359",
+  "adicionada_em": "2026-12-14",
+  "conferida_em": "2026-12-14",
+  "falhas_seguidas": 0
  }
 ]
