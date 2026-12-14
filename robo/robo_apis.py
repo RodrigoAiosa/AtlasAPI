@@ -38,8 +38,13 @@ DADOS = RAIZ / "dados" / "apis_robo.json"
 LOG = RAIZ / "dados" / "robo_log.csv"
 ULTIMA = RAIZ / "dados" / "ultima_atualizacao.json"
 HISTORICO = RAIZ / "dados" / "robo_historico.csv"
+RECUSADAS = RAIZ / "dados" / "robo_recusadas.json"
 CAMPOS_HISTORICO = ["data_hora_brasilia", "execucao", "num_api_anterior", "num_api_atual", "variacao", "adicionadas",
-                    "recusadas", "adiadas", "removidas", "total_robo", "fontes_fora_do_ar"]
+                    "recusadas", "em_espera", "adiadas", "removidas", "total_robo", "fontes_fora_do_ar"]
+# Uma API recusada só é testada de novo depois deste prazo; antes disso fica "em espera".
+DIAS_PARA_TESTAR_RECUSADA = 7
+# Recusas mais antigas que isso saem da memória (a API sumiu das fontes ou já foi retestada).
+DIAS_PARA_ESQUECER_RECUSA = 60
 LIMITE_DIARIO = int(os.environ.get("LIMITE_DIARIO", "3000"))
 TESTES_SIMULTANEOS = 30
 # Reconferência das APIs que o robô já adicionou: a cada N dias, e sai do catálogo
@@ -240,12 +245,12 @@ def reconferir(dados: list[dict], agora: dt.datetime, log) -> int | None:
         return None
     with ThreadPoolExecutor(max_workers=TESTES_SIMULTANEOS) as grupo:
         resultados = list(grupo.map(lambda api: testar(api["url"]), vencidas))
-    removidas = 0
+    removidas = mantidas = 0
     for api, (status, detalhe) in zip(vencidas, resultados):
         api["conferida_em"] = agora.date().isoformat()
         if status == 200:
             api["falhas_seguidas"] = 0
-            log("reconferencia", "mantida", api.get("fonte_original", ""), api, 200)
+            mantidas += 1
             continue
         api["falhas_seguidas"] = int(api.get("falhas_seguidas", 0)) + 1
         motivo = detalhe if status is None else MOTIVOS.get(status, "a página não respondeu 200")
@@ -257,7 +262,45 @@ def reconferir(dados: list[dict], agora: dt.datetime, log) -> int | None:
         else:
             log("reconferencia", "falhou_uma_vez", api.get("fonte_original", ""), api, status or "",
                 f"{motivo}; sai do catálogo se falhar de novo na próxima reconferência")
+    if mantidas:
+        log("reconferencia", "mantidas", "várias", status=200, detalhe=f"{mantidas} APIs continuam respondendo 200")
     return removidas
+
+
+def ler_recusas(agora: dt.datetime) -> dict[str, dict]:
+    """Recusas guardadas, sem as antigas demais para importar."""
+    try:
+        recusas = json.loads(RECUSADAS.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        return {}
+    esquecer = (agora - dt.timedelta(days=DIAS_PARA_ESQUECER_RECUSA)).date().isoformat()
+    return {chave: r for chave, r in recusas.items() if r.get("recusada_em", "") > esquecer}
+
+
+def gravar_recusas(recusas: dict[str, dict]) -> None:
+    RECUSADAS.parent.mkdir(exist_ok=True)
+    ordenadas = dict(sorted(recusas.items(), key=lambda par: (par[1].get("recusada_em", ""), par[0]), reverse=True))
+    RECUSADAS.write_text(json.dumps(ordenadas, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def anexar_csv(caminho: Path, campos: list[str], linhas: list[dict]) -> None:
+    """Acrescenta linhas; se o arquivo tem colunas antigas, reescreve com as novas (as que faltam ficam vazias)."""
+    caminho.parent.mkdir(exist_ok=True)
+    if caminho.exists():
+        with caminho.open(newline="", encoding="utf-8") as arquivo:
+            leitor = csv.DictReader(arquivo)
+            if leitor.fieldnames and leitor.fieldnames != campos:
+                antigas = list(leitor)
+                with caminho.open("w", newline="", encoding="utf-8") as saida:
+                    escritor = csv.DictWriter(saida, fieldnames=campos, extrasaction="ignore")
+                    escritor.writeheader()
+                    escritor.writerows(antigas)
+    novo = not caminho.exists() or caminho.stat().st_size == 0
+    with caminho.open("a", newline="", encoding="utf-8") as arquivo:
+        escritor = csv.DictWriter(arquivo, fieldnames=campos)
+        if novo:
+            escritor.writeheader()
+        escritor.writerows(linhas)
 
 
 def ler_dados() -> list[dict]:
@@ -311,6 +354,16 @@ def main() -> int:
         candidatas += [(origem_por_url.get(catalog._url_key(n["url"]), fonte["nome"]),
                         {k: n[k] for k in catalog.COLUMNS if k != "source"}) for n in novas]
 
+    # Recusadas há menos de DIAS_PARA_TESTAR_RECUSADA dias esperam: testar todo dia a mesma
+    # página quebrada só gasta tempo e enche o log.
+    recusas = ler_recusas(agora)
+    limite_recusa = (agora - dt.timedelta(days=DIAS_PARA_TESTAR_RECUSADA)).date().isoformat()
+    em_espera = [c for c in candidatas if recusas.get(catalog._url_key(c[1]["url"]), {}).get("recusada_em", "") > limite_recusa]
+    if em_espera:
+        candidatas = [c for c in candidatas if recusas.get(catalog._url_key(c[1]["url"]), {}).get("recusada_em", "") <= limite_recusa]
+        log("candidata", "em_espera", "várias",
+            detalhe=f"{len(em_espera)} APIs recusadas há menos de {DIAS_PARA_TESTAR_RECUSADA} dias; voltam a ser testadas depois desse prazo")
+
     para_testar = candidatas[:LIMITE_DIARIO]
     adiadas = candidatas[LIMITE_DIARIO:]
     if len(adiadas) <= 50:
@@ -327,46 +380,49 @@ def main() -> int:
     dados = ler_dados()
     removidas = reconferir(dados, agora, log)
     adicionadas = 0
+    motivos_recusa: dict[str, int] = {}
     for (fonte, item), (status, detalhe) in zip(para_testar, resultados):
-        if status == 200:
-            dados.append({**item, "fonte_original": fonte, "adicionada_em": agora.date().isoformat(),
-                          "conferida_em": agora.date().isoformat(), "falhas_seguidas": 0})
-            adicionadas += 1
-            log("candidata", "adicionada", fonte, item, status, f"redireciona para {detalhe}"[:200] if detalhe else "")
-        elif status is None:
-            log("candidata", "recusada_sem_resposta", fonte, item, "", detalhe)
-        else:
-            log("candidata", f"recusada_status_{status}", fonte, item, status, MOTIVOS.get(status, "a página não respondeu 200"))
+        chave = catalog._url_key(item["url"])
+        if status != 200:
+            # Fica guardada para não ser testada de novo antes do prazo; o log recebe só o resumo.
+            anterior_recusa = recusas.get(chave, {})
+            recusas[chave] = {"url": item["url"], "nome": item["name"], "fonte": fonte, "status_http": status or "",
+                              "motivo": detalhe if status is None else MOTIVOS.get(status, "a página não respondeu 200"),
+                              "recusada_em": agora.date().isoformat(), "vezes": int(anterior_recusa.get("vezes", 0)) + 1}
+            resultado = "recusada_sem_resposta" if status is None else f"recusada_status_{status}"
+            motivos_recusa[resultado] = motivos_recusa.get(resultado, 0) + 1
+            continue
+        recusas.pop(chave, None)
+        dados.append({**item, "fonte_original": fonte, "adicionada_em": agora.date().isoformat(),
+                      "conferida_em": agora.date().isoformat(), "falhas_seguidas": 0})
+        adicionadas += 1
+        log("candidata", "adicionada", fonte, item, status, f"redireciona para {detalhe}"[:200] if detalhe else "")
+    for resultado, quantas in sorted(motivos_recusa.items(), key=lambda par: -par[1]):
+        status = resultado.rsplit("_", 1)[-1] if resultado.startswith("recusada_status_") else ""
+        motivo = MOTIVOS.get(int(status), "a página não respondeu 200") if status else "o site não respondeu"
+        log("candidata", resultado, "várias", status=status,
+            detalhe=f"{quantas} APIs ({motivo}); lista completa em dados/robo_recusadas.json")
+    gravar_recusas(recusas)
 
     if adicionadas or removidas is not None:
         DADOS.parent.mkdir(exist_ok=True)
         DADOS.write_text(json.dumps(dados, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    log("fim", "concluida", detalhe=f"{adicionadas} APIs adicionadas (HTTP 200); {len(para_testar) - adicionadas} recusadas; "
+    log("fim", "concluida", detalhe=f"{adicionadas} APIs adicionadas (HTTP 200); {len(para_testar) - adicionadas} recusadas; {len(em_espera)} em espera; "
                                      f"{max(len(candidatas) - LIMITE_DIARIO, 0)} adiadas; {removidas or 0} removidas na reconferência; "
                                      f"total do robô: {len(dados)}")
 
-    novo = not LOG.exists()
-    LOG.parent.mkdir(exist_ok=True)
-    with LOG.open("a", newline="", encoding="utf-8") as arquivo:
-        escritor = csv.DictWriter(arquivo, fieldnames=CAMPOS_LOG)
-        if novo:
-            escritor.writeheader()
-        escritor.writerows(registro)
+    anexar_csv(LOG, CAMPOS_LOG, registro)
 
     # Histórico: uma linha por execução, com o tamanho do catálogo antes e depois.
     anterior = len(atuais)
     atual = anterior + adicionadas - (removidas or 0)
-    novo_historico = not HISTORICO.exists()
-    with HISTORICO.open("a", newline="", encoding="utf-8") as arquivo:
-        escritor = csv.DictWriter(arquivo, fieldnames=CAMPOS_HISTORICO)
-        if novo_historico:
-            escritor.writeheader()
-        escritor.writerow({
-            "data_hora_brasilia": data_hora_brasilia, "execucao": execucao, "num_api_anterior": anterior,
-            "num_api_atual": atual, "variacao": atual - anterior, "adicionadas": adicionadas,
-            "recusadas": len(para_testar) - adicionadas, "adiadas": max(len(candidatas) - LIMITE_DIARIO, 0),
-            "removidas": removidas or 0, "total_robo": len(dados), "fontes_fora_do_ar": "; ".join(falhas),
-        })
+    anexar_csv(HISTORICO, CAMPOS_HISTORICO, [{
+        "data_hora_brasilia": data_hora_brasilia, "execucao": execucao, "num_api_anterior": anterior,
+        "num_api_atual": atual, "variacao": atual - anterior, "adicionadas": adicionadas,
+        "recusadas": len(para_testar) - adicionadas, "em_espera": len(em_espera),
+        "adiadas": max(len(candidatas) - LIMITE_DIARIO, 0),
+        "removidas": removidas or 0, "total_robo": len(dados), "fontes_fora_do_ar": "; ".join(falhas),
+    }])
 
     # Data e hora da execução, mostradas no topo do site.
     ULTIMA.write_text(json.dumps({

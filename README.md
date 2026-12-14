@@ -150,23 +150,23 @@ Algumas fontes não informam autenticação, HTTPS ou CORS; nesses cartões o ca
 
 ## Robô diário de APIs
 
-Todo dia às 06:17 (Brasília) o GitHub Actions roda o `robo/robo_apis.py` (workflow `.github/workflows/robo-apis.yml`). A regra é ter o máximo de APIs que funcionam:
+Todo dia às 06:17 (Brasília), com reserva às 08:43, o GitHub Actions roda o `robo/robo_apis.py` (workflow `.github/workflows/robo-apis.yml`). A regra é ter o máximo de APIs que funcionam:
 
 1. **Procura muito:** lê as fontes de `robo/fontes.json`, nesta ordem: as propostas (pull requests) abertas nos repositórios public-apis e public-api-lists, onde APIs novas são sugeridas todo dia; outras listas no mesmo formato; e o **Wikidata**, com os itens que têm "endereço da API" (propriedade P6269) e não foram encerrados. Do Wikidata ficam de fora os endereços `api.php` (milhares de wikis), e as APIs entram com autenticação "não informada", porque o Wikidata não traz essa informação.
 2. **Só gratuitas e sem chave:** fica com as APIs de autenticação "No" que o catálogo ainda não tem (no Wikidata, as de autenticação não informada, que precisam passar no teste do link).
 3. **Testa como um navegador:** abre o link com cabeçalhos de navegador comum, porque muitos sites recusam quem se identifica como robô. Até 3.000 por dia, 30 ao mesmo tempo; o resto fica para o dia seguinte.
 4. **Tenta de novo:** site sem resposta ganha mais uma tentativa depois de 3 segundos; 429 e erros 5xx ganham mais duas, depois de 5 e 20 segundos.
-5. **Só entra com HTTP 200.** Isso garante que o link abre, não que a API funcione: o link costuma ser a documentação. Uma API recusada volta a ser testada na execução seguinte, porque continua fora do catálogo.
+5. **Só entra com HTTP 200.** Isso garante que o link abre, não que a API funcione: o link costuma ser a documentação. Uma API recusada fica guardada em `dados/robo_recusadas.json` (link, motivo, data e quantas vezes foi recusada) e só volta a ser testada depois de 7 dias; até lá conta como "em espera".
 6. **Reconfere toda semana:** as APIs que o robô já adicionou são testadas de novo a cada 7 dias. Uma falha só deixa a API no catálogo e anota; duas seguidas tiram a API do catálogo.
-7. **Registra tudo** em `dados/robo_log.csv` e grava as APIs aprovadas em `dados/apis_robo.json`, que o catálogo lê como a primeira fonte extra.
-8. **Guarda o histórico** em `dados/robo_historico.csv`, uma linha por execução: `data_hora_brasilia` (horário de Brasília), `execucao`, `num_api_anterior` e `num_api_atual` (tamanho do catálogo antes e depois), `variacao`, `adicionadas`, `recusadas`, `adiadas`, `removidas`, `total_robo` e `fontes_fora_do_ar`. Esse arquivo é separado do log para não se perder quando o log for limpo.
+7. **Registra** em `dados/robo_log.csv` as etapas, cada API adicionada ou removida e um resumo das recusadas por motivo, e grava as APIs aprovadas em `dados/apis_robo.json`, que o catálogo lê como a primeira fonte extra.
+8. **Guarda o histórico** em `dados/robo_historico.csv`, uma linha por execução: `data_hora_brasilia` (horário de Brasília), `execucao`, `num_api_anterior` e `num_api_atual` (tamanho do catálogo antes e depois), `variacao`, `adicionadas`, `recusadas`, `em_espera`, `adiadas`, `removidas`, `total_robo` e `fontes_fora_do_ar`. Esse arquivo é separado do log para não se perder quando o log for limpo.
 9. **Marca a hora:** grava `dados/ultima_atualizacao.json` com a data e a hora da execução e quantas APIs entraram. O site mostra essa informação abaixo dos números do topo, no fuso e no formato de quem visita.
 
-O robô faz o commit no próprio repositório, e a Vercel publica o site atualizado. Para rodar na hora, abra **Actions → Robô diário de APIs → Run workflow**; dá para mudar o limite do dia ali. Para incluir outra lista ou outro repositório de propostas, acrescente um item em `robo/fontes.json`.
+O robô faz o commit no próprio repositório, e a Vercel publica o site atualizado. O GitHub não garante o horário dos agendamentos e às vezes atrasa muitas horas; por isso uma execução agendada que chega menos de 18 horas depois da anterior termina sem fazer nada. Para rodar na hora, abra **Actions → Robô diário de APIs → Run workflow**; dá para mudar o limite do dia ali. Para incluir outra lista ou outro repositório de propostas, acrescente um item em `robo/fontes.json`.
 
 Colunas do log: `data_hora_brasilia` (horário de Brasília), `execucao`, `etapa` (inicio, fonte, reconferencia, candidata, fim), `fonte`, `nome`, `url`, `categoria`, `autenticacao`, `status_http`, `resultado`, `detalhe`.
 
-Valores de `resultado`: `adicionada`; `recusada_status_<código>`; `recusada_sem_resposta`; `adiada_limite_diario`; na reconferência, `mantida`, `falhou_uma_vez` e `removida`.
+Valores de `resultado`: `adicionada`; `recusada_status_<código>` e `recusada_sem_resposta` (uma linha por motivo, com a quantidade); `em_espera`; `adiada_limite_diario`; na reconferência, `mantidas` (resumo), `falhou_uma_vez` e `removida`.
 
 ## Estrutura do projeto
 

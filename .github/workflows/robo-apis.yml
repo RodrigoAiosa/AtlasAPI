@@ -5,10 +5,9 @@ name: Robô diário de APIs
 on:
   schedule:
     - cron: "17 9 * * *"   # 06:17 em Brasília
-    # Reserva: o GitHub às vezes atrasa ou pula horários agendados. Se a execução
-    # das 06:17 já rodou hoje, esta termina sem fazer nada.
+    # Reserva: o GitHub às vezes atrasa (até muitas horas) ou pula horários agendados.
+    # Execução agendada que chega menos de 18 horas depois da anterior termina sem fazer nada.
     - cron: "43 11 * * *"  # 08:43 em Brasília
-    - cron: "20 14 * * *"  # 11:20 em Brasília (teste; remover depois)
   workflow_dispatch:
     inputs:
       limite:
@@ -33,11 +32,14 @@ jobs:
         id: hoje
         run: |
           pular=false
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "43 11 * * *" ]; then
-            ultima=$(python3 -c "import json; print(json.load(open('dados/ultima_atualizacao.json'))['data_hora_utc'][:10])" 2>/dev/null || echo "")
-            if [ "$ultima" = "$(date -u +%Y-%m-%d)" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            horas=$(python3 -c "
+          import json, datetime as dt
+          u = dt.datetime.fromisoformat(json.load(open('dados/ultima_atualizacao.json'))['data_hora_utc'])
+          print(int((dt.datetime.now(dt.timezone.utc) - u).total_seconds() // 3600))" 2>/dev/null || echo 999)
+            if [ "$horas" -lt 18 ]; then
               pular=true
-              echo "O robô já rodou hoje ($ultima). A execução reserva não é necessária." >> "$GITHUB_STEP_SUMMARY"
+              echo "O robô rodou há $horas horas. Esta execução agendada não é necessária." >> "$GITHUB_STEP_SUMMARY"
             fi
           fi
           echo "pular=$pular" >> "$GITHUB_OUTPUT"
@@ -63,7 +65,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dados/apis_robo.json dados/robo_log.csv dados/ultima_atualizacao.json dados/robo_historico.csv
+          git add dados/apis_robo.json dados/robo_log.csv dados/ultima_atualizacao.json dados/robo_historico.csv dados/robo_recusadas.json
           if git diff --cached --quiet; then
             echo "Nada para salvar."
             exit 0
