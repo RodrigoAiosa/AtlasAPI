@@ -1625,3 +1625,24 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-14 02:09:20,20261214-020920-6d02,candidata,várias,,,,,405,recusada_status_405,6 APIs (método não aceito)
 2026-12-14 02:09:20,20261214-020920-6d02,candidata,várias,,,,,406,recusada_status_406,1 APIs (a página não respondeu 200)
 2026-12-14 02:09:20,20261214-020920-6d02,fim,,,,,,,concluida,5 APIs adicionadas (HTTP 200); 1179 recusadas; 0 adiadas; 0 removidas na reconferência; total do robô: 1509
+2026-12-14 12:23:20,20261214-122320-5e70,inicio,,,,,,,catalogo_carregado,7762 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-14 12:23:20,20261214-122320-5e70,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,211 APIs na fonte; 110 sem chave; 13 ainda fora do catálogo
+2026-12-14 12:23:20,20261214-122320-5e70,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,215 APIs na fonte; 122 sem chave; 5 ainda fora do catálogo
+2026-12-14 12:23:20,20261214-122320-5e70,fonte,public-apis-dev/public-apis,,,,,,lida,2238 APIs na fonte; 863 sem chave; 0 ainda fora do catálogo
+2026-12-14 12:23:20,20261214-122320-5e70,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 9 ainda fora do catálogo
+2026-12-14 12:23:20,20261214-122320-5e70,fonte,Wikidata (endereços de API),,,,,,lida,106104 APIs na fonte; 106104 sem chave ou sem autenticação informada; 1166 ainda fora do catálogo
+2026-12-14 12:23:20,20261214-122320-5e70,candidata,várias,,,,,,em_espera,1179 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
+2026-12-14 12:23:20,20261214-122320-5e70,candidata,public-apis PR #10394,Who Funded Genocide,https://api.whofundedgenocide.com/,Open Data,No,200,adicionada,
+2026-12-14 12:23:20,20261214-122320-5e70,candidata,public-apis PR #10393,Archive Genocide,https://api.archivegenocide.com/,Open Data,No,200,adicionada,
+2026-12-14 12:23:20,20261214-122320-5e70,candidata,public-apis PR #10391,MCAPI,https://mcapi.tr/api-docs,Games & Comics,No,200,adicionada,
+2026-12-14 12:23:20,20261214-122320-5e70,candidata,public-apis PR #10385,localaiprices,https://localaiprices.com/agents/,Shopping,No,200,adicionada,
+2026-12-14 12:23:20,20261214-122320-5e70,candidata,public-apis PR #10378,UK Flood Monitoring,https://environment.data.gov.uk/flood-monitoring/doc/reference,Environment,No,200,adicionada,
+2026-12-14 12:23:20,20261214-122320-5e70,candidata,public-apis PR #10377,PeeringDB,https://www.peeringdb.com/apidocs/,Development,No,200,adicionada,
+2026-12-14 12:23:20,20261214-122320-5e70,candidata,public-apis PR #10375,TariffCodeCheck,https://tariffcodecheck.com/hs-code-api,Government,No,200,adicionada,
+2026-12-14 12:23:20,20261214-122320-5e70,candidata,public-apis PR #10374,RIPEstat,https://stat.ripe.net/docs/data_api,Development,No,200,adicionada,redireciona para https://stat.ripe.net/docs/data-api/ripestat-data-api
+2026-12-14 12:23:20,20261214-122320-5e70,candidata,public-apis PR #10373,GeoNet,https://api.geonet.org.nz/,Environment,No,200,adicionada,
+2026-12-14 12:23:20,20261214-122320-5e70,candidata,public-apis PR #10372,Fontsource,https://fontsource.org/docs/api/introduction,Art & Design,No,200,adicionada,
+2026-12-14 12:23:20,20261214-122320-5e70,candidata,public-apis PR #10370,Aimosti,https://www.aimosti.com/developers,Health,No,200,adicionada,
+2026-12-14 12:23:20,20261214-122320-5e70,candidata,várias,,,,,405,recusada_status_405,2 APIs (método não aceito); lista completa em dados/robo_recusadas.json
+2026-12-14 12:23:20,20261214-122320-5e70,candidata,várias,,,,,429,recusada_status_429,1 APIs (limite de acessos); lista completa em dados/robo_recusadas.json
+2026-12-14 12:23:20,20261214-122320-5e70,fim,,,,,,,concluida,11 APIs adicionadas (HTTP 200); 3 recusadas; 1179 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1520

@@ -2384,6 +2384,15 @@
   "recusada_em": "2026-12-14",
   "vezes": 6
  },
+ "novamx.eu/mcp": {
+  "url": "https://novamx.eu/mcp",
+  "nome": "NovaMX public MCP server",
+  "fonte": "Wikidata Q142568007",
+  "status_http": 405,
+  "motivo": "método não aceito",
+  "recusada_em": "2026-12-14",
+  "vezes": 1
+ },
  "nextcloud.hpi.de/remote.php/dav": {
   "url": "https://nextcloud.hpi.de/remote.php/dav/",
   "nome": "Hasso Plattner Institute",
@@ -2464,6 +2473,15 @@
   "motivo": "página não existe",
   "recusada_em": "2026-12-14",
   "vezes": 6
+ },
+ "my.novamx.eu/mcp": {
+  "url": "https://my.novamx.eu/mcp",
+  "nome": "NovaMX customer MCP server",
+  "fonte": "Wikidata Q142568040",
+  "status_http": 405,
+  "motivo": "método não aceito",
+  "recusada_em": "2026-12-14",
+  "vezes": 1
  },
  "my.atsu.edu/swpublicsso/saml/incommon": {
   "url": "https://my.atsu.edu/swPublicSSO/SAML/incommon",
@@ -3148,6 +3166,15 @@
   "motivo": "página não existe",
   "recusada_em": "2026-12-14",
   "vezes": 6
+ },
+ "internationalcall.co/docs/api": {
+  "url": "https://internationalcall.co/docs/api",
+  "nome": "InternationalCall.co",
+  "fonte": "public-apis PR #10395",
+  "status_http": 429,
+  "motivo": "limite de acessos",
+  "recusada_em": "2026-12-14",
+  "vezes": 1
  },
  "infoscience.epfl.ch/server/oai/openaire4": {
   "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=Identify",
