@@ -241,6 +241,11 @@ body.compacto .stat-div { height: 1.6rem; }
 .search-hint { text-align: center; color: var(--faint); font-size: .78rem; margin: -2.3rem 0 2.2rem; }
 .chip { display: inline-flex; align-items: center; gap: .4rem; border: 1px solid var(--purple-line); background: #f4f3ff; color: var(--purple-2); border-radius: 999px; padding: .3rem .75rem; font-size: .8rem; font-weight: 600; cursor: pointer; }
 .chip:hover { background: #ebe9ff; }
+.pill.bad { background: #fef2f2; border-color: #fecaca; color: #b42318; }
+.pill.st::before { content: ""; width: .45rem; height: .45rem; border-radius: 50%; background: currentColor; }
+.saude-barra { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; margin: 0 0 1.1rem; font-size: .82rem; color: var(--body); }
+.saude-barra label { display: inline-flex; align-items: center; gap: .45rem; cursor: pointer; font-weight: 600; }
+.saude-barra input { width: 1rem; height: 1rem; accent-color: var(--purple-2); }
 .cats-title { color: var(--muted); font-size: .76rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 .6rem; }
 .cats-toggle { margin-top: .7rem; }
 /* Hick/Miller: kits agrupados por tema. */
@@ -560,6 +565,7 @@ async function carregarCatalogo() {
     const { dados } = await api(`/api/catalogo?lang=${pedidoLang}`);
     if (pedidoLang !== S.lang) return;
     S.apis = dados.apis || []; S.catErro = dados.erro ? dados : null; S.atualizacao = dados.atualizacao || {};
+    S.saude = dados.saude || {};
     S.indice = S.apis.map(a => fold([a.n, a.d, a.d0, a.c, a.c0, a.a, a.h, a.o].join(" ")));
     $("#catAviso").innerHTML = dados.aviso ? `<p class="note">${esc(dados.aviso)}</p>` : "";
   } catch (erro) {
@@ -598,6 +604,26 @@ function badge(rotulo, valor) {
   return `<span class="pill ${classe}"><b>${rotulo}</b>${esc(mostrado)}</span>`;
 }
 
+// Teste semanal do link: a.st = 1 (online), 0 (fora do ar); sem a.st, não deu para confirmar.
+try { S.esconderFora = localStorage.getItem("esconderFora") === "1"; } catch { S.esconderFora = false; }
+const visivel = a => !(S.esconderFora && a.st === 0);
+function dataCurta(iso) {
+  const d = iso ? new Date(iso) : null;
+  return d && !isNaN(d) ? new Intl.DateTimeFormat(S.lang === "pt" ? "pt-BR" : "en-US", { dateStyle: "short" }).format(d) : "";
+}
+function seloSaude(a) {
+  if (a.st !== 0 && a.st !== 1) return "";
+  const quando = dataCurta(S.saude?.conferida_em);
+  const titulo = quando ? ` title="${esc(t("health_checked", { date: quando }))}"` : "";
+  return `<span class="pill st ${a.st ? "good" : "bad"}"${titulo}>${esc(t(a.st ? "health_online" : "health_down"))}</span>`;
+}
+function barraSaude() {
+  const fora = (S.apis || []).filter(a => a.st === 0).length;
+  if (!S.saude?.conferida_em) return "";
+  return `<div class="saude-barra"><span>${esc(t("health_summary", { date: dataCurta(S.saude.conferida_em) }))}</span>
+    ${fora ? `<label><input type="checkbox" id="esconderFora"${S.esconderFora ? " checked" : ""}>${esc(t("health_hide", { n: num(fora) }))}</label>` : ""}</div>`;
+}
+
 function cartaoApi(a) {
   const url = linkSeguro(a.u);
   const titulo = url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(a.n)} ↗</a>` : esc(a.n);
@@ -605,7 +631,7 @@ function cartaoApi(a) {
   return `<article class="api"><div class="api-top"><div class="aicon">${esc((a.n || "?").slice(0, 1).toUpperCase())}</div>
     <div style="min-width:0"><div class="aname">${titulo}</div><div class="acat">${esc(a.c)}</div></div></div>
     <p class="adesc">${esc(a.d) || esc(t("no_description"))}</p>
-    <div class="pills">${badge("Auth", a.a)}${badge("HTTPS", a.h)}${badge("CORS", a.o)}</div>${script}</article>`;
+    <div class="pills">${seloSaude(a)}${badge("Auth", a.a)}${badge("HTTPS", a.h)}${badge("CORS", a.o)}</div>${script}</article>`;
 }
 
 async function buscarExterna(query) {
@@ -634,13 +660,13 @@ function grade(lista) {
 function desenharCatalogo() {
   const alvo = $("#catConteudo");
   if (!S.apis) return;
-  let html = "";
+  let html = barraSaude();
   if (S.catErro) html += `<div class="alert err">${esc(S.catErro.erro)}</div><div class="alert info">${esc(S.catErro.dica || t("err_hint"))}</div>`;
   const q = fold(S.busca.trim());
   if (q) {
     // Postel: cada palavra precisa aparecer, em qualquer ordem, sem ligar para acentos.
     const termos = q.split(/\s+/).filter(Boolean);
-    const achadas = S.apis.filter((_, i) => termos.every(termo => S.indice[i].includes(termo)));
+    const achadas = S.apis.filter((a, i) => visivel(a) && termos.every(termo => S.indice[i].includes(termo)));
     html += `<div class="heading"><h2>${esc(t("results_title"))}</h2><span>${esc(achadas.length === 1 ? t("results_count_one") : t("results_count", { n: num(achadas.length) }))}
       &nbsp;<button class="chip" id="limparBusca">✕ ${esc(t("ux_clear_search"))}</button></span></div>`;
     html += achadas.length ? grade(achadas)
@@ -664,7 +690,7 @@ function desenharCatalogo() {
   html += `</div><div class="heading" id="categorias" style="margin-top:2.15rem"><h2>${esc(t("browse_title"))}</h2><span>${esc(t("browse_sub"))}</span></div>`;
   if (!S.apis.length) { alvo.innerHTML = html + `<p class="note">${esc(t("categories_unavailable"))}</p>`; return; }
   const contagem = new Map();
-  S.apis.forEach(a => contagem.set(a.c, (contagem.get(a.c) || 0) + 1));
+  S.apis.filter(visivel).forEach(a => contagem.set(a.c, (contagem.get(a.c) || 0) + 1));
   // Hick: primeiro as 12 categorias com mais APIs; a lista completa fica a um clique.
   const botaoCat = c => `<button class="btn-soft${c === S.categoria ? " on" : ""}" data-cat="${esc(c)}">${esc(c)}  ·  ${num(contagem.get(c))}</button>`;
   const populares = [...contagem.keys()].sort((x, y) => contagem.get(y) - contagem.get(x)).slice(0, 12);
@@ -676,7 +702,7 @@ function desenharCatalogo() {
   if (S.categoria && contagem.has(S.categoria)) {
     html += `<div class="heading" id="listaCategoria" style="margin-top:2rem"><h2>${esc(S.categoria)}</h2><span>${esc(t("n_apis", { n: num(contagem.get(S.categoria)) }))}
       &nbsp;<button class="chip" id="voltarCatsChip">✕ ${esc(t("ux_clear_filter"))}</button></span></div>`;
-    html += grade(S.apis.filter(a => a.c === S.categoria));
+    html += grade(S.apis.filter(a => a.c === S.categoria && visivel(a)));
     html += `<button class="btn-soft back" id="voltarCats">${esc(t("back"))}</button>`;
   }
   alvo.innerHTML = html;
@@ -689,6 +715,12 @@ document.addEventListener("keydown", e => {
   const digitando = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || "");
   if (e.key === "/" && !digitando) { e.preventDefault(); abrirAba("catalogo"); $("#busca").focus(); }
   if (e.key === "Escape" && document.activeElement === $("#busca") && S.busca) { limparBusca(); }
+});
+$("#catConteudo").addEventListener("change", e => {
+  if (e.target.id !== "esconderFora") return;
+  S.esconderFora = e.target.checked; S.limite = POR_PAGINA;
+  try { localStorage.setItem("esconderFora", S.esconderFora ? "1" : "0"); } catch {}
+  desenharCatalogo();
 });
 $("#catConteudo").addEventListener("click", e => {
   if (e.target.closest("#buscarExterno")) { buscarExterna(S.busca.trim()); return; }

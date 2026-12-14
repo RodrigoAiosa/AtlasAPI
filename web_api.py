@@ -335,6 +335,8 @@ def catalogo(idioma: str) -> dict:
         linhas, falhas = carregar_catalogo()
     except catalog.CatalogError as erro:
         return {"erro": i18n.t(erro.key), "dica": i18n.t("err_hint"), "apis": []}
+    saude = _saude()
+    estados = saude.get("apis", {})
     apis = []
     for item in linhas:
         descricao = str(item.get("description") or "")
@@ -352,9 +354,23 @@ def catalogo(idioma: str) -> dict:
         codigo = _script_cartao(item)
         if codigo:
             registro["s"] = codigo
+        # Teste semanal do link: 1 = online, 0 = fora do ar; sem a chave = não confirmado.
+        e = estados.get(catalog._url_key(registro["u"]), {}).get("e") if registro["u"] else None
+        if e in ("online", "fora"):
+            registro["st"] = 1 if e == "online" else 0
         apis.append(registro)
     aviso = i18n.t("sources_partial", sources=", ".join(falhas)) if falhas else ""
-    return {"apis": apis, "aviso": aviso, "atualizacao": _ultima_atualizacao()}
+    resumo_saude = {"conferida_em": saude["conferida_em"]} if saude.get("conferida_em") else {}
+    return {"apis": apis, "aviso": aviso, "atualizacao": _ultima_atualizacao(), "saude": resumo_saude}
+
+
+def _saude() -> dict:
+    """Resultado do teste semanal dos links (dados/saude_apis.json)."""
+    try:
+        caminho = Path(__file__).resolve().parent / "dados" / "saude_apis.json"
+        return json.loads(caminho.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
 
 
 def _ultima_atualizacao() -> dict:

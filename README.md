@@ -168,6 +168,16 @@ Colunas do log: `data_hora_brasilia` (horário de Brasília), `execucao`, `etapa
 
 Valores de `resultado`: `adicionada`; `recusada_status_<código>` e `recusada_sem_resposta` (uma linha por motivo, com a quantidade); `em_espera`; `adiada_limite_diario`; na reconferência, `mantidas` (resumo), `falhou_uma_vez` e `removida`.
 
+## Saúde das APIs (teste semanal)
+
+Todo domingo às 03:37 (Brasília) o workflow `.github/workflows/saude-apis.yml` roda o `robo/saude_apis.py`, que abre o link de **todas** as APIs do catálogo, com o mesmo teste de navegador e as mesmas novas tentativas do robô diário. Quem falha ganha um segundo teste no fim da execução. O resultado vai para `dados/saude_apis.json`, e um resumo de cada semana para `dados/saude_historico.csv` (`data_hora_brasilia`, `testadas`, `online`, `fora`, `incerto`, `minutos`, `fontes_fora_do_ar`).
+
+- **Online:** o link respondeu 2xx. O site mostra o selo verde "Online".
+- **Fora do ar:** 404, 410, erro de servidor (5xx) ou site sem resposta. O site mostra o selo vermelho "Fora do ar", e o visitante pode marcar "Esconder APIs fora do ar" (a escolha fica guardada no navegador).
+- **Sem confirmação:** o site respondeu, mas recusou o teste (401, 403, 405, 429). Muitos sites bloqueiam robôs, então essas ficam sem selo.
+
+Para rodar na hora: **Actions → Saúde das APIs → Run workflow**.
+
 ## Estrutura do projeto
 
 ```text
