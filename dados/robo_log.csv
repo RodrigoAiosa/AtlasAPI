@@ -1646,3 +1646,21 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-14 12:23:20,20261214-122320-5e70,candidata,várias,,,,,405,recusada_status_405,2 APIs (método não aceito); lista completa em dados/robo_recusadas.json
 2026-12-14 12:23:20,20261214-122320-5e70,candidata,várias,,,,,429,recusada_status_429,1 APIs (limite de acessos); lista completa em dados/robo_recusadas.json
 2026-12-14 12:23:20,20261214-122320-5e70,fim,,,,,,,concluida,11 APIs adicionadas (HTTP 200); 3 recusadas; 1179 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1520
+2026-12-15 10:19:04,20261215-101904-f00c,inicio,,,,,,,catalogo_carregado,7795 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-15 10:19:04,20261215-101904-f00c,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,189 APIs na fonte; 108 sem chave; 10 ainda fora do catálogo
+2026-12-15 10:19:04,20261215-101904-f00c,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,212 APIs na fonte; 122 sem chave; 6 ainda fora do catálogo
+2026-12-15 10:19:04,20261215-101904-f00c,fonte,public-apis-dev/public-apis,,,,,,lida,2261 APIs na fonte; 873 sem chave; 0 ainda fora do catálogo
+2026-12-15 10:19:04,20261215-101904-f00c,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 9 ainda fora do catálogo
+2026-12-15 10:19:04,20261215-101904-f00c,fonte,Wikidata (endereços de API),,,,,,fonte_indisponivel,JSONDecodeError: Expecting property name enclosed in double quotes: line 64579 column 2 (char 1752481)
+2026-12-15 10:19:04,20261215-101904-f00c,candidata,várias,,,,,,em_espera,15 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
+2026-12-15 10:19:04,20261215-101904-f00c,candidata,public-apis PR #10439,ProofStack,https://proofstack.leisuremaking.org/llms.txt,Business,No,200,adicionada,
+2026-12-15 10:19:04,20261215-101904-f00c,candidata,public-apis PR #10434,Feriados Municipais BR,https://github.com/phsa7/feriados-municipais-br#dados-puros,Calendar,No,200,adicionada,
+2026-12-15 10:19:04,20261215-101904-f00c,candidata,public-apis PR #10432,PromptSpend,https://promptspend.com/api/,Machine Learning,No,200,adicionada,
+2026-12-15 10:19:04,20261215-101904-f00c,candidata,public-apis PR #10410,CrateDrop,https://www.cratedrop.app/mcp#api,Music,No,200,adicionada,
+2026-12-15 10:19:04,20261215-101904-f00c,candidata,public-apis PR #10406,FAA TFR,https://tools.tensorust.com/tfr-api,Transportation,No,200,adicionada,
+2026-12-15 10:19:04,20261215-101904-f00c,candidata,public-apis PR #10404,NoviCheck,https://novicheck.com/api,Cryptocurrency,No,200,adicionada,
+2026-12-15 10:19:04,20261215-101904-f00c,candidata,public-apis PR #10399,CineMedia,https://cinemedia.media/tools/api.html,Video,No,200,adicionada,
+2026-12-15 10:19:04,20261215-101904-f00c,candidata,public-apis PR #10396,1322 Public Sandbox,https://1322.io/sandbox,Social,No,200,adicionada,
+2026-12-15 10:19:04,20261215-101904-f00c,candidata,public-apis PR #10355,Propilot,https://propilot.ai/devs,Open Data,No,200,adicionada,
+2026-12-15 10:19:04,20261215-101904-f00c,candidata,public-api-lists PR #1158,SaaS Facts,https://saasfacts.org/openapi.json,Open Data,No,200,adicionada,
+2026-12-15 10:19:04,20261215-101904-f00c,fim,,,,,,,concluida,10 APIs adicionadas (HTTP 200); 0 recusadas; 15 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1530
