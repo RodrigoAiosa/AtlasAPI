@@ -150,7 +150,7 @@ Algumas fontes não informam autenticação, HTTPS ou CORS; nesses cartões o ca
 
 ## Robô diário de APIs
 
-Todo dia às 06:17 (Brasília), com reserva às 08:43, o GitHub Actions roda o `robo/robo_apis.py` (workflow `.github/workflows/robo-apis.yml`). A regra é ter o máximo de APIs que funcionam:
+Todo dia às 00:43 (Brasília) o GitHub Actions roda o `robo/robo_apis.py` (workflow `.github/workflows/robo-apis.yml`). A regra é ter o máximo de APIs que funcionam:
 
 1. **Procura muito:** lê as fontes de `robo/fontes.json`, nesta ordem: as propostas (pull requests) abertas nos repositórios public-apis e public-api-lists, onde APIs novas são sugeridas todo dia; outras listas no mesmo formato; e o **Wikidata**, com os itens que têm "endereço da API" (propriedade P6269) e não foram encerrados. Do Wikidata ficam de fora os endereços `api.php` (milhares de wikis), e as APIs entram com autenticação "não informada", porque o Wikidata não traz essa informação.
 2. **Só gratuitas e sem chave:** fica com as APIs de autenticação "No" que o catálogo ainda não tem (no Wikidata, as de autenticação não informada, que precisam passar no teste do link).
@@ -162,7 +162,7 @@ Todo dia às 06:17 (Brasília), com reserva às 08:43, o GitHub Actions roda o `
 8. **Guarda o histórico** em `dados/robo_historico.csv`, uma linha por execução: `data_hora_brasilia` (horário de Brasília), `execucao`, `num_api_anterior` e `num_api_atual` (tamanho do catálogo antes e depois), `variacao`, `adicionadas`, `recusadas`, `em_espera`, `adiadas`, `removidas`, `total_robo` e `fontes_fora_do_ar`. Esse arquivo é separado do log para não se perder quando o log for limpo.
 9. **Marca a hora:** grava `dados/ultima_atualizacao.json` com a data e a hora da execução e quantas APIs entraram. O site mostra essa informação abaixo dos números do topo, no fuso e no formato de quem visita.
 
-O robô faz o commit no próprio repositório, e a Vercel publica o site atualizado. O GitHub não garante o horário dos agendamentos e às vezes atrasa muitas horas; por isso uma execução agendada que chega menos de 18 horas depois da anterior termina sem fazer nada. Para rodar na hora, abra **Actions → Robô diário de APIs → Run workflow**; dá para mudar o limite do dia ali. Para incluir outra lista ou outro repositório de propostas, acrescente um item em `robo/fontes.json`.
+O robô faz o commit no próprio repositório, e a Vercel publica o site atualizado. O GitHub não garante o horário dos agendamentos e às vezes atrasa muitas horas; por isso uma execução agendada que chega menos de 6 horas depois da anterior termina sem fazer nada. Para rodar na hora, abra **Actions → Robô diário de APIs → Run workflow**; dá para mudar o limite do dia ali. Para incluir outra lista ou outro repositório de propostas, acrescente um item em `robo/fontes.json`.
 
 Colunas do log: `data_hora_brasilia` (horário de Brasília), `execucao`, `etapa` (inicio, fonte, reconferencia, candidata, fim), `fonte`, `nome`, `url`, `categoria`, `autenticacao`, `status_http`, `resultado`, `detalhe`.
 
