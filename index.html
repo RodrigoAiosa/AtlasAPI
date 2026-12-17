@@ -227,7 +227,18 @@ footer strong { color: #25293b; font-size: .9rem; display: block; }
 .tabs { position: sticky; top: 0; z-index: 20; background: rgba(248,249,252,.94); backdrop-filter: blur(6px); }
 /* Fitts: nas abas de ferramenta o topo encolhe e o conteúdo sobe para perto do clique. */
 body.compacto .hero { padding: 6px 0 4px; }
-body.compacto .hero h1, body.compacto .hero p, body.compacto .eyebrow { display: none; }
+body.compacto .hero h1, body.compacto .hero p, body.compacto .eyebrow, body.compacto .cta-pbi { display: none; }
+/* Porta de entrada para quem vem do Power BI: vai direto ao Montador. */
+.cta-pbi { display: flex; align-items: center; gap: 1rem; max-width: 640px; margin: 1.4rem auto 0; padding: 14px 16px 14px 18px;
+  border: 1px solid var(--purple-line); border-radius: 16px; background: linear-gradient(135deg, #f5f4ff, #fff); text-align: left; box-shadow: var(--shadow); }
+.cta-pbi .ico { flex: none; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--purple); color: #fff; font-size: 1.35rem; }
+.cta-pbi strong { display: block; color: var(--ink, #12142a); font-size: 1rem; line-height: 1.3; }
+.cta-pbi span { display: block; color: var(--muted); font-size: .86rem; margin-top: 2px; }
+.cta-pbi button { flex: none; margin-left: auto; border: 0; border-radius: 11px; padding: 11px 16px; background: var(--purple-2); color: #fff;
+  font: inherit; font-weight: 700; font-size: .92rem; cursor: pointer; white-space: nowrap; }
+.cta-pbi button:hover { background: var(--purple); }
+.cta-pbi button:focus-visible { outline: 3px solid var(--purple-line); outline-offset: 2px; }
+@media (max-width: 600px) { .cta-pbi { flex-wrap: wrap; } .cta-pbi > div:nth-child(2) { flex: 1 1 calc(100% - 60px); } .cta-pbi button { width: 100%; margin-left: 0; } }
 body.compacto .stats { margin-top: .2rem; min-height: 0; }
 body.compacto .stat strong { font-size: 1.35rem; }
 body.compacto .stat span { font-size: .62rem; }
@@ -319,6 +330,11 @@ footer nav a:hover { color: var(--purple); }
     <div class="eyebrow"><i></i> <span data-t="eyebrow"></span></div>
     <h1><span data-t="hero_l1" style="color:inherit"></span><br><span data-t="hero_l2"></span></h1>
     <p data-t="hero_sub"></p>
+    <div class="cta-pbi">
+      <div class="ico" aria-hidden="true">📊</div>
+      <div><strong data-t="cta_pbi_title"></strong><span data-t="cta_pbi_sub"></span></div>
+      <button type="button" id="ctaMontador" data-t="cta_pbi_btn"></button>
+    </div>
     <div class="stats" id="stats"><span class="skeleton"></span><div class="stat-div"></div><span class="skeleton" style="width:60px"></span></div>
     <p class="atualizado" id="atualizado" hidden></p>
   </header>
@@ -541,6 +557,7 @@ function abrirAba(nome, focar) {
   if (barra.scrollWidth > barra.clientWidth) barra.scrollTo({ left: aba.offsetLeft - 20 });
 }
 $$(".tab").forEach(b => b.addEventListener("click", () => abrirAba(b.dataset.tab)));
+$("#ctaMontador").addEventListener("click", () => { abrirAba("montador", true); window.scrollTo({ top: 0, behavior: "smooth" }); });
 document.querySelector(".tabs").addEventListener("keydown", e => {
   if (!["ArrowLeft", "ArrowRight"].includes(e.key)) return;
   const abas = $$(".tab"), i = abas.findIndex(b => b.getAttribute("aria-selected") === "true");
