@@ -1718,3 +1718,12 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-17 07:29:58,20261217-072958-d147,candidata,Wikidata Q103824308,Earthinators,https://earthinators.web.app/api/v1,Open Data,Unknown,200,adicionada,
 2026-12-17 07:29:58,20261217-072958-d147,candidata,várias,,,,,401,recusada_status_401,1 APIs (pede autenticação); lista completa em dados/robo_recusadas.json
 2026-12-17 07:29:58,20261217-072958-d147,fim,,,,,,,concluida,28 APIs adicionadas (HTTP 200); 1 recusadas; 1181 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1558
+2026-12-17 08:37:59,20261217-083759-afcd,inicio,,,,,,,catalogo_carregado,7850 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-17 08:37:59,20261217-083759-afcd,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,200 APIs na fonte; 118 sem chave; 0 ainda fora do catálogo
+2026-12-17 08:37:59,20261217-083759-afcd,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,212 APIs na fonte; 122 sem chave; 6 ainda fora do catálogo
+2026-12-17 08:37:59,20261217-083759-afcd,fonte,public-apis-dev/public-apis,,,,,,lida,2276 APIs na fonte; 875 sem chave; 0 ainda fora do catálogo
+2026-12-17 08:37:59,20261217-083759-afcd,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 9 ainda fora do catálogo
+2026-12-17 08:37:59,20261217-083759-afcd,fonte,Wikidata (endereços de API),,,,,,lida,106109 APIs na fonte; 106109 sem chave ou sem autenticação informada; 1168 ainda fora do catálogo
+2026-12-17 08:37:59,20261217-083759-afcd,candidata,várias,,,,,,em_espera,1182 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
+2026-12-17 08:37:59,20261217-083759-afcd,candidata,Wikidata Q142572672,FranchisorMap,https://franchisormap.com/mcp,Open Data,Unknown,200,adicionada,
+2026-12-17 08:37:59,20261217-083759-afcd,fim,,,,,,,concluida,1 APIs adicionadas (HTTP 200); 0 recusadas; 1182 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1559

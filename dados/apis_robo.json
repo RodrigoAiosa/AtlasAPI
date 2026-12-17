@@ -20252,5 +20252,18 @@
   "adicionada_em": "2026-12-17",
   "conferida_em": "2026-12-17",
   "falhas_seguidas": 0
+ },
+ {
+  "name": "FranchisorMap",
+  "description": "US public-record franchise disclosure document and SBA loan database",
+  "auth": "Unknown",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://franchisormap.com/mcp",
+  "category": "Open Data",
+  "fonte_original": "Wikidata Q142572672",
+  "adicionada_em": "2026-12-17",
+  "conferida_em": "2026-12-17",
+  "falhas_seguidas": 0
  }
 ]
