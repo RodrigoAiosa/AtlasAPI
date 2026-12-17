@@ -1664,3 +1664,57 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-15 10:19:04,20261215-101904-f00c,candidata,public-apis PR #10355,Propilot,https://propilot.ai/devs,Open Data,No,200,adicionada,
 2026-12-15 10:19:04,20261215-101904-f00c,candidata,public-api-lists PR #1158,SaaS Facts,https://saasfacts.org/openapi.json,Open Data,No,200,adicionada,
 2026-12-15 10:19:04,20261215-101904-f00c,fim,,,,,,,concluida,10 APIs adicionadas (HTTP 200); 0 recusadas; 15 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1530
+2026-12-17 07:29:58,20261217-072958-d147,inicio,,,,,,,catalogo_carregado,7822 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-17 07:29:58,20261217-072958-d147,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,200 APIs na fonte; 118 sem chave; 27 ainda fora do catálogo
+2026-12-17 07:29:58,20261217-072958-d147,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,212 APIs na fonte; 121 sem chave; 6 ainda fora do catálogo
+2026-12-17 07:29:58,20261217-072958-d147,fonte,public-apis-dev/public-apis,,,,,,lida,2276 APIs na fonte; 875 sem chave; 0 ainda fora do catálogo
+2026-12-17 07:29:58,20261217-072958-d147,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 9 ainda fora do catálogo
+2026-12-17 07:29:58,20261217-072958-d147,fonte,Wikidata (endereços de API),,,,,,lida,106108 APIs na fonte; 106108 sem chave ou sem autenticação informada; 1168 ainda fora do catálogo
+2026-12-17 07:29:58,20261217-072958-d147,candidata,várias,,,,,,em_espera,1181 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,public-apis PR #10111,RentHash Hashpower Price Index,https://renthash.io/hashpower-price-index,Cryptocurrency,No,403,falhou_uma_vez,acesso negado (pode ser bloqueio de robôs); sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,public-apis PR #10066,2ipweb,https://2ipweb.com/en/api/,Development,No,,falhou_uma_vez,ConnectionError; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,Wikidata Q287072,University of Burgundy Europe,https://shibboleth.u-bourgogne.fr/idp/shibboleth,Open Data,Unknown,403,falhou_uma_vez,acesso negado (pode ser bloqueio de robôs); sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,Wikidata Q621630,Deutsche Digitale Bibliothek,https://oai.deutsche-digitale-bibliothek.de/,Open Data,Unknown,503,falhou_uma_vez,a página não respondeu 200; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,Wikidata Q738258,University of Miami,https://caneid.miami.edu/idp/shibboleth,Open Data,Unknown,403,falhou_uma_vez,acesso negado (pode ser bloqueio de robôs); sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,Wikidata Q1009991,Changchun University of Science and Technology,https://idp.cust.edu.cn/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,Wikidata Q1063819,National Széchényi Library,https://idp.oszk.hu/saml/saml2/idp/metadata.php,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,Wikidata Q10387898,Fundação do Ensino Superior de Rio Verde,https://idp.unirv.edu.br/idp/shibboleth,Open Data,Unknown,503,falhou_uma_vez,a página não respondeu 200; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,Wikidata Q16995868,Lancaster and Morecambe College,https://idp.lmc.ac.uk/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,Wikidata Q47263042,AmphibiaWeb,https://amphibiaweb.org/amphib_names.json,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,Wikidata Q87763186,rectorat d'académie de Strasbourg,https://federation.ac-strasbourg.fr/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,Wikidata Q96473741,Wetzipedia,https://www.wetzipedia.ch/w/rest.php,Open Data,Unknown,,falhou_uma_vez,ReadTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,Wikidata Q96473909,Chamapedia,https://www.chamapedia.ch/w/rest.php,Open Data,Unknown,,falhou_uma_vez,ReadTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,Wikidata Q96948812,Open data portal of the City of Zurich,https://opendata.mmdecin.cz/api/3/action/package_list,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,Wikidata Q108408535,District Parliament Information System of the Märkisch-Oderland County,https://ratsinfo-online.net/landkreis-mol-bi/oparl/1.0/system.asp,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,Wikidata Q139069554,Fandom | Cultures | Research,https://journals.uni-marburg.de/fcr/oai,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-17 07:29:58,20261217-072958-d147,reconferencia,várias,,,,,200,mantidas,1388 APIs continuam respondendo 200
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10520,Paris Restaurants,https://martincrescenzo-dotcom.github.io/paris-restaurants/for-agents/,Food & Drink,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10519,DisposableEmail,https://mydisposable.email/developers,Email,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10518,AI Reset,https://aireset.dev/director/api-en,Development,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10514,AnyShare,https://anyshare.ai/docs,Cloud Storage & File Sharing,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10512,Homechecker Guides,https://mcp.homechecker.com.au/openapi.json,Open Data,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10511,Moyne Ross,https://mcp.moyneross.com/openapi.json,Finance,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10504,Euro Litre,https://eurolitre.eu/open-data/,Open Data,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10498,APIKEY.IM Rates,https://cattfan.github.io/apikey-im-hub/data/rates.json,Machine Learning,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10497,Air Waybill Tracker,https://airwaybilltracker.com/api/,Transportation,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10495,NEXORA,https://nexorra.cv/api-docs.html,Cryptocurrency,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10489,NeoMundi Evidence Verification,https://github.com/neomundi-io/neomundi-evidence-gateway,Data Validation,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10487,Finnish Validators,https://api.marginnotes.me/,Data Validation,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10486,WorldClock,https://www.worldclock.com/time-api/,Calendar,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10484,Crewvine,https://crewvineai.com/openapi.json,Jobs,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10480,Everyone's Design Tokens,https://everyonesdesign.pages.dev/api/,Art & Design,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10477,Miu Compare,https://kuraberu.miu1201.com/api/openapi.json,Shopping,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10455,Example Tool 39,https://example.com/,Test Data,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10474,Restaurant Web Presence,https://research.porchandpaige.com/developers/,Food & Drink,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10472,PepKnow,https://api.pepknow.com/,Health,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10471,Company Registry,https://companyregistryapi.com/api,Business,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10470,Onyx AML,https://onyxprotocol.trade/en/agents,Cryptocurrency,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10466,Forever QR,https://getforeverqr.com/developers/,Development,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10465,NutraPlanner CNF,https://nutraplanner.com/developers#cnf-api,Food & Drink,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10462,vimplement OFAC Sanctions,https://vimplement-tools.pages.dev/ofac-sanctions-checker/,Security,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10461,Gramaty,https://gramaty.app/api,Finance,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10457,Points & Stays Travel Fine-Print,https://pointsandstays.com/data/,Open Data,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,public-apis PR #10451,Fortune 500 Job Board,https://fortune500-jobs.loan-book.workers.dev/agents,Jobs,No,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,Wikidata Q103824308,Earthinators,https://earthinators.web.app/api/v1,Open Data,Unknown,200,adicionada,
+2026-12-17 07:29:58,20261217-072958-d147,candidata,várias,,,,,401,recusada_status_401,1 APIs (pede autenticação); lista completa em dados/robo_recusadas.json
+2026-12-17 07:29:58,20261217-072958-d147,fim,,,,,,,concluida,28 APIs adicionadas (HTTP 200); 1 recusadas; 1181 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1558

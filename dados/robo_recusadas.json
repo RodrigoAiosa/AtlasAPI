@@ -1,4 +1,13 @@
 {
+ "app.leacrm.com/api/mcp": {
+  "url": "https://app.leacrm.com/api/mcp",
+  "nome": "Lea CRM",
+  "fonte": "Wikidata Q140288269",
+  "status_http": 401,
+  "motivo": "pede autenticação",
+  "recusada_em": "2026-12-17",
+  "vezes": 1
+ },
  "zoo-animal-api.herokuapp.com": {
   "url": "https://zoo-animal-api.herokuapp.com/",
   "nome": "Zoo Animals",
