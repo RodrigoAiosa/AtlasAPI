@@ -3,10 +3,8 @@ name: Robô diário de APIs
 # Todo dia procura APIs gratuitas e sem chave que ainda não estão no catálogo,
 # testa os links e grava o resultado em dados/apis_robo.json e dados/robo_log.csv.
 on:
-  schedule:
-    - cron: "43 3 * * *"   # 00:43 em Brasília
-    # O GitHub às vezes atrasa horários agendados. Execução agendada que chega menos de
-    # 6 horas depois da anterior (manual ou agendada) termina sem fazer nada.
+  # Disparo diário às 00:43 (Brasília) feito pelo cron-job.org via workflow_dispatch,
+  # como no ReclamacaoAnatel: o agendamento do próprio GitHub atrasava até 20 horas.
   workflow_dispatch:
     inputs:
       limite:
