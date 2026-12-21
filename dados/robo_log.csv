@@ -1845,3 +1845,11 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,300,recusada_status_300,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
 2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,422,recusada_status_422,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
 2026-12-21 09:32:00,20261221-093200-d6a8,fim,,,,,,,concluida,17 APIs adicionadas (HTTP 200); 1152 recusadas; 20 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1629
+2026-12-21 09:42:28,20261221-094228-07c0,inicio,,,,,,,catalogo_carregado,8029 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-21 09:42:28,20261221-094228-07c0,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,195 APIs na fonte; 112 sem chave; 2 ainda fora do catálogo
+2026-12-21 09:42:28,20261221-094228-07c0,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,208 APIs na fonte; 123 sem chave; 7 ainda fora do catálogo
+2026-12-21 09:42:28,20261221-094228-07c0,fonte,public-apis-dev/public-apis,,,,,,lida,2367 APIs na fonte; 905 sem chave; 0 ainda fora do catálogo
+2026-12-21 09:42:28,20261221-094228-07c0,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 10 ainda fora do catálogo
+2026-12-21 09:42:28,20261221-094228-07c0,fonte,Wikidata (endereços de API),,,,,,fonte_indisponivel,ChunkedEncodingError: Response ended prematurely
+2026-12-21 09:42:28,20261221-094228-07c0,candidata,várias,,,,,,em_espera,19 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
+2026-12-21 09:42:28,20261221-094228-07c0,fim,,,,,,,concluida,0 APIs adicionadas (HTTP 200); 0 recusadas; 19 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1629
