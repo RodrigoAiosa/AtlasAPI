@@ -1727,3 +1727,79 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-17 08:37:59,20261217-083759-afcd,candidata,várias,,,,,,em_espera,1182 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
 2026-12-17 08:37:59,20261217-083759-afcd,candidata,Wikidata Q142572672,FranchisorMap,https://franchisormap.com/mcp,Open Data,Unknown,200,adicionada,
 2026-12-17 08:37:59,20261217-083759-afcd,fim,,,,,,,concluida,1 APIs adicionadas (HTTP 200); 0 recusadas; 1182 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1559
+2026-12-21 09:25:53,20261221-092553-1915,inicio,,,,,,,catalogo_carregado,7959 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-21 09:25:53,20261221-092553-1915,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,194 APIs na fonte; 112 sem chave; 55 ainda fora do catálogo
+2026-12-21 09:25:53,20261221-092553-1915,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,208 APIs na fonte; 123 sem chave; 7 ainda fora do catálogo
+2026-12-21 09:25:53,20261221-092553-1915,fonte,public-apis-dev/public-apis,,,,,,lida,2367 APIs na fonte; 905 sem chave; 0 ainda fora do catálogo
+2026-12-21 09:25:53,20261221-092553-1915,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 10 ainda fora do catálogo
+2026-12-21 09:25:53,20261221-092553-1915,fonte,Wikidata (endereços de API),,,,,,fonte_indisponivel,"ReadTimeout: HTTPSConnectionPool(host='query.wikidata.org', port=443): Read timed out. (read timeout=120)"
+2026-12-21 09:25:53,20261221-092553-1915,reconferencia,public-apis PR #10021,CashbackHunter,https://cashbackhunter.com/open-data/,Shopping,No,403,falhou_uma_vez,acesso negado (pode ser bloqueio de robôs); sai do catálogo se falhar de novo na próxima reconferência
+2026-12-21 09:25:53,20261221-092553-1915,reconferencia,public-apis PR #10219,askdatacenter,https://askdatacenter.com/hub/openapi.json,Open Data,No,404,falhou_uma_vez,página não existe; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-21 09:25:53,20261221-092553-1915,reconferencia,Wikidata Q6579566,Suzhou University of Science and Technology,https://idp.usts.edu.cn/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-21 09:25:53,20261221-092553-1915,reconferencia,Wikidata Q29861311,SNAC,https://openrefine.snaccooperative.org/,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-21 09:25:53,20261221-092553-1915,reconferencia,Wikidata Q127869136,Hacklab,https://hacklab.kyiv.ua/files/spaceapi.json,Open Data,Unknown,,falhou_uma_vez,ConnectionError; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-21 09:25:53,20261221-092553-1915,reconferencia,public-apis PR #10255,VisaPhotos,https://visaphotos.fly.dev/api-docs/,Photography,No,,falhou_uma_vez,SSLError; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-21 09:25:53,20261221-092553-1915,reconferencia,Wikidata Q2495752,Universidade do Extremo Sul Catarinense,https://idp.unesc.net/idp/shibboleth,Open Data,Unknown,403,falhou_uma_vez,acesso negado (pode ser bloqueio de robôs); sai do catálogo se falhar de novo na próxima reconferência
+2026-12-21 09:25:53,20261221-092553-1915,reconferencia,Wikidata Q25384440,OpenHistoricalMap,https://www.openhistoricalmap.org/,Open Data,Unknown,403,falhou_uma_vez,acesso negado (pode ser bloqueio de robôs); sai do catálogo se falhar de novo na próxima reconferência
+2026-12-21 09:25:53,20261221-092553-1915,reconferencia,Wikidata Q104418762,Listen Notes,https://www.listennotes.com/en/api/,Open Data,Unknown,403,falhou_uma_vez,acesso negado (pode ser bloqueio de robôs); sai do catálogo se falhar de novo na próxima reconferência
+2026-12-21 09:25:53,20261221-092553-1915,reconferencia,Wikidata Q107997224,Wikimedia Commons Query Service,https://commons-query.wikimedia.org/sparql,Open Data,Unknown,429,falhou_uma_vez,limite de acessos; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-21 09:25:53,20261221-092553-1915,reconferencia,várias,,,,,200,mantidas,106 APIs continuam respondendo 200
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10733,Bitview,https://bitview.space/api/,Blockchain,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10725,Wuqiongzhiwai llms.txt Validator,https://gate.wuqiongzhiwai.com/llms-check,Development,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10724,SomeNano,https://node.somenano.com,Cryptocurrency,No,200,adicionada,redireciona para https://node.somenano.com/
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10722,OpenTopography Catalog,https://portal.opentopography.org/apidocs/,Geocoding,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10721,Paleobiology Database,https://paleobiodb.org/data1.2/,Science & Math,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10720,Harvard Dataverse,https://guides.dataverse.org/en/latest/api/search.html,Science & Math,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10717,mfnav,https://mfnav.in/api-docs,Finance,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10715,EmailDomainCheck,https://emaildomaincheck.com/email-api,Email,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10711,Iiinu Dog Breeds,https://github.com/doocts/iiinu-dog-breeds-api/blob/main/docs/api.md,Animals,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10710,PSX Lens,https://api.psxlens.com/docs,Finance,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10703,FeuTex,https://feutex.com/developers/api-reference/,Science & Math,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10700,Xcelcor,https://xcelcor.com/developers,Security,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10698,PeptiAI,https://peptiai.io/open-data/prices/,Health,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10696,Minecraft Servers List,https://minecraftserverslist.org/developers,Games & Comics,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10692,Koubo Radar,https://koubo-radar-ivory.vercel.app/agents/,Government,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10679,CapTicker,https://capticker.com/developers,Cryptocurrency,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10673,JobPup,https://jobpup.com/agents,Jobs,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10670,India Validator API,https://india-validator-api.vercel.app,Finance,No,200,adicionada,redireciona para https://india-validator-api.vercel.app/
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10665,Sheru Wealth,https://www.sheruwealth.com/api-docs,Finance,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10661,TraderMarketCap,https://tradermarketcap.com/api,Cryptocurrency,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10660,FakeXLab,https://fakexlab.com/fake-data-api/,Test Data,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10659,EuroDoc Edge,https://eurodoc-camt053-api.perysdev.workers.dev/,Finance,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10648,North Korea Hub,https://northkoreahub.com/data/api/,Open Data,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10647,Bitcoin Holding Difficulty,https://hollandparkcap.com/holding-difficulty-index,Cryptocurrency,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10646,Pawsitive,https://pawsitive.ca/api/,Animals,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10646,Mivaroo,https://mivaroo.com/api/,Open Data,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10642,Photon,https://photon.komoot.io/,Geocoding,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10637,web3coverage,https://web3coverage.com/llms.txt,Cryptocurrency,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10636,TVEvents,https://tvevents.org/sports-api.php,Sports & Fitness,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10631,Label Clerk,https://labelclerk.com/docs/,Government,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10629,Petlium,https://petlium.dev/docs/api,Animals,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10620,SlotAudit,https://slotaudit.com/data,Games & Comics,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10618,Fine Print NBA,https://fineprintanalytics.com/api,Sports & Fitness,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10608,Studies Multiverse,https://studiesmultiverse.com/api/v1/openapi.json,Open Data,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10607,DinoBook,https://api.dinob.uk/docs/,Science & Math,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10605,SciDraw AI Scientific Figures,https://scidrawai.com/mcp,Science & Math,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10604,LocRank,https://locrank.com/api/,Text Analysis,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10601,Korea Public Events,https://maldives7700-commits.github.io/llms.txt,Events,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10599,Humans Wanted,https://humanswanted.io/pay/data,Jobs,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10598,RegimeAPI,https://regimeapi.com,Finance,No,200,adicionada,redireciona para https://regimeapi.com/
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10591,Noise,https://bringnoise.com/docs,Entertainment,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10577,CZB News,https://news.czb.com/en/api,Cryptocurrency,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10572,QuayData,https://www.quaydata.io/en/pricing,Transportation,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10569,Monitrs,https://monit.rs/api-docs,Development,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10568,VsNews,https://www.vsnews.ai,News,No,200,adicionada,redireciona para https://www.vsnews.ai/
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10560,Tempmailkey,https://tempmailkey.com/developers,Email,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10541,Wappalyzer Catalog,https://www.wappalyzer.com/docs/api/v3/catalog,Development,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10534,AgentDrives,https://agentdrives.com/docs/api,Development,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10532,ware2ware GS1-128,https://ware2ware.app/ai-agents/?utm_source=github,Data Validation,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10529,Email Prices,https://emailprices.com/agents,Email,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10526,Atrox,https://atroxintel.com/api/summary.json,Open Data,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10525,AI Model Shutdowns,https://ergini.com/tools/ai-model-shutdown-checker#calendar,Development,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,public-apis PR #10523,Korean Romanization,https://korean-romanize.pages.dev/openapi.json,Text Analysis,No,200,adicionada,
+2026-12-21 09:25:53,20261221-092553-1915,candidata,várias,,,,,429,recusada_status_429,8 APIs (limite de acessos); lista completa em dados/robo_recusadas.json
+2026-12-21 09:25:53,20261221-092553-1915,candidata,várias,,,,,404,recusada_status_404,6 APIs (página não existe); lista completa em dados/robo_recusadas.json
+2026-12-21 09:25:53,20261221-092553-1915,candidata,várias,,,,,,recusada_sem_resposta,3 APIs (o site não respondeu); lista completa em dados/robo_recusadas.json
+2026-12-21 09:25:53,20261221-092553-1915,candidata,várias,,,,,403,recusada_status_403,1 APIs (acesso negado (pode ser bloqueio de robôs)); lista completa em dados/robo_recusadas.json
+2026-12-21 09:25:53,20261221-092553-1915,candidata,várias,,,,,521,recusada_status_521,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-21 09:25:53,20261221-092553-1915,fim,,,,,,,concluida,53 APIs adicionadas (HTTP 200); 19 recusadas; 0 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1612

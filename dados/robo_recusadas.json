@@ -1,4 +1,175 @@
 {
+ "zoo-animal-api.herokuapp.com": {
+  "url": "https://zoo-animal-api.herokuapp.com/",
+  "nome": "Zoo Animals",
+  "fonte": "toddmotto/public-apis",
+  "status_http": 404,
+  "motivo": "página não existe",
+  "recusada_em": "2026-12-21",
+  "vezes": 14
+ },
+ "rps101.pythonanywhere.com/api": {
+  "url": "https://rps101.pythonanywhere.com/api",
+  "nome": "RPS 101",
+  "fonte": "toddmotto/public-apis",
+  "status_http": 404,
+  "motivo": "página não existe",
+  "recusada_em": "2026-12-21",
+  "vezes": 14
+ },
+ "ratings.food.gov.uk/open-data/en-gb": {
+  "url": "http://ratings.food.gov.uk/open-data/en-GB",
+  "nome": "Food Standards Agency",
+  "fonte": "toddmotto/public-apis",
+  "status_http": 404,
+  "motivo": "página não existe",
+  "recusada_em": "2026-12-21",
+  "vezes": 14
+ },
+ "placekitten.com": {
+  "url": "https://placekitten.com/",
+  "nome": "PlaceKitten",
+  "fonte": "toddmotto/public-apis",
+  "status_http": 521,
+  "motivo": "a página não respondeu 200",
+  "recusada_em": "2026-12-21",
+  "vezes": 14
+ },
+ "peptidecompare.co/developers": {
+  "url": "https://peptidecompare.co/developers",
+  "nome": "PeptideCompare.co",
+  "fonte": "public-api-lists PR #1131",
+  "status_http": 429,
+  "motivo": "limite de acessos",
+  "recusada_em": "2026-12-21",
+  "vezes": 6
+ },
+ "nursingjobs.now/data": {
+  "url": "https://nursingjobs.now/data",
+  "nome": "NursingJobs.Now",
+  "fonte": "public-apis PR #10565",
+  "status_http": 429,
+  "motivo": "limite de acessos",
+  "recusada_em": "2026-12-21",
+  "vezes": 1
+ },
+ "metaweather.com/api": {
+  "url": "https://www.metaweather.com/api/",
+  "nome": "MetaWeather",
+  "fonte": "toddmotto/public-apis",
+  "status_http": "",
+  "motivo": "ConnectionError",
+  "recusada_em": "2026-12-21",
+  "vezes": 14
+ },
+ "internationalcall.co/docs/api": {
+  "url": "https://internationalcall.co/docs/api",
+  "nome": "InternationalCall.co",
+  "fonte": "public-api-lists PR #1167",
+  "status_http": 429,
+  "motivo": "limite de acessos",
+  "recusada_em": "2026-12-21",
+  "vezes": 2
+ },
+ "glpcompare.co/partners": {
+  "url": "https://glpcompare.co/partners",
+  "nome": "GLPcompare",
+  "fonte": "public-api-lists PR #1063",
+  "status_http": 429,
+  "motivo": "limite de acessos",
+  "recusada_em": "2026-12-21",
+  "vezes": 14
+ },
+ "glp1prices.co/developers": {
+  "url": "https://glp1prices.co/developers",
+  "nome": "GLP1Prices.co",
+  "fonte": "public-api-lists PR #1058",
+  "status_http": 429,
+  "motivo": "limite de acessos",
+  "recusada_em": "2026-12-21",
+  "vezes": 14
+ },
+ "gcccardeals.com/en-qa/insights/price-index": {
+  "url": "https://gcccardeals.com/en-qa/insights/price-index",
+  "nome": "GCC Car Deals Open Data",
+  "fonte": "public-apis PR #10638",
+  "status_http": 403,
+  "motivo": "acesso negado (pode ser bloqueio de robôs)",
+  "recusada_em": "2026-12-21",
+  "vezes": 1
+ },
+ "edmedprices.com/assistants": {
+  "url": "https://edmedprices.com/assistants",
+  "nome": "EDmedPrices",
+  "fonte": "public-api-lists PR #1186",
+  "status_http": 429,
+  "motivo": "limite de acessos",
+  "recusada_em": "2026-12-21",
+  "vezes": 11
+ },
+ "compare.ac/data": {
+  "url": "https://compare.ac/data",
+  "nome": "compare.ac",
+  "fonte": "public-api-lists PR #1134",
+  "status_http": 429,
+  "motivo": "limite de acessos",
+  "recusada_em": "2026-12-21",
+  "vezes": 4
+ },
+ "bestprintondemand.co/data": {
+  "url": "https://bestprintondemand.co/data",
+  "nome": "BestPrintOnDemand",
+  "fonte": "public-api-lists PR #1064",
+  "status_http": 429,
+  "motivo": "limite de acessos",
+  "recusada_em": "2026-12-21",
+  "vezes": 14
+ },
+ "bayfiles.com/docs/api": {
+  "url": "https://bayfiles.com/docs/api",
+  "nome": "BayFiles",
+  "fonte": "toddmotto/public-apis",
+  "status_http": "",
+  "motivo": "ConnectionError",
+  "recusada_em": "2026-12-21",
+  "vezes": 14
+ },
+ "aztro.sameerkumar.website": {
+  "url": "https://aztro.sameerkumar.website/",
+  "nome": "aztro",
+  "fonte": "toddmotto/public-apis",
+  "status_http": 404,
+  "motivo": "página não existe",
+  "recusada_em": "2026-12-21",
+  "vezes": 14
+ },
+ "anonfiles.com/docs/api": {
+  "url": "https://anonfiles.com/docs/api",
+  "nome": "AnonFiles",
+  "fonte": "toddmotto/public-apis",
+  "status_http": "",
+  "motivo": "ConnectionError",
+  "recusada_em": "2026-12-21",
+  "vezes": 14
+ },
+ "aninditabasu.github.io/indica/html/vs.html": {
+  "url": "https://aninditabasu.github.io/indica/html/vs.html",
+  "nome": "Vedic Society",
+  "fonte": "toddmotto/public-apis",
+  "status_http": 404,
+  "motivo": "página não existe",
+  "recusada_em": "2026-12-21",
+  "vezes": 1
+ },
+ "age-of-empires-2-api.herokuapp.com": {
+  "url": "https://age-of-empires-2-api.herokuapp.com",
+  "nome": "Age of Empires II",
+  "fonte": "toddmotto/public-apis",
+  "status_http": 404,
+  "motivo": "página não existe",
+  "recusada_em": "2026-12-21",
+  "vezes": 14
+ },
  "app.leacrm.com/api/mcp": {
   "url": "https://app.leacrm.com/api/mcp",
   "nome": "Lea CRM",
@@ -7,15 +178,6 @@
   "motivo": "pede autenticação",
   "recusada_em": "2026-12-17",
   "vezes": 1
- },
- "zoo-animal-api.herokuapp.com": {
-  "url": "https://zoo-animal-api.herokuapp.com/",
-  "nome": "Zoo Animals",
-  "fonte": "toddmotto/public-apis",
-  "status_http": "404",
-  "motivo": "página não existe",
-  "recusada_em": "2026-12-14",
-  "vezes": 13
  },
  "zjsnrwiki.com/rest.php": {
   "url": "https://www.zjsnrwiki.com/rest.php",
@@ -1880,15 +2042,6 @@
   "recusada_em": "2026-12-14",
   "vezes": 7
  },
- "rps101.pythonanywhere.com/api": {
-  "url": "https://rps101.pythonanywhere.com/api",
-  "nome": "RPS 101",
-  "fonte": "toddmotto/public-apis",
-  "status_http": "404",
-  "motivo": "página não existe",
-  "recusada_em": "2026-12-14",
-  "vezes": 13
- },
  "roosevelt.fnde.gov.br/idp/shibboleth": {
   "url": "https://roosevelt.fnde.gov.br/idp/shibboleth",
   "nome": "Fundo Nacional de Desenvolvimento da Educação",
@@ -1997,15 +2150,6 @@
   "recusada_em": "2026-12-14",
   "vezes": 6
  },
- "ratings.food.gov.uk/open-data/en-gb": {
-  "url": "http://ratings.food.gov.uk/open-data/en-GB",
-  "nome": "Food Standards Agency",
-  "fonte": "toddmotto/public-apis",
-  "status_http": "404",
-  "motivo": "página não existe",
-  "recusada_em": "2026-12-14",
-  "vezes": 13
- },
  "query.wikidata.org/bigdata/namespace/categories/sparql": {
   "url": "https://query.wikidata.org/bigdata/namespace/categories/sparql",
   "nome": "Wikidata Query Service",
@@ -2087,15 +2231,6 @@
   "recusada_em": "2026-12-14",
   "vezes": 6
  },
- "placekitten.com": {
-  "url": "https://placekitten.com/",
-  "nome": "PlaceKitten",
-  "fonte": "toddmotto/public-apis",
-  "status_http": "521",
-  "motivo": "a página não respondeu 200",
-  "recusada_em": "2026-12-14",
-  "vezes": 13
- },
  "pitomba.unifesspa.edu.br/idp/shibboleth": {
   "url": "https://pitomba.unifesspa.edu.br/idp/shibboleth",
   "nome": "Federal University of South and Southeast of Pará",
@@ -2140,15 +2275,6 @@
   "motivo": "a página não respondeu 200",
   "recusada_em": "2026-12-14",
   "vezes": 6
- },
- "peptidecompare.co/developers": {
-  "url": "https://peptidecompare.co/developers",
-  "nome": "PeptideCompare.co",
-  "fonte": "public-api-lists PR #1131",
-  "status_http": "429",
-  "motivo": "limite de acessos",
-  "recusada_em": "2026-12-14",
-  "vezes": 5
  },
  "peakfinder.org/en/about/resources/api": {
   "url": "https://www.peakfinder.org/en/about/resources/api/",
@@ -2527,15 +2653,6 @@
   "motivo": "ConnectionError",
   "recusada_em": "2026-12-14",
   "vezes": 6
- },
- "metaweather.com/api": {
-  "url": "https://www.metaweather.com/api/",
-  "nome": "MetaWeather",
-  "fonte": "toddmotto/public-apis",
-  "status_http": "",
-  "motivo": "ConnectionError",
-  "recusada_em": "2026-12-14",
-  "vezes": 13
  },
  "mediarep.org/server/oai": {
   "url": "https://mediarep.org/server/oai/",
@@ -3175,15 +3292,6 @@
   "motivo": "página não existe",
   "recusada_em": "2026-12-14",
   "vezes": 6
- },
- "internationalcall.co/docs/api": {
-  "url": "https://internationalcall.co/docs/api",
-  "nome": "InternationalCall.co",
-  "fonte": "public-apis PR #10395",
-  "status_http": 429,
-  "motivo": "limite de acessos",
-  "recusada_em": "2026-12-14",
-  "vezes": 1
  },
  "infoscience.epfl.ch/server/oai/openaire4": {
   "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=Identify",
@@ -8036,24 +8144,6 @@
   "recusada_em": "2026-12-14",
   "vezes": 6
  },
- "glpcompare.co/partners": {
-  "url": "https://glpcompare.co/partners",
-  "nome": "GLPcompare",
-  "fonte": "public-api-lists PR #1063",
-  "status_http": "429",
-  "motivo": "limite de acessos",
-  "recusada_em": "2026-12-14",
-  "vezes": 13
- },
- "glp1prices.co/developers": {
-  "url": "https://glp1prices.co/developers",
-  "nome": "GLP1Prices.co",
-  "fonte": "public-api-lists PR #1058",
-  "status_http": "429",
-  "motivo": "limite de acessos",
-  "recusada_em": "2026-12-14",
-  "vezes": 13
- },
  "gidp.adm.u-tokyo.ac.jp/idp/shibboleth": {
   "url": "https://gidp.adm.u-tokyo.ac.jp/idp/shibboleth",
   "nome": "University of Tokyo",
@@ -8873,15 +8963,6 @@
   "recusada_em": "2026-12-14",
   "vezes": 6
  },
- "compare.ac/data": {
-  "url": "https://compare.ac/data",
-  "nome": "compare.ac",
-  "fonte": "public-api-lists PR #1134",
-  "status_http": "429",
-  "motivo": "limite de acessos",
-  "recusada_em": "2026-12-14",
-  "vezes": 3
- },
  "comicwalker-api.nicomanga.jp/api": {
   "url": "https://comicwalker-api.nicomanga.jp/api",
   "nome": "KadoComi",
@@ -9215,15 +9296,6 @@
   "recusada_em": "2026-12-14",
   "vezes": 6
  },
- "bestprintondemand.co/data": {
-  "url": "https://bestprintondemand.co/data",
-  "nome": "BestPrintOnDemand",
-  "fonte": "public-api-lists PR #1064",
-  "status_http": "429",
-  "motivo": "limite de acessos",
-  "recusada_em": "2026-12-14",
-  "vezes": 13
- },
  "bertrix.usaintlouis.be/idp/shibboleth": {
   "url": "https://bertrix.usaintlouis.be/idp/shibboleth",
   "nome": "UCLouvain Saint-Louis – Bruxelles",
@@ -9260,15 +9332,6 @@
   "recusada_em": "2026-12-14",
   "vezes": 6
  },
- "bayfiles.com/docs/api": {
-  "url": "https://bayfiles.com/docs/api",
-  "nome": "BayFiles",
-  "fonte": "toddmotto/public-apis",
-  "status_http": "",
-  "motivo": "ConnectionError",
-  "recusada_em": "2026-12-14",
-  "vezes": 13
- },
  "bathspa.ac.uk/oala/metadata": {
   "url": "https://bathspa.ac.uk/oala/metadata",
   "nome": "Bath Spa University",
@@ -9286,15 +9349,6 @@
   "motivo": "página não existe",
   "recusada_em": "2026-12-14",
   "vezes": 6
- },
- "aztro.sameerkumar.website": {
-  "url": "https://aztro.sameerkumar.website/",
-  "nome": "aztro",
-  "fonte": "toddmotto/public-apis",
-  "status_http": "404",
-  "motivo": "página não existe",
-  "recusada_em": "2026-12-14",
-  "vezes": 13
  },
  "aw-wiki.de/w/rest.php": {
   "url": "https://www.aw-wiki.de/w/rest.php",
@@ -9836,15 +9890,6 @@
   "recusada_em": "2026-12-14",
   "vezes": 7
  },
- "anonfiles.com/docs/api": {
-  "url": "https://anonfiles.com/docs/api",
-  "nome": "AnonFiles",
-  "fonte": "toddmotto/public-apis",
-  "status_http": "",
-  "motivo": "ConnectionError",
-  "recusada_em": "2026-12-14",
-  "vezes": 13
- },
  "ambre.vetagro-sup.fr/idp/shibboleth": {
   "url": "https://ambre.vetagro-sup.fr/idp/shibboleth",
   "nome": "VetAgro Sup",
@@ -9871,15 +9916,6 @@
   "motivo": "ConnectionError",
   "recusada_em": "2026-12-14",
   "vezes": 6
- },
- "age-of-empires-2-api.herokuapp.com": {
-  "url": "https://age-of-empires-2-api.herokuapp.com",
-  "nome": "Age of Empires II",
-  "fonte": "toddmotto/public-apis",
-  "status_http": "404",
-  "motivo": "página não existe",
-  "recusada_em": "2026-12-14",
-  "vezes": 13
  },
  "adfsarrayfe1.mohawkcollege.ca/adfs/services/trust": {
   "url": "http://adfsarrayfe1.mohawkcollege.ca/adfs/services/trust",
@@ -10681,15 +10717,6 @@
   "motivo": "acesso negado (pode ser bloqueio de robôs)",
   "recusada_em": "2026-12-13",
   "vezes": 4
- },
- "edmedprices.com/assistants": {
-  "url": "https://edmedprices.com/assistants",
-  "nome": "EDmedPrices",
-  "fonte": "public-apis PR #10017",
-  "status_http": "429",
-  "motivo": "limite de acessos",
-  "recusada_em": "2026-12-13",
-  "vezes": 10
  },
  "commons-query.wikimedia.org/sparql": {
   "url": "https://commons-query.wikimedia.org/sparql",
