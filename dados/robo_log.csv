@@ -1803,3 +1803,45 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-21 09:25:53,20261221-092553-1915,candidata,várias,,,,,403,recusada_status_403,1 APIs (acesso negado (pode ser bloqueio de robôs)); lista completa em dados/robo_recusadas.json
 2026-12-21 09:25:53,20261221-092553-1915,candidata,várias,,,,,521,recusada_status_521,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
 2026-12-21 09:25:53,20261221-092553-1915,fim,,,,,,,concluida,53 APIs adicionadas (HTTP 200); 19 recusadas; 0 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1612
+2026-12-21 09:32:00,20261221-093200-d6a8,inicio,,,,,,,catalogo_carregado,8012 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-21 09:32:00,20261221-093200-d6a8,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,195 APIs na fonte; 112 sem chave; 2 ainda fora do catálogo
+2026-12-21 09:32:00,20261221-093200-d6a8,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,208 APIs na fonte; 123 sem chave; 7 ainda fora do catálogo
+2026-12-21 09:32:00,20261221-093200-d6a8,fonte,public-apis-dev/public-apis,,,,,,lida,2367 APIs na fonte; 905 sem chave; 0 ainda fora do catálogo
+2026-12-21 09:32:00,20261221-093200-d6a8,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 10 ainda fora do catálogo
+2026-12-21 09:32:00,20261221-093200-d6a8,fonte,Wikidata (endereços de API),,,,,,lida,106106 APIs na fonte; 106106 sem chave ou sem autenticação informada; 1170 ainda fora do catálogo
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,,em_espera,20 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q748085,University of Perugia,https://idp.unipg.it/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q851413,University of Applied Sciences Berlin,https://login.beuth-hochschule.de/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q856651,National Library of Luxembourg,http://data.bnl.lu/apis,Open Data,Unknown,200,adicionada,redireciona para https://data.bnl.lu/apis/
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q1256518,American Numismatic Society,http://numismatics.org/search/apis,Open Data,Unknown,200,adicionada,redireciona para https://numismatics.org/search/apis
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q1633215,University of Salerno,https://auth.unisa.it/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q1742604,University of Lapland,https://idp.ulapland.fi/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q4667848,Abingdon and Witney College,https://idp.abingdon-witney.ac.uk/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q5071743,Changchun University,https://idp.ccu.edu.cn/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q5121865,Cirencester College,https://idp.cirencester.ac.uk/idp,Open Data,Unknown,200,adicionada,redireciona para https://idp.cirencester.ac.uk/idp/
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q5509000,Fundação para a Ciência e Tecnologia,https://idp.fct.pt/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q5639373,Hainan Normal University,https://idp.hainnu.edu.cn/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q6039639,Institute for Social and Economic Change,https://idp.isec.ac.in/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q8070664,Zhejiang Gongshang University,https://idp.zjgsu.edu.cn/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q29522510,Portalegre Polytechnic University,https://idp.ipportalegre.pt/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q142690522,Hemp'in,https://hempin.org/api/v1,Open Data,Unknown,200,adicionada,
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q142693512,API données ouvertes Hydro-Québec,https://donnees.hydroquebec.com/api/explore/v2.1/,Open Data,Unknown,200,adicionada,
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,Wikidata Q142774670,Qafiyah,https://api.qafiyah.com/v1,Open Data,Unknown,200,adicionada,redireciona para https://api.qafiyah.com/v1/docs
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,,recusada_sem_resposta,778 APIs (o site não respondeu); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,404,recusada_status_404,261 APIs (página não existe); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,403,recusada_status_403,44 APIs (acesso negado (pode ser bloqueio de robôs)); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,503,recusada_status_503,18 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,401,recusada_status_401,10 APIs (pede autenticação); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,400,recusada_status_400,9 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,405,recusada_status_405,9 APIs (método não aceito); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,500,recusada_status_500,8 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,502,recusada_status_502,3 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,412,recusada_status_412,2 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,429,recusada_status_429,2 APIs (limite de acessos); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,410,recusada_status_410,2 APIs (página removida); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,406,recusada_status_406,2 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,525,recusada_status_525,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,483,recusada_status_483,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,300,recusada_status_300,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,candidata,várias,,,,,422,recusada_status_422,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-21 09:32:00,20261221-093200-d6a8,fim,,,,,,,concluida,17 APIs adicionadas (HTTP 200); 1152 recusadas; 20 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1629
