@@ -1853,3 +1853,27 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-21 09:42:28,20261221-094228-07c0,fonte,Wikidata (endereços de API),,,,,,fonte_indisponivel,ChunkedEncodingError: Response ended prematurely
 2026-12-21 09:42:28,20261221-094228-07c0,candidata,várias,,,,,,em_espera,19 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
 2026-12-21 09:42:28,20261221-094228-07c0,fim,,,,,,,concluida,0 APIs adicionadas (HTTP 200); 0 recusadas; 19 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1629
+2026-12-22 05:43:24,20261222-054324-3824,inicio,,,,,,,catalogo_carregado,8053 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-22 05:43:24,20261222-054324-3824,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,210 APIs na fonte; 124 sem chave; 13 ainda fora do catálogo
+2026-12-22 05:43:24,20261222-054324-3824,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,209 APIs na fonte; 123 sem chave; 10 ainda fora do catálogo
+2026-12-22 05:43:24,20261222-054324-3824,fonte,public-apis-dev/public-apis,,,,,,lida,2386 APIs na fonte; 914 sem chave; 0 ainda fora do catálogo
+2026-12-22 05:43:24,20261222-054324-3824,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 10 ainda fora do catálogo
+2026-12-22 05:43:24,20261222-054324-3824,fonte,Wikidata (endereços de API),,,,,,lida,106106 APIs na fonte; 106106 sem chave ou sem autenticação informada; 1153 ainda fora do catálogo
+2026-12-22 05:43:24,20261222-054324-3824,candidata,várias,,,,,,em_espera,1171 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
+2026-12-22 05:43:24,20261222-054324-3824,reconferencia,várias,,,,,200,mantidas,10 APIs continuam respondendo 200
+2026-12-22 05:43:24,20261222-054324-3824,candidata,public-apis PR #10779,QRHold,https://qrhold.com/qr-code-api,Development,No,200,adicionada,
+2026-12-22 05:43:24,20261222-054324-3824,candidata,public-apis PR #10776,ROBOJAM Tracks,https://robojam.io/api/tracks,Music,No,200,adicionada,
+2026-12-22 05:43:24,20261222-054324-3824,candidata,public-apis PR #10763,BMKG Weather Forecast,https://www.bmkg.go.id/data/prakiraan-cuaca,Weather,No,200,adicionada,
+2026-12-22 05:43:24,20261222-054324-3824,candidata,public-apis PR #10755,Web checks,https://webchecks.app/integrations/api,Development,No,200,adicionada,
+2026-12-22 05:43:24,20261222-054324-3824,candidata,public-apis PR #10752,Fileion,https://developers.fileion.com/api,Development,No,200,adicionada,
+2026-12-22 05:43:24,20261222-054324-3824,candidata,public-apis PR #10749,GoldPrice Earth,https://goldprice.earth/api,Finance,No,200,adicionada,
+2026-12-22 05:43:24,20261222-054324-3824,candidata,public-apis PR #10748,DealMahal,https://dealmahal.com/api,Jobs,No,200,adicionada,
+2026-12-22 05:43:24,20261222-054324-3824,candidata,public-apis PR #10745,Cellect Data,https://www.cellect.ai/data/api,Open Data,No,200,adicionada,
+2026-12-22 05:43:24,20261222-054324-3824,candidata,public-apis PR #10742,AppPriceDB,https://apppricedb.com/api/,Shopping,No,200,adicionada,
+2026-12-22 05:43:24,20261222-054324-3824,candidata,public-apis PR #10741,uaid,https://ua.tn3w.dev/docs,Development,No,200,adicionada,
+2026-12-22 05:43:24,20261222-054324-3824,candidata,public-apis PR #10740,iplore,https://ip.tn3w.dev/docs,Geocoding,No,200,adicionada,
+2026-12-22 05:43:24,20261222-054324-3824,candidata,public-api-lists PR #1213,LASIIMOV Rug Check,https://lasiimov.com/developers,Cryptocurrency,No,200,adicionada,
+2026-12-22 05:43:24,20261222-054324-3824,candidata,public-api-lists PR #1210,Proof Random API,https://github.com/kepler-ops-maker/proof-random-api,Development,No,200,adicionada,
+2026-12-22 05:43:24,20261222-054324-3824,candidata,public-api-lists PR #1207,Nano.to,https://docs.nano.to/rpc,Cryptocurrency,No,200,adicionada,
+2026-12-22 05:43:24,20261222-054324-3824,candidata,public-api-lists PR #1204,Gold VM Manager,https://github.com/wbw20000/gold-vm-manager,Open Source Projects,No,200,adicionada,
+2026-12-22 05:43:24,20261222-054324-3824,fim,,,,,,,concluida,15 APIs adicionadas (HTTP 200); 0 recusadas; 1171 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1644

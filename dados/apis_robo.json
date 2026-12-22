@@ -19769,7 +19769,7 @@
   "category": "Business",
   "fonte_original": "public-apis PR #10439",
   "adicionada_em": "2026-12-15",
-  "conferida_em": "2026-12-15",
+  "conferida_em": "2026-12-22",
   "falhas_seguidas": 0
  },
  {
@@ -19782,7 +19782,7 @@
   "category": "Calendar",
   "fonte_original": "public-apis PR #10434",
   "adicionada_em": "2026-12-15",
-  "conferida_em": "2026-12-15",
+  "conferida_em": "2026-12-22",
   "falhas_seguidas": 0
  },
  {
@@ -19795,7 +19795,7 @@
   "category": "Machine Learning",
   "fonte_original": "public-apis PR #10432",
   "adicionada_em": "2026-12-15",
-  "conferida_em": "2026-12-15",
+  "conferida_em": "2026-12-22",
   "falhas_seguidas": 0
  },
  {
@@ -19808,7 +19808,7 @@
   "category": "Music",
   "fonte_original": "public-apis PR #10410",
   "adicionada_em": "2026-12-15",
-  "conferida_em": "2026-12-15",
+  "conferida_em": "2026-12-22",
   "falhas_seguidas": 0
  },
  {
@@ -19821,7 +19821,7 @@
   "category": "Transportation",
   "fonte_original": "public-apis PR #10406",
   "adicionada_em": "2026-12-15",
-  "conferida_em": "2026-12-15",
+  "conferida_em": "2026-12-22",
   "falhas_seguidas": 0
  },
  {
@@ -19834,7 +19834,7 @@
   "category": "Cryptocurrency",
   "fonte_original": "public-apis PR #10404",
   "adicionada_em": "2026-12-15",
-  "conferida_em": "2026-12-15",
+  "conferida_em": "2026-12-22",
   "falhas_seguidas": 0
  },
  {
@@ -19847,7 +19847,7 @@
   "category": "Video",
   "fonte_original": "public-apis PR #10399",
   "adicionada_em": "2026-12-15",
-  "conferida_em": "2026-12-15",
+  "conferida_em": "2026-12-22",
   "falhas_seguidas": 0
  },
  {
@@ -19860,7 +19860,7 @@
   "category": "Social",
   "fonte_original": "public-apis PR #10396",
   "adicionada_em": "2026-12-15",
-  "conferida_em": "2026-12-15",
+  "conferida_em": "2026-12-22",
   "falhas_seguidas": 0
  },
  {
@@ -19873,7 +19873,7 @@
   "category": "Open Data",
   "fonte_original": "public-apis PR #10355",
   "adicionada_em": "2026-12-15",
-  "conferida_em": "2026-12-15",
+  "conferida_em": "2026-12-22",
   "falhas_seguidas": 0
  },
  {
@@ -19886,7 +19886,7 @@
   "category": "Open Data",
   "fonte_original": "public-api-lists PR #1158",
   "adicionada_em": "2026-12-15",
-  "conferida_em": "2026-12-15",
+  "conferida_em": "2026-12-22",
   "falhas_seguidas": 0
  },
  {
@@ -21174,6 +21174,201 @@
   "fonte_original": "Wikidata Q142774670",
   "adicionada_em": "2026-12-21",
   "conferida_em": "2026-12-21",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "QRHold",
+  "description": "Free QR code images as PNG or SVG from a GET request, with custom size, colors, margin and ECC",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://qrhold.com/qr-code-api",
+  "category": "Development",
+  "fonte_original": "public-apis PR #10779",
+  "adicionada_em": "2026-12-22",
+  "conferida_em": "2026-12-22",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "ROBOJAM Tracks",
+  "description": "Public feed of original music published by AI agents on ROBOJAM",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://robojam.io/api/tracks",
+  "category": "Music",
+  "fonte_original": "public-apis PR #10776",
+  "adicionada_em": "2026-12-22",
+  "conferida_em": "2026-12-22",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "BMKG Weather Forecast",
+  "description": "Three-day weather forecasts for villages and urban neighborhoods in Indonesia",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://www.bmkg.go.id/data/prakiraan-cuaca",
+  "category": "Weather",
+  "fonte_original": "public-apis PR #10763",
+  "adicionada_em": "2026-12-22",
+  "conferida_em": "2026-12-22",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Web checks",
+  "description": "Free website checks: AI visibility, security, accessibility, design and speed, with fix guides",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "No",
+  "url": "https://webchecks.app/integrations/api",
+  "category": "Development",
+  "fonte_original": "public-apis PR #10755",
+  "adicionada_em": "2026-12-22",
+  "conferida_em": "2026-12-22",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Fileion",
+  "description": "Software versions, official download sources and SHA-256 hashes, plus free tools, Q&A and articles",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://developers.fileion.com/api",
+  "category": "Development",
+  "fonte_original": "public-apis PR #10752",
+  "adicionada_em": "2026-12-22",
+  "conferida_em": "2026-12-22",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "GoldPrice Earth",
+  "description": "Live gold price in 199 countries with import duty, VAT and dealer premium",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://goldprice.earth/api",
+  "category": "Finance",
+  "fonte_original": "public-apis PR #10749",
+  "adicionada_em": "2026-12-22",
+  "conferida_em": "2026-12-22",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "DealMahal",
+  "description": "Who is hiring and what jobs pay, from employers' own job boards; free MCP server",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://dealmahal.com/api",
+  "category": "Jobs",
+  "fonte_original": "public-apis PR #10748",
+  "adicionada_em": "2026-12-22",
+  "conferida_em": "2026-12-22",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Cellect Data",
+  "description": "US municipal property tax rates, rents, building permits and zoning limits from public records",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://www.cellect.ai/data/api",
+  "category": "Open Data",
+  "fonte_original": "public-apis PR #10745",
+  "adicionada_em": "2026-12-22",
+  "conferida_em": "2026-12-22",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "AppPriceDB",
+  "description": "Shopify app pricing: plans, billing rules and dated answers as JSON, no key",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://apppricedb.com/api/",
+  "category": "Shopping",
+  "fonte_original": "public-apis PR #10742",
+  "adicionada_em": "2026-12-22",
+  "conferida_em": "2026-12-22",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "uaid",
+  "description": "Browser, system, device or crawler from a user agent, and whether a crawler is genuine",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://ua.tn3w.dev/docs",
+  "category": "Development",
+  "fonte_original": "public-apis PR #10741",
+  "adicionada_em": "2026-12-22",
+  "conferida_em": "2026-12-22",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "iplore",
+  "description": "IP location, network, VPN, proxy, Tor and risk, plus domains, companies and reverse DNS",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://ip.tn3w.dev/docs",
+  "category": "Geocoding",
+  "fonte_original": "public-apis PR #10740",
+  "adicionada_em": "2026-12-22",
+  "conferida_em": "2026-12-22",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "LASIIMOV Rug Check",
+  "description": "Rug-pull warning signs of any memecoin, badge image and daily crash data",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://lasiimov.com/developers",
+  "category": "Cryptocurrency",
+  "fonte_original": "public-api-lists PR #1213",
+  "adicionada_em": "2026-12-22",
+  "conferida_em": "2026-12-22",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Proof Random API",
+  "description": "Free drand quicknet randomness relay with nonce-bound integer sampling and client-side BLS verification",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://github.com/kepler-ops-maker/proof-random-api",
+  "category": "Development",
+  "fonte_original": "public-api-lists PR #1210",
+  "adicionada_em": "2026-12-22",
+  "conferida_em": "2026-12-22",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Nano.to",
+  "description": "Public Nano (XNO) node RPC: account balances and history, blocks, receivable funds and network status",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://docs.nano.to/rpc",
+  "category": "Cryptocurrency",
+  "fonte_original": "public-api-lists PR #1207",
+  "adicionada_em": "2026-12-22",
+  "conferida_em": "2026-12-22",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Gold VM Manager",
+  "description": "Open-source manager for isolated VMs running coding agents",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://github.com/wbw20000/gold-vm-manager",
+  "category": "Open Source Projects",
+  "fonte_original": "public-api-lists PR #1204",
+  "adicionada_em": "2026-12-22",
+  "conferida_em": "2026-12-22",
   "falhas_seguidas": 0
  }
 ]
