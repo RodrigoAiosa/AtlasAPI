@@ -1,4 +1,13 @@
 {
+ "api.twitter.com/2/users": {
+  "url": "https://api.twitter.com/2/users/",
+  "nome": "X account",
+  "fonte": "Wikidata Q63976454",
+  "status_http": 401,
+  "motivo": "pede autenticação",
+  "recusada_em": "2026-12-23",
+  "vezes": 1
+ },
  "zoo-animal-api.herokuapp.com": {
   "url": "https://zoo-animal-api.herokuapp.com/",
   "nome": "Zoo Animals",
@@ -10609,15 +10618,6 @@
   "motivo": "limite de acessos",
   "recusada_em": "2026-12-13",
   "vezes": 4
- },
- "registry.deploy.report/docs/v1": {
-  "url": "https://registry.deploy.report/docs/v1",
-  "nome": "DEPLOY",
-  "fonte": "public-apis PR #9972",
-  "status_http": "429",
-  "motivo": "limite de acessos",
-  "recusada_em": "2026-12-12",
-  "vezes": 8
  },
  "apibharat.com/docs": {
   "url": "https://apibharat.com/docs",
