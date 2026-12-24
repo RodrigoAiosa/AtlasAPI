@@ -1899,3 +1899,73 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-23 05:43:23,20261223-054323-d31f,candidata,public-api-lists PR #1216,SAL'AD PULSE,https://github.com/SaladPulse/pulse-api,Cryptocurrency,No,200,adicionada,
 2026-12-23 05:43:23,20261223-054323-d31f,candidata,várias,,,,,401,recusada_status_401,1 APIs (pede autenticação); lista completa em dados/robo_recusadas.json
 2026-12-23 05:43:23,20261223-054323-d31f,fim,,,,,,,concluida,13 APIs adicionadas (HTTP 200); 1 recusadas; 1170 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1657
+2026-12-24 05:43:26,20261224-054326-fc06,inicio,,,,,,,catalogo_carregado,8125 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-24 05:43:26,20261224-054326-fc06,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,209 APIs na fonte; 128 sem chave; 24 ainda fora do catálogo
+2026-12-24 05:43:26,20261224-054326-fc06,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,207 APIs na fonte; 131 sem chave; 7 ainda fora do catálogo
+2026-12-24 05:43:26,20261224-054326-fc06,fonte,public-apis-dev/public-apis,,,,,,lida,2433 APIs na fonte; 934 sem chave; 0 ainda fora do catálogo
+2026-12-24 05:43:26,20261224-054326-fc06,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 10 ainda fora do catálogo
+2026-12-24 05:43:26,20261224-054326-fc06,fonte,Wikidata (endereços de API),,,,,,fonte_indisponivel,HTTPError: 504 Server Error: Gateway Timeout for url: https://query.wikidata.org/sparql?query=%0ASELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fendpoint+WHERE+%7B%0A++%3Fitem+wdt%3AP6269+%3Fendpoin
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,várias,,,,,,em_espera,18 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,public-apis PR #10111,RentHash Hashpower Price Index,https://renthash.io/hashpower-price-index,Cryptocurrency,No,403,removida,2 testes seguidos sem 200: acesso negado (pode ser bloqueio de robôs)
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q170109,Berlin State Library,http://sru.k10plus.de/opac-de-1,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q315229,German Sport University Cologne,https://sso.dshs-koeln.de/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q506436,University of Flensburg,https://idp.uni-flensburg.de/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q568554,University of Caen Normandy,https://idp3.unicaen.fr/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q616905,University of Augsburg,https://idp.rz.uni-augsburg.de/simplesaml/saml2/idp/metadata.php,Open Data,Unknown,426,falhou_uma_vez,a página não respondeu 200; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q738258,University of Miami,https://caneid.miami.edu/idp/shibboleth,Open Data,Unknown,403,removida,2 testes seguidos sem 200: acesso negado (pode ser bloqueio de robôs)
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q1039400,Beijing University of Chinese Medicine,https://idplib.bucm.edu.cn/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q1063819,National Széchényi Library,https://idp.oszk.hu/saml/saml2/idp/metadata.php,Open Data,Unknown,,removida,2 testes seguidos sem 200: ConnectTimeout
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q1194988,Paris 8 University,https://idp2.univ-paris8.fr/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectionError; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q1587855,École des hautes études en santé publique,https://idp.ehesp.fr/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q1622138,Rhine-Waal University of Applied Sciences,https://sso.hochschule-rhein-waal.de/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q1661325,Indiana University of Pennsylvania,https://webso.iup.edu/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ReadTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q3578127,École nationale de la statistique et de l'analyse de l'information,https://idp2.ensai.fr/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ReadTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q5508996,Fundação Getúlio Vargas,https://cafe.fgv.br/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectionError; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q5698213,Hefei University of Technology,https://idp.hfut.edu.cn/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectionError; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q7488458,Shanghai University of Sport,https://idp.sus.edu.cn/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q8044115,Xiamen University of Technology,https://idp.xmut.edu.cn/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectionError; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q16995868,Lancaster and Morecambe College,https://idp.lmc.ac.uk/idp/shibboleth,Open Data,Unknown,,removida,2 testes seguidos sem 200: ConnectTimeout
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q17040482,Jinling Institute of Technology,https://idp.jit.edu.cn/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ReadTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q20053268,Centro Universitário do Sul de Minas,https://idp.unis.edu.br/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectionError; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q21040628,KENOM,https://www.kenom.de/oai/,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q47263042,AmphibiaWeb,https://amphibiaweb.org/amphib_names.json,Open Data,Unknown,,removida,2 testes seguidos sem 200: ConnectTimeout
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q63432733,open.nrw,https://open.nrw/api/3/action/package_list,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q84496594,Calaix,http://calaix.gencat.cat/oai/request,Open Data,Unknown,,falhou_uma_vez,SSLError; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q87763186,rectorat d'académie de Strasbourg,https://federation.ac-strasbourg.fr/idp/shibboleth,Open Data,Unknown,,removida,2 testes seguidos sem 200: ConnectTimeout
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q96192978,Memobase,https://api.memobase.ch/,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q96473741,Wetzipedia,https://www.wetzipedia.ch/w/rest.php,Open Data,Unknown,,removida,2 testes seguidos sem 200: ReadTimeout
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q96473909,Chamapedia,https://www.chamapedia.ch/w/rest.php,Open Data,Unknown,,removida,2 testes seguidos sem 200: ReadTimeout
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q96948812,Open data portal of the City of Zurich,https://opendata.mmdecin.cz/api/3/action/package_list,Open Data,Unknown,,removida,2 testes seguidos sem 200: ConnectTimeout
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q97145394,Aachen open data,https://offenedaten.aachen.de/api/3/action/package_list,Open Data,Unknown,,falhou_uma_vez,ReadTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q108408535,District Parliament Information System of the Märkisch-Oderland County,https://ratsinfo-online.net/landkreis-mol-bi/oparl/1.0/system.asp,Open Data,Unknown,,removida,2 testes seguidos sem 200: ConnectTimeout
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q109248046,CiteAs,https://api.citeas.org,Open Data,Unknown,,falhou_uma_vez,ReadTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q113456838,KnolBase,https://ringgaard.com/reconcile/,Open Data,Unknown,,falhou_uma_vez,ConnectionError; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q122584745,Ma carte,https://macarte.ign.fr/api,Open Data,Unknown,503,falhou_uma_vez,a página não respondeu 200; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q131451039,backspace,https://status.bckspc.de/,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,Wikidata Q48756,CNES,https://sso.cnes.fr,Open Data,Unknown,,falhou_uma_vez,ReadTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,public-apis PR #10495,NEXORA,https://nexorra.cv/api-docs.html,Cryptocurrency,No,503,falhou_uma_vez,a página não respondeu 200; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-24 05:43:26,20261224-054326-fc06,reconferencia,várias,,,,,200,mantidas,1395 APIs continuam respondendo 200
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10881,Namaste Vishwa,https://namastevishwa.com/api/,Government,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10880,BlueBlox,https://blueblox.global/openapi.json,Open Data,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10878,The Launch Directory,https://thelaunchdirectory.com/developers,Business,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10876,GeminiReset,https://www.geminireset.net/developers/,Open Data,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10873,EuroStoreIndex,https://eurostoreindex.com/developers,Open Data,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10871,DMARCPulse,https://getdmarcpulse.com/llms.txt,Email,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10870,US Address,https://usaddress.dev/docs/,Data Validation,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10869,Biking Network,https://biking.network/mcp/,Sports & Fitness,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10866,LaunchMention,https://launchmention.com/agents,Development,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10865,Dynamoi,https://dynamoi.com/data,Music,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10860,DomainCheck,https://domaincheck.best/agents,Development,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10858,Broadcast Atlas,https://broadcastatlas.com/developers,Video,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10856,TensaHub,https://tensahub.com/api/openapi.json,Machine Learning,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10852,FrankQR,https://frankqr.com/api/,Development,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10849,Assize Data,https://assizedata.co.uk/projects/api/,Government,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10848,Tie-In,https://github.com/adminplaytiein/tie-in#the-puzzle-data,Games & Comics,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10845,TON Weather,https://feeltheblock.cc/weather,Blockchain,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10840,Blablagues,https://www.blablagues.net/api.html,Entertainment,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10835,GeoRutter,https://georutter.org/docs/api/,Open Data,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10834,Emails.help,https://emails.help/developers,Email,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10833,Tafqeet,https://ahmed-abdelhamed.com/en/tools/tafqeet-api/,Text Analysis,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10832,SaaS Pricing & llms.txt Feed,https://pricing-api.tryouraitools.com/docs,Business,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-api-lists PR #1241,Transferise,https://transferise.com/ai-assistants,Transportation,No,200,adicionada,
+2026-12-24 05:43:26,20261224-054326-fc06,fim,,,,,,,concluida,23 APIs adicionadas (HTTP 200); 0 recusadas; 18 em espera; 0 adiadas; 10 removidas na reconferência; total do robô: 1670
