@@ -1969,3 +1969,36 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-apis PR #10832,SaaS Pricing & llms.txt Feed,https://pricing-api.tryouraitools.com/docs,Business,No,200,adicionada,
 2026-12-24 05:43:26,20261224-054326-fc06,candidata,public-api-lists PR #1241,Transferise,https://transferise.com/ai-assistants,Transportation,No,200,adicionada,
 2026-12-24 05:43:26,20261224-054326-fc06,fim,,,,,,,concluida,23 APIs adicionadas (HTTP 200); 0 recusadas; 18 em espera; 0 adiadas; 10 removidas na reconferência; total do robô: 1670
+2026-12-25 05:43:24,20261225-054324-4cc7,inicio,,,,,,,catalogo_carregado,8138 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-25 05:43:24,20261225-054324-4cc7,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,217 APIs na fonte; 144 sem chave; 22 ainda fora do catálogo
+2026-12-25 05:43:24,20261225-054324-4cc7,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,204 APIs na fonte; 127 sem chave; 6 ainda fora do catálogo
+2026-12-25 05:43:24,20261225-054324-4cc7,fonte,public-apis-dev/public-apis,,,,,,lida,2433 APIs na fonte; 934 sem chave; 0 ainda fora do catálogo
+2026-12-25 05:43:24,20261225-054324-4cc7,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 10 ainda fora do catálogo
+2026-12-25 05:43:24,20261225-054324-4cc7,fonte,Wikidata (endereços de API),,,,,,lida,106107 APIs na fonte; 106107 sem chave ou sem autenticação informada; 1163 ainda fora do catálogo
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,várias,,,,,,em_espera,1169 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10921,ZoneIA,https://zoneia.fr/docs/api,Open Data,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10920,Vardgo Deprecation Calendar,https://www.vardgo.com/deprecations/2027,Calendar,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10919,DeedArc,https://deedarc.com/rest-api/,Finance,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10916,FuelRate,https://fuelrate.in/api/,Vehicle,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10915,TasadelBCV,https://tasadelbcv.com/api/,Currency Exchange,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10914,SeqChem,https://seqandchem.com/api,Science & Math,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10913,Litmiq Scan API,https://litmiq.com/integrations,Security,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10912,ChartDrop,https://chartdrop.steadyworkleads.workers.dev,Development,No,200,adicionada,redireciona para https://chartdrop.steadyworkleads.workers.dev/
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10911,openalternative.org,https://openalternative.org/api/,Development,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10909,Obsidian Plugin Observatory,https://observatory.md/data,Development,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10906,Noticias CapitalTorreon,https://noticias.capitaltorreon.com/agentes,News,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10905,Bdfd,https://www.bdfdapi.xyz/docs,Development,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10904,Case Tracker,https://uscistracker.co/developers,Government,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10900,Sketch Card Archive,https://sketch.cards/developers,Art & Design,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10895,Tronergy,https://docs.tronergy.io/docs/api/pricing,Cryptocurrency,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10894,Yond,https://www.yond.com/developers/,Transportation,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10893,HairLossCompare,https://hairlosscompare.com/openapi.json,Health,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10890,Destiny Matrix,https://matrix-destinychart.com/docs,Personality,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10888,Slippage Index,https://slippageindex.com/api/,Currency Exchange,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10887,UAP Feed,https://uapfeed.com/docs,Open Data,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,public-apis PR #10886,Tianji Ziwei,https://tianji-ziwei-a26.pages.dev/embed/,Calendar,No,200,adicionada,
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,várias,,,,,,recusada_sem_resposta,8 APIs (o site não respondeu); lista completa em dados/robo_recusadas.json
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,várias,,,,,403,recusada_status_403,1 APIs (acesso negado (pode ser bloqueio de robôs)); lista completa em dados/robo_recusadas.json
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,várias,,,,,405,recusada_status_405,1 APIs (método não aceito); lista completa em dados/robo_recusadas.json
+2026-12-25 05:43:24,20261225-054324-4cc7,candidata,várias,,,,,401,recusada_status_401,1 APIs (pede autenticação); lista completa em dados/robo_recusadas.json
+2026-12-25 05:43:24,20261225-054324-4cc7,fim,,,,,,,concluida,21 APIs adicionadas (HTTP 200); 11 recusadas; 1169 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1691

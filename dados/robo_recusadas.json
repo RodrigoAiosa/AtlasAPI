@@ -1,4 +1,103 @@
 {
+ "wetzipedia.ch/w/rest.php": {
+  "url": "https://www.wetzipedia.ch/w/rest.php",
+  "nome": "Wetzipedia",
+  "fonte": "Wikidata Q96473741",
+  "status_http": "",
+  "motivo": "ReadTimeout",
+  "recusada_em": "2026-12-25",
+  "vezes": 1
+ },
+ "ratsinfo-online.net/landkreis-mol-bi/oparl/1.0/system.asp": {
+  "url": "https://ratsinfo-online.net/landkreis-mol-bi/oparl/1.0/system.asp",
+  "nome": "District Parliament Information System of the Märkisch-Oderland County",
+  "fonte": "Wikidata Q108408535",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2026-12-25",
+  "vezes": 1
+ },
+ "opendata.mmdecin.cz/api/3/action/package_list": {
+  "url": "https://opendata.mmdecin.cz/api/3/action/package_list",
+  "nome": "Open data portal of the City of Zurich",
+  "fonte": "Wikidata Q96948812",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2026-12-25",
+  "vezes": 1
+ },
+ "idp.oszk.hu/saml/saml2/idp/metadata.php": {
+  "url": "https://idp.oszk.hu/saml/saml2/idp/metadata.php",
+  "nome": "National Széchényi Library",
+  "fonte": "Wikidata Q1063819",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2026-12-25",
+  "vezes": 1
+ },
+ "idp.lmc.ac.uk/idp/shibboleth": {
+  "url": "https://idp.lmc.ac.uk/idp/shibboleth",
+  "nome": "Lancaster and Morecambe College",
+  "fonte": "Wikidata Q16995868",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2026-12-25",
+  "vezes": 1
+ },
+ "federation.ac-strasbourg.fr/idp/shibboleth": {
+  "url": "https://federation.ac-strasbourg.fr/idp/shibboleth",
+  "nome": "rectorat d'académie de Strasbourg",
+  "fonte": "Wikidata Q87763186",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2026-12-25",
+  "vezes": 1
+ },
+ "chamapedia.ch/w/rest.php": {
+  "url": "https://www.chamapedia.ch/w/rest.php",
+  "nome": "Chamapedia",
+  "fonte": "Wikidata Q96473909",
+  "status_http": "",
+  "motivo": "ReadTimeout",
+  "recusada_em": "2026-12-25",
+  "vezes": 1
+ },
+ "caneid.miami.edu/idp/shibboleth": {
+  "url": "https://caneid.miami.edu/idp/shibboleth",
+  "nome": "University of Miami",
+  "fonte": "Wikidata Q738258",
+  "status_http": 403,
+  "motivo": "acesso negado (pode ser bloqueio de robôs)",
+  "recusada_em": "2026-12-25",
+  "vezes": 1
+ },
+ "app.leacrm.com/api/mcp": {
+  "url": "https://app.leacrm.com/api/mcp",
+  "nome": "Lea CRM",
+  "fonte": "Wikidata Q140288269",
+  "status_http": 401,
+  "motivo": "pede autenticação",
+  "recusada_em": "2026-12-25",
+  "vezes": 2
+ },
+ "api.mangabaka.org/mcp": {
+  "url": "https://api.mangabaka.org/mcp",
+  "nome": "MangaBaka",
+  "fonte": "Wikidata Q138783822",
+  "status_http": 405,
+  "motivo": "método não aceito",
+  "recusada_em": "2026-12-25",
+  "vezes": 1
+ },
+ "amphibiaweb.org/amphib_names.json": {
+  "url": "https://amphibiaweb.org/amphib_names.json",
+  "nome": "AmphibiaWeb",
+  "fonte": "Wikidata Q47263042",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2026-12-25",
+  "vezes": 1
+ },
  "api.twitter.com/2/users": {
   "url": "https://api.twitter.com/2/users/",
   "nome": "X account",
@@ -10546,15 +10645,6 @@
   "motivo": "ConnectTimeout",
   "recusada_em": "2026-12-21",
   "vezes": 7
- },
- "app.leacrm.com/api/mcp": {
-  "url": "https://app.leacrm.com/api/mcp",
-  "nome": "Lea CRM",
-  "fonte": "Wikidata Q140288269",
-  "status_http": 401,
-  "motivo": "pede autenticação",
-  "recusada_em": "2026-12-17",
-  "vezes": 1
  },
  "videogameschronicle.com/wp-json/wp/v2/themes": {
   "url": "https://www.videogameschronicle.com/wp-json/wp/v2/themes",
