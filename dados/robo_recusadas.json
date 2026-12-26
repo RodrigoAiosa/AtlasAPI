@@ -1,4 +1,13 @@
 {
+ "continental.net/expired-domains-api": {
+  "url": "https://www.continental.net/expired-domains-api/",
+  "nome": "continental.net Expiring Domains",
+  "fonte": "public-apis PR #10932",
+  "status_http": 403,
+  "motivo": "acesso negado (pode ser bloqueio de robôs)",
+  "recusada_em": "2026-12-26",
+  "vezes": 1
+ },
  "wetzipedia.ch/w/rest.php": {
   "url": "https://www.wetzipedia.ch/w/rest.php",
   "nome": "Wetzipedia",

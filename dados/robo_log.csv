@@ -2002,3 +2002,30 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-25 05:43:24,20261225-054324-4cc7,candidata,várias,,,,,405,recusada_status_405,1 APIs (método não aceito); lista completa em dados/robo_recusadas.json
 2026-12-25 05:43:24,20261225-054324-4cc7,candidata,várias,,,,,401,recusada_status_401,1 APIs (pede autenticação); lista completa em dados/robo_recusadas.json
 2026-12-25 05:43:24,20261225-054324-4cc7,fim,,,,,,,concluida,21 APIs adicionadas (HTTP 200); 11 recusadas; 1169 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1691
+2026-12-26 05:43:28,20261226-054328-47e4,inicio,,,,,,,catalogo_carregado,8164 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-26 05:43:28,20261226-054328-47e4,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,215 APIs na fonte; 141 sem chave; 17 ainda fora do catálogo
+2026-12-26 05:43:28,20261226-054328-47e4,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,205 APIs na fonte; 128 sem chave; 9 ainda fora do catálogo
+2026-12-26 05:43:28,20261226-054328-47e4,fonte,public-apis-dev/public-apis,,,,,,lida,2433 APIs na fonte; 934 sem chave; 0 ainda fora do catálogo
+2026-12-26 05:43:28,20261226-054328-47e4,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 10 ainda fora do catálogo
+2026-12-26 05:43:28,20261226-054328-47e4,fonte,Wikidata (endereços de API),,,,,,lida,106107 APIs na fonte; 106107 sem chave ou sem autenticação informada; 1163 ainda fora do catálogo
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,várias,,,,,,em_espera,1180 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-apis PR #10967,ExhibitView Legaltech,https://github.com/exhibitview-net/legaltech-intelligence,Business,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-apis PR #10961,OrnitoRank,https://ornitorank.me/observatory,Open Data,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-apis PR #10959,HDASHER Filter Cross-Reference,https://www.dasherfilter.com/developers/,Vehicle,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-apis PR #10952,Frontrunner Jobs,https://jobsfrontrunner.com/openapi.json,Jobs,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-apis PR #10949,Unicorn Screener,https://unicornscreener.vc/startup-api,Business,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-apis PR #10948,CryptoPromos,https://github.com/cryptopromos-live/crypto-casino-promos-widget,Games & Comics,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-apis PR #10946,CDLJobs.Now,https://cdljobs.now/openapi.json,Jobs,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-apis PR #10943,Awesome Free AI,https://awesome-free-ai.yanstd.dev/,Machine Learning,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-apis PR #10942,GeckoProxies IP Check,https://geckoproxies.com/tools/what-is-my-ip,Development,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-apis PR #10941,AI Tool Pricing,https://aihustleworld.com/ai-tool-pricing-api,Open Data,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-apis PR #10939,US Stock Market Hours,https://heloft.com/is-the-stock-market-open/#api,Calendar,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-apis PR #10937,OpenFlux,https://openflux.eu/engineer/api,Environment,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-apis PR #10933,Pagetag,https://pagetag.ai/qr-api,Development,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-apis PR #10927,xswap.to,https://xswap.to/developers/,Cryptocurrency,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-apis PR #10925,CMBS News,https://cmbs.news/developers/,Finance,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-api-lists PR #1268,BareboatCost Open Index,https://bareboatcost.com/data/bareboat-cost-index-2026.json,Open Data,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-api-lists PR #1265,Every Program,https://everyprogram.com/en/developers,Education,No,200,adicionada,
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-api-lists PR #1260,TravelKit.dev,https://travelkit.dev,Transportation,No,200,adicionada,redireciona para https://travelkit.dev/
+2026-12-26 05:43:28,20261226-054328-47e4,candidata,várias,,,,,403,recusada_status_403,1 APIs (acesso negado (pode ser bloqueio de robôs)); lista completa em dados/robo_recusadas.json
+2026-12-26 05:43:28,20261226-054328-47e4,fim,,,,,,,concluida,18 APIs adicionadas (HTTP 200); 1 recusadas; 1180 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1709
