@@ -2029,3 +2029,35 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-26 05:43:28,20261226-054328-47e4,candidata,public-api-lists PR #1260,TravelKit.dev,https://travelkit.dev,Transportation,No,200,adicionada,redireciona para https://travelkit.dev/
 2026-12-26 05:43:28,20261226-054328-47e4,candidata,várias,,,,,403,recusada_status_403,1 APIs (acesso negado (pode ser bloqueio de robôs)); lista completa em dados/robo_recusadas.json
 2026-12-26 05:43:28,20261226-054328-47e4,fim,,,,,,,concluida,18 APIs adicionadas (HTTP 200); 1 recusadas; 1180 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1709
+2026-12-27 05:43:25,20261227-054325-e9cc,inicio,,,,,,,catalogo_carregado,8211 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-27 05:43:25,20261227-054325-e9cc,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,210 APIs na fonte; 134 sem chave; 25 ainda fora do catálogo
+2026-12-27 05:43:25,20261227-054325-e9cc,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,206 APIs na fonte; 132 sem chave; 6 ainda fora do catálogo
+2026-12-27 05:43:25,20261227-054325-e9cc,fonte,public-apis-dev/public-apis,,,,,,lida,2463 APIs na fonte; 941 sem chave; 0 ainda fora do catálogo
+2026-12-27 05:43:25,20261227-054325-e9cc,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 10 ainda fora do catálogo
+2026-12-27 05:43:25,20261227-054325-e9cc,fonte,Wikidata (endereços de API),,,,,,fonte_indisponivel,JSONDecodeError: Expecting property name enclosed in double quotes: line 2024427 column 2 (char 63397102)
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,várias,,,,,,em_espera,17 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #11021,deps.dev,https://docs.deps.dev/api/v3/,Development,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #11020,FindMyIP,https://findmyip.lightyearlabs.io/api/,Geocoding,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #11013,Passport Visa Photo Studio,https://passportvisaphotostudio.com/api-docs,Open Data,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #11009,InstaBids Open Data,https://instabids.ai/us/data,Open Data,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #11005,Gold Radar,https://banzhuan-data.pages.dev/en/api-docs,Games & Comics,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #11002,TradingLookup,https://tradinglookup.com/data/market-data-api/,Finance,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #11000,dr0p,https://dr0p.uk/curl-file-upload,Cloud Storage & File Sharing,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #10999,CardDex,https://carddex.dev/docs,Games & Comics,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #10994,AvalonQuant,https://avalonquant.com/developers,Cryptocurrency,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #10993,Regional Price Index,https://regionalpriceindex.com/open-data/,Open Data,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #10991,Philosophers,https://philosophersapi.com,Books,No,200,adicionada,redireciona para https://philosophersapi.com/
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #10989,Rozvrhy škôl,https://rozvrh.dvoriste.xyz/api/,Open Data,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #10987,IPCheck,https://ip.syschecks.com/docs,Geocoding,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #10986,ProfitSearcher,https://www.profitsearcher.com/en/help/api,Business,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #10983,Trailpack Finder,https://trailpackfinder.com/api/,Shopping,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #10982,Toolfront,https://toolfront.t6y11a.workers.dev/llms.txt,Development,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #10981,BuildReceipt,https://buildreceipt.com/api-docs,Finance,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #10979,SalesJobs.Now,https://salesjobs.now/openapi.json,Jobs,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #10978,Open Source Radar,https://github.com/TanbirRamim/open-source-radar/blob/main/docs/data.md,Open Source Projects,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #10973,TradesJobs.Now,https://tradesjobs.now/openapi.json,Jobs,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #10972,Winkfold,https://winkfold.dev/blog/free-avatar-url-api-svg-png,Test Data,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-apis PR #10968,ClearMetabolic,https://clearmetabolic.com/research/glp1-pricing-api/,Health,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-api-lists PR #1277,Shuka Planet,https://shukaplanet.com/en/,Shopping,No,200,adicionada,
+2026-12-27 05:43:25,20261227-054325-e9cc,candidata,várias,,,,,429,recusada_status_429,1 APIs (limite de acessos); lista completa em dados/robo_recusadas.json
+2026-12-27 05:43:25,20261227-054325-e9cc,fim,,,,,,,concluida,23 APIs adicionadas (HTTP 200); 1 recusadas; 17 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1732

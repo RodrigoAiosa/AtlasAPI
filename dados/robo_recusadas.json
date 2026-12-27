@@ -1,4 +1,13 @@
 {
+ "newscience.ac/mcp": {
+  "url": "https://newscience.ac/mcp#feeds",
+  "nome": "NewScience",
+  "fonte": "public-apis PR #11015",
+  "status_http": 429,
+  "motivo": "limite de acessos",
+  "recusada_em": "2026-12-27",
+  "vezes": 1
+ },
  "continental.net/expired-domains-api": {
   "url": "https://www.continental.net/expired-domains-api/",
   "nome": "continental.net Expiring Domains",
