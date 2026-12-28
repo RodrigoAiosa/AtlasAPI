@@ -1,0 +1,55 @@
+tabela,coluna,tipo,descricao
+todas,data_hora_brasilia,data e hora,Quando o evento aconteceu (Brasília).
+todas,data,data,Dia do evento (Brasília).
+todas,sessao_id,texto,Liga a linha à visita em sessoes.csv.
+eventos,hora,número,"Hora do dia, de 0 a 23."
+sessoes,sessao_id,texto,Código aleatório da visita (uma aba do navegador).
+sessoes,visitante_id,texto,Código aleatório guardado no navegador; não identifica a pessoa.
+sessoes,novo_visitante,0/1,1 na primeira visita registrada desse visitante.
+sessoes,data,data,Dia do início da visita (Brasília).
+sessoes,inicio_brasilia,data e hora,Quando a visita começou.
+sessoes,fim_brasilia,data e hora,Último evento registrado da visita.
+sessoes,duracao_s,número,Segundos entre o início e o último evento.
+sessoes,idioma,texto,Idioma do site: pt ou en.
+sessoes,dispositivo,texto,"computador, celular ou tablet."
+sessoes,sistema,texto,"Windows, macOS, Android, iOS, Linux ou outro."
+sessoes,navegador,texto,"Chrome, Edge, Firefox, Safari, Opera ou outro."
+sessoes,largura_tela,número,Largura da janela em pixels.
+sessoes,origem,texto,Site de onde a pessoa veio (vazio = acesso direto).
+sessoes,utm_source,texto,"Etiqueta utm_source do link de campanha (ex.: linkedin, whatsapp)."
+sessoes,utm_medium,texto,Etiqueta utm_medium do link de campanha.
+sessoes,utm_campaign,texto,Etiqueta utm_campaign do link de campanha.
+sessoes,utm_content,texto,Etiqueta utm_content do link de campanha.
+sessoes,aba_entrada,texto,"Aba aberta ao entrar: catalogo, kits, montador ou python."
+sessoes,eventos,número,Total de eventos da visita.
+sessoes,abas_vistas,texto,"Abas abertas na visita, sem repetir."
+sessoes,buscas,número,Buscas feitas no catálogo.
+sessoes,cliques_api,número,APIs abertas a partir do site.
+sessoes,copias,número,Códigos copiados.
+sessoes,downloads,número,Arquivos baixados.
+sessoes,erros,número,Erros no navegador.
+eventos,tipo,texto,"sessao_inicio, abrir_aba, busca, filtro_categoria, clique_api, copiar, ver_script, abrir_kit, sub_aba, montador_kit, baixar, mudar_idioma, esconder_fora, cta_montador ou erro."
+eventos,ordem,número,Posição do evento dentro da visita.
+eventos,aba,texto,Aba do site em que o evento aconteceu.
+eventos,alvo,texto,"Em que o evento foi feito: nome da API, aba, categoria, kit ou arquivo."
+eventos,valor,texto,"Valor do evento: termo buscado, domínio da API, kit, 0/1 de uma opção, tipo de download."
+eventos,detalhe,texto,"Informação extra: resultados da busca, local do clique, kits do projeto, mensagem de erro."
+buscas,termo,texto,"O que foi digitado (minúsculas, até 60 caracteres), depois de 1,5 s sem digitar."
+buscas,resultados,número,Quantas APIs a busca mostrou.
+buscas,sem_resultado,0/1,1 quando a busca não achou nada.
+cliques_api,api,texto,Nome da API aberta.
+cliques_api,dominio,texto,Domínio do link aberto.
+cliques_api,local,texto,destaque (APIs em destaque) ou lista (resultados e categorias).
+cliques_api,categoria,texto,Categoria da API.
+kits,kit_id,texto,"Código do kit (ex.: bcb, ipca, renda_municipios)."
+kits,acao,texto,"abrir, ver_m, ver_py, ver_modelo, ver_previa, copiar_m, copiar_python, copiar_dax, montador_marcar, montador_desmarcar, baixar_csv."
+downloads,tipo,texto,"projeto_powerbi, projeto_python ou csv_previa."
+downloads,kits,texto,"Kits incluídos, separados por espaço."
+downloads,quantidade_kits,número,Quantos kits o arquivo tem.
+erros,origem,texto,js (erro de script) ou promessa (erro em tarefa assíncrona).
+erros,mensagem,texto,"Mensagem do erro, até 200 caracteres."
+resumo_diario,visitantes,número,Visitantes diferentes no dia.
+resumo_diario,novos_visitantes,número,Visitantes cuja primeira visita foi nesse dia.
+resumo_diario,sessoes,número,Visitas no dia.
+resumo_diario,duracao_media_s,número,"Duração média das visitas, em segundos."
+resumo_diario,projetos_powerbi,número,Projetos Power BI baixados no Montador.

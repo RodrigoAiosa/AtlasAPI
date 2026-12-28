@@ -549,8 +549,89 @@ $("#lang").addEventListener("change", async e => {
   montarKits(); montarMontador(); montarPython(); gerarScript();
 });
 
+
+/* ── Telemetria anônima ──
+   Junta os eventos da visita e envia em lote para /api/telemetria (ao sair ou trocar de aba do navegador).
+   Nada que identifique a pessoa: sem IP, nome ou e-mail; o visitante é um número aleatório guardado neste
+   navegador. Respeita "Do Not Track" e "Global Privacy Control": com eles ligados, nada é enviado. */
+const TEL = (() => {
+  const desligada = navigator.doNotTrack === "1" || window.doNotTrack === "1" || navigator.globalPrivacyControl === true;
+  const novoId = () => (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random().toString(16).slice(2)).replace(/-/g, "").slice(0, 16);
+  const guardar = (onde, chave) => { try { let v = onde.getItem(chave); if (!v) { v = novoId(); onde.setItem(chave, v); } return v; } catch { return novoId(); } };
+  const visitante = guardar(localStorage, "atlasVisitante");
+  const sessao = guardar(sessionStorage, "atlasSessao");
+  const inicio = Date.now();
+  const q = new URLSearchParams(location.search);
+  const ua = navigator.userAgent;
+  const dispositivo = /iPad|Tablet/i.test(ua) ? "tablet" : /Mobi|Android|iPhone/i.test(ua) ? "celular" : "computador";
+  const sistema = /Windows/i.test(ua) ? "Windows" : /Android/i.test(ua) ? "Android" : /iPhone|iPad|iOS/i.test(ua) ? "iOS" : /Mac OS/i.test(ua) ? "macOS" : /Linux/i.test(ua) ? "Linux" : "outro";
+  const navegador = /Edg\//.test(ua) ? "Edge" : /OPR\//.test(ua) ? "Opera" : /Firefox\//.test(ua) ? "Firefox" : /Chrome\//.test(ua) ? "Chrome" : /Safari\//.test(ua) ? "Safari" : "outro";
+  let origem = "";
+  try { const r = document.referrer ? new URL(document.referrer).hostname : ""; origem = r && r !== location.hostname ? r.replace(/^www\./, "") : ""; } catch {}
+  let fila = [], ordem = 0, ultimaBusca = "";
+  const corta = (v, n) => String(v ?? "").replace(/[\r\n\t]+/g, " ").trim().slice(0, n);
+  function registrar(tipo, dados = {}) {
+    if (desligada) return;
+    fila.push({ ts: Date.now(), ordem: ++ordem, tipo, aba: corta(dados.aba ?? (location.hash.slice(1) || "catalogo"), 20),
+      alvo: corta(dados.alvo, 120), valor: corta(dados.valor, 120), detalhe: corta(dados.detalhe, 200) });
+    if (fila.length >= 40) enviar();
+  }
+  function enviar() {
+    if (desligada || !fila.length) return;
+    const lote = { visitante, sessao, inicio, agora: Date.now(), idioma: S.lang || "", dispositivo, sistema, navegador,
+      largura: window.innerWidth, origem, utm_source: corta(q.get("utm_source"), 60), utm_medium: corta(q.get("utm_medium"), 60),
+      utm_campaign: corta(q.get("utm_campaign"), 60), utm_content: corta(q.get("utm_content"), 60), eventos: fila };
+    fila = [];
+    const corpo = JSON.stringify(lote);
+    try {
+      if (!(navigator.sendBeacon && navigator.sendBeacon("/api/telemetria", new Blob([corpo], { type: "application/json" }))))
+        fetch("/api/telemetria", { method: "POST", headers: { "Content-Type": "application/json" }, body: corpo, keepalive: true }).catch(() => {});
+    } catch {}
+  }
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") enviar(); });
+  window.addEventListener("pagehide", enviar);
+  window.addEventListener("error", e => registrar("erro", { alvo: "js", detalhe: `${e.message || ""} @${(e.filename || "").split("/").pop()}:${e.lineno || ""}` }));
+  window.addEventListener("unhandledrejection", e => registrar("erro", { alvo: "promessa", detalhe: e.reason?.message || String(e.reason || "") }));
+  // Busca: só registra quando a pessoa para de digitar, para não gravar cada letra.
+  const busca = debounce((termo, resultados) => {
+    const t = corta(termo, 60).toLowerCase();
+    if (t.length < 2 || t === ultimaBusca) return;
+    ultimaBusca = t; registrar("busca", { aba: "catalogo", valor: t, detalhe: resultados });
+  }, 1500);
+  return { registrar, busca, enviar };
+})();
+// Cliques que interessam, todos num só ouvinte.
+document.addEventListener("click", e => {
+  const el = e.target;
+  const link = el.closest("article.api .aname a, a.featured");
+  if (link) {
+    const cartao = link.closest("article.api, a.featured");
+    let dominio = ""; try { dominio = new URL(link.href).hostname.replace(/^www\./, ""); } catch {}
+    TEL.registrar("clique_api", { alvo: (cartao.querySelector(".aname a, .fname")?.textContent || "").replace(" ↗", ""),
+      valor: dominio, detalhe: `${cartao.matches("a.featured") ? "destaque" : "lista"}|${cartao.querySelector(".acat, .fcat")?.textContent || ""}` });
+    return;
+  }
+  const copia = el.closest("[data-copy], .copy");
+  if (copia) { TEL.registrar("copiar", { alvo: copia.dataset.copy || "script", valor: S.kit?.id || "" }); return; }
+  const cat = el.closest("[data-cat]");
+  if (cat) { TEL.registrar("filtro_categoria", { alvo: cat.dataset.cat }); return; }
+  const sub = el.closest(".subtab");
+  if (sub) { TEL.registrar("sub_aba", { alvo: sub.dataset.sub, valor: S.kit?.id || "" }); return; }
+  const script = el.closest("details.ascript > summary");
+  if (script) { TEL.registrar("ver_script", { alvo: script.closest("article.api")?.querySelector(".aname")?.textContent?.replace(" ↗", "") || "" }); return; }
+  if (el.closest("#ctaMontador")) TEL.registrar("cta_montador");
+}, true);
+document.addEventListener("change", e => {
+  const el = e.target;
+  if (el.matches("#montPicks input[type=checkbox]")) TEL.registrar("montador_kit", { aba: "montador", alvo: el.value || el.dataset.kit || el.closest("[data-kit]")?.dataset.kit || "", valor: el.checked ? "1" : "0" });
+  else if (el.id === "esconderFora") TEL.registrar("esconder_fora", { valor: el.checked ? "1" : "0" });
+  else if (el.id === "lang") TEL.registrar("mudar_idioma", { valor: el.value });
+  else if (el.id === "kitSel") TEL.registrar("abrir_kit", { aba: "kits", alvo: el.value });
+}, true);
+
 /* ── Abas ── */
 function abrirAba(nome, focar) {
+  if (S.abaAtual !== nome) { if (S.abaAtual) TEL.registrar("abrir_aba", { aba: nome, alvo: nome }); S.abaAtual = nome; }
   $$(".tab").forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab === nome)));
   $$(".panel").forEach(p => { p.hidden = p.id !== "p-" + nome; });
   // Fitts: fora do catálogo, o topo encolhe e a ferramenta fica perto do topo da tela.
@@ -695,6 +776,7 @@ function desenharCatalogo() {
     // Postel: cada palavra precisa aparecer, em qualquer ordem, sem ligar para acentos.
     const termos = q.split(/\s+/).filter(Boolean);
     const achadas = S.apis.filter((a, i) => visivel(a) && termos.every(termo => S.indice[i].includes(termo)));
+    TEL.busca(S.busca, achadas.length);
     html += `<div class="heading"><h2>${esc(t("results_title"))}</h2><span>${esc(achadas.length === 1 ? t("results_count_one") : t("results_count", { n: num(achadas.length) }))}
       &nbsp;<button class="chip" id="limparBusca">✕ ${esc(t("ux_clear_search"))}</button></span></div>`;
     html += achadas.length ? grade(achadas)
@@ -892,6 +974,9 @@ $("#previaBtn").addEventListener("click", async () => {
 });
 
 function baixar(blob, nome) {
+  const tipo = /AtlasProjeto/.test(nome) ? "projeto_powerbi" : /AtlasPython/.test(nome) ? "projeto_python" : /\.csv$/i.test(nome) ? "csv_previa" : "arquivo";
+  const kits = tipo === "projeto_powerbi" ? lerMontador().map(k => k.id) : tipo === "projeto_python" ? lerPython().map(k => k.id) : [S.kit?.id || ""];
+  TEL.registrar("baixar", { alvo: nome, valor: tipo, detalhe: kits.join(" ") });
   const url = URL.createObjectURL(blob), a = document.createElement("a");
   a.href = url; a.download = nome; document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 2000);
@@ -1133,6 +1218,7 @@ $("#topo").addEventListener("click", e => { e.preventDefault(); window.scrollTo(
     return;
   }
   abrirAba(location.hash.slice(1) || "catalogo"); // com os nomes das abas já carregados
+  TEL.registrar("sessao_inicio", { alvo: location.hash.slice(1) || "catalogo" });
   carregarCatalogo();
   montarKits();
   montarMontador();

@@ -12,6 +12,10 @@
     },
     "api/previa.py": {
       "maxDuration": 120
+    },
+    "api/telemetria.py": {
+      "maxDuration": 10
     }
-  }
+  },
+  "ignoreCommand": "git diff --quiet ${VERCEL_GIT_PREVIOUS_SHA:-HEAD^} HEAD -- . ':(exclude)telemetria'"
 }

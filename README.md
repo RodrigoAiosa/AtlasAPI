@@ -178,6 +178,10 @@ Todo domingo às 03:37 (Brasília) o workflow `.github/workflows/saude-apis.yml`
 
 Para rodar na hora: **Actions → Saúde das APIs → Run workflow**.
 
+## Telemetria
+
+O site registra o uso de forma anônima (visitas, abas, buscas, APIs abertas, kits, códigos copiados, downloads e erros) e grava em CSV na pasta [`telemetria/`](telemetria/README.md), atualizada todo dia. Sem IP, nome ou e-mail; quem usa "Do Not Track" não é registrado.
+
 ## Estrutura do projeto
 
 ```text

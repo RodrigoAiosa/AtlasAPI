@@ -4,3 +4,4 @@ __pycache__/
 tests/
 servidor_local.py
 robo/
+telemetria/

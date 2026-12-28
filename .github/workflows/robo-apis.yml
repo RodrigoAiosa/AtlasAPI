@@ -70,6 +70,25 @@ jobs:
           git commit -m "Robô: ${ADICIONADAS:-0} APIs novas em $(date -u +%Y-%m-%d)"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+      - name: Atualizar telemetria
+        # Junta os lotes de telemetria/brutos/ (gravados pelo site) e refaz os CSVs de telemetria/.
+        # Commit só com telemetria/: o Vercel não publica de novo (ignoreCommand no vercel.json).
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin "${GITHUB_REF_NAME}" || true
+          python robo/telemetria.py | tee -a "$GITHUB_STEP_SUMMARY"
+          git add telemetria/*.csv
+          if git diff --cached --quiet; then
+            echo "Telemetria sem mudanças."
+            exit 0
+          fi
+          git commit -m "Telemetria: CSVs de $(date -u +%Y-%m-%d)"
+          for tentativa in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break
+            sleep 5
+          done
       - name: Resumo
         if: always()
         run: |
