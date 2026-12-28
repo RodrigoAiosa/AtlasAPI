@@ -2061,3 +2061,79 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-27 05:43:25,20261227-054325-e9cc,candidata,public-api-lists PR #1277,Shuka Planet,https://shukaplanet.com/en/,Shopping,No,200,adicionada,
 2026-12-27 05:43:25,20261227-054325-e9cc,candidata,várias,,,,,429,recusada_status_429,1 APIs (limite de acessos); lista completa em dados/robo_recusadas.json
 2026-12-27 05:43:25,20261227-054325-e9cc,fim,,,,,,,concluida,23 APIs adicionadas (HTTP 200); 1 recusadas; 17 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1732
+2026-12-28 05:43:25,20261228-054325-feeb,inicio,,,,,,,catalogo_carregado,8264 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-28 05:43:25,20261228-054325-feeb,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,214 APIs na fonte; 142 sem chave; 30 ainda fora do catálogo
+2026-12-28 05:43:25,20261228-054325-feeb,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,206 APIs na fonte; 130 sem chave; 5 ainda fora do catálogo
+2026-12-28 05:43:25,20261228-054325-feeb,fonte,public-apis-dev/public-apis,,,,,,lida,2500 APIs na fonte; 956 sem chave; 0 ainda fora do catálogo
+2026-12-28 05:43:25,20261228-054325-feeb,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 10 ainda fora do catálogo
+2026-12-28 05:43:25,20261228-054325-feeb,fonte,Wikidata (endereços de API),,,,,,lida,106108 APIs na fonte; 106108 sem chave ou sem autenticação informada; 1164 ainda fora do catálogo
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,,em_espera,12 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,public-apis PR #10021,CashbackHunter,https://cashbackhunter.com/open-data/,Shopping,No,403,removida,2 testes seguidos sem 200: acesso negado (pode ser bloqueio de robôs)
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,public-apis PR #10219,askdatacenter,https://askdatacenter.com/hub/openapi.json,Open Data,No,404,removida,2 testes seguidos sem 200: página não existe
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,Wikidata Q1262612,DHBW Stuttgart,https://saml.dhbw-stuttgart.de/idp/shibboleth,Open Data,Unknown,,falhou_uma_vez,ConnectionError; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,Wikidata Q1766396,Cultural Heritage Agency of the Netherlands,https://maior.memorix.nl/api/oai/rce/key/858e0d9e-bf60-412d-80d6-7bbfcd754733/,Open Data,Unknown,,falhou_uma_vez,ConnectionError; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,Wikidata Q7800216,Tianjin University of Finance and Economics,https://idp.tjufe.edu.cn/idp/shibboleth,Open Data,Unknown,403,falhou_uma_vez,acesso negado (pode ser bloqueio de robôs); sai do catálogo se falhar de novo na próxima reconferência
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,Wikidata Q29861311,SNAC,https://openrefine.snaccooperative.org/,Open Data,Unknown,,removida,2 testes seguidos sem 200: ConnectTimeout
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,Wikidata Q63429236,Open Data Bonn,https://opendata.bonn.de/api/3/action/package_list,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,Wikidata Q96988774,Open Data Düsseldorf,https://opendata.duesseldorf.de/api/3/action/package_list,Open Data,Unknown,,falhou_uma_vez,ReadTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,Wikidata Q97104450,Essen Open Data Portal,https://opendata.essen.de/api/3/action/package_list,Open Data,Unknown,,falhou_uma_vez,ConnectionError; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,Wikidata Q97362524,Open Data Bielefeld,https://open-data.bielefeld.de/api/3/action/package_list,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,public-apis PR #10255,VisaPhotos,https://visaphotos.fly.dev/api-docs/,Photography,No,,removida,2 testes seguidos sem 200: SSLError
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,public-apis PR #10276,Marathi Shabdakosh,https://bitwisebro.github.io/Marathi-Shabdakosh/,Dictionaries,No,404,falhou_uma_vez,página não existe; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,Wikidata Q4824612,Australian Research Council,https://dataportal.arc.gov.au/NCGP/Web/Grant/Grants,Open Data,Unknown,,falhou_uma_vez,ConnectTimeout; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,Wikidata Q2495752,Universidade do Extremo Sul Catarinense,https://idp.unesc.net/idp/shibboleth,Open Data,Unknown,403,removida,2 testes seguidos sem 200: acesso negado (pode ser bloqueio de robôs)
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,Wikidata Q25384440,OpenHistoricalMap,https://www.openhistoricalmap.org/,Open Data,Unknown,403,removida,2 testes seguidos sem 200: acesso negado (pode ser bloqueio de robôs)
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,Wikidata Q104418762,Listen Notes,https://www.listennotes.com/en/api/,Open Data,Unknown,403,removida,2 testes seguidos sem 200: acesso negado (pode ser bloqueio de robôs)
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,Wikidata Q107997224,Wikimedia Commons Query Service,https://commons-query.wikimedia.org/sparql,Open Data,Unknown,429,removida,2 testes seguidos sem 200: limite de acessos
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,Wikidata Q5639373,Hainan Normal University,https://idp.hainnu.edu.cn/idp/shibboleth,Open Data,Unknown,502,falhou_uma_vez,a página não respondeu 200; sai do catálogo se falhar de novo na próxima reconferência
+2026-12-28 05:43:25,20261228-054325-feeb,reconferencia,várias,,,,,200,mantidas,168 APIs continuam respondendo 200
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11088,WireRates,https://wirerates.com/methodology/,Currency Exchange,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11087,PlayDailyNow,https://playdailynow.com/developers,Games & Comics,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11086,almanac,https://almanac.gshaw.ca,Weather,No,200,adicionada,redireciona para https://almanac.gshaw.ca/
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11084,ExploitPulse (SentinelLedger),https://shuteng8787-sudo.github.io/sentinelledger/d2/,Security,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11080,KG SERVICES Data,https://kg-services-data-api.apps.grok.bot,Government,No,200,adicionada,redireciona para https://kg-services-data-api.apps.grok.bot/
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11079,Agent Parts,https://agentparts.dev/data/,Development,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11078,LanovaCrypto,https://lanovacrypto.com/developers/,Cryptocurrency,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11073,RetailTicker,https://retailticker.com/,Shopping,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11070,Open Vinyl,https://openvinyl.dev,Music,No,200,adicionada,redireciona para https://openvinyl.dev/
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11063,DEEP Data,https://data.wearedeepworks.com/,Weather,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11062,SunsetToday,https://sunsettoday.co/sunset-sunrise-api/,Weather,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11061,Waiting Times UK,https://api.waitingtimesuk.co.uk/,Health,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11060,Stroomscout,https://stroomscout.nl/developers,Shopping,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11059,Ovenindex,https://ovenindex.nl/developers,Shopping,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11058,Stofscout,https://stofscout.nl/developers,Shopping,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11057,Vinylscout,https://vinylscout.nl/developers,Music,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11056,What Can I Host,https://whatcanihost.com/developers,Development,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11055,VPN Scouting,https://vpnscouting.com/developers,Security,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11053,Skip The Rest,https://skiptherest.com/api,Business,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11052,eGig,https://egig.in/developers,Jobs,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11041,Zeisec,https://zeisec.com/developers/,Security,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11036,MTG Deck With,https://mtg.deck-with.com/developers,Games & Comics,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11035,NextCurrency,https://nextcurrency.news/data-api,Cryptocurrency,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11031,Indian Address Parser,https://indian-address-parser-api.vercel.app/docs,Geocoding,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11029,India NIC-2025,https://india-nic-2025-api.vercel.app/docs,Government,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11028,India Census 2011 Demographics,https://india-census-2011-api.vercel.app/docs,Government,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,public-apis PR #11027,BestEOR,https://besteor.co/openapi.json,Business,No,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,Wikidata Q15755768,Applied General Topology,https://polipapers.upv.es/index.php/AGT/oai,Open Data,Unknown,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,Wikidata Q7896271,University of Sargodha,https://idp.uos.edu.pk/idp/shibboleth,Open Data,Unknown,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,Wikidata Q131716744,Infoscience,https://infoscience.epfl.ch/server/oai/openaire4?verb=Identify,Open Data,Unknown,200,adicionada,
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,,recusada_sem_resposta,785 APIs (o site não respondeu); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,404,recusada_status_404,255 APIs (página não existe); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,403,recusada_status_403,47 APIs (acesso negado (pode ser bloqueio de robôs)); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,503,recusada_status_503,21 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,429,recusada_status_429,10 APIs (limite de acessos); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,401,recusada_status_401,9 APIs (pede autenticação); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,405,recusada_status_405,9 APIs (método não aceito); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,500,recusada_status_500,8 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,400,recusada_status_400,7 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,502,recusada_status_502,4 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,412,recusada_status_412,2 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,410,recusada_status_410,2 APIs (página removida); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,406,recusada_status_406,2 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,521,recusada_status_521,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,525,recusada_status_525,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,483,recusada_status_483,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,523,recusada_status_523,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,300,recusada_status_300,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,422,recusada_status_422,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
+2026-12-28 05:43:25,20261228-054325-feeb,fim,,,,,,,concluida,30 APIs adicionadas (HTTP 200); 1167 recusadas; 12 em espera; 0 adiadas; 8 removidas na reconferência; total do robô: 1754

@@ -18131,7 +18131,7 @@
   "category": "Blockchain",
   "fonte_original": "public-apis PR #10209",
   "adicionada_em": "2026-12-11",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18144,7 +18144,7 @@
   "category": "Open Data",
   "fonte_original": "public-apis PR #10206",
   "adicionada_em": "2026-12-11",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18157,7 +18157,7 @@
   "category": "Finance",
   "fonte_original": "public-apis PR #10204",
   "adicionada_em": "2026-12-11",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18170,21 +18170,8 @@
   "category": "Finance",
   "fonte_original": "public-apis PR #10192",
   "adicionada_em": "2026-12-11",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
- },
- {
-  "name": "CashbackHunter",
-  "description": "Best cashback rates and top sites per store in 5 countries, daily (CC BY 4.0)",
-  "auth": "No",
-  "https": "Yes",
-  "cors": "Yes",
-  "url": "https://cashbackhunter.com/open-data/",
-  "category": "Shopping",
-  "fonte_original": "public-apis PR #10021",
-  "adicionada_em": "2026-12-11",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 1
  },
  {
   "name": "NomadSwipe City Places",
@@ -18196,7 +18183,7 @@
   "category": "Open Data",
   "fonte_original": "public-apis PR #10238",
   "adicionada_em": "2026-12-11",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18209,7 +18196,7 @@
   "category": "Finance",
   "fonte_original": "public-apis PR #10237",
   "adicionada_em": "2026-12-11",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18222,7 +18209,7 @@
   "category": "Documents & Productivity",
   "fonte_original": "public-apis PR #10235",
   "adicionada_em": "2026-12-11",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18235,7 +18222,7 @@
   "category": "Games & Comics",
   "fonte_original": "public-apis PR #10233",
   "adicionada_em": "2026-12-11",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18248,7 +18235,7 @@
   "category": "Shopping",
   "fonte_original": "public-apis PR #10231",
   "adicionada_em": "2026-12-11",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18261,21 +18248,8 @@
   "category": "Transportation",
   "fonte_original": "public-apis PR #10227",
   "adicionada_em": "2026-12-11",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
- },
- {
-  "name": "askdatacenter",
-  "description": "Public datasets with source and licence: search, CSV and Parquet slices, MCP for agents",
-  "auth": "No",
-  "https": "Yes",
-  "cors": "Yes",
-  "url": "https://askdatacenter.com/hub/openapi.json",
-  "category": "Open Data",
-  "fonte_original": "public-apis PR #10219",
-  "adicionada_em": "2026-12-11",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 1
  },
  {
   "name": "PlainLimits",
@@ -18287,7 +18261,7 @@
   "category": "Government",
   "fonte_original": "public-apis PR #10243",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18300,7 +18274,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q614203",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18313,7 +18287,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q278044",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18326,7 +18300,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q834458",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18339,7 +18313,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q837544",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18352,7 +18326,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q851175",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18365,7 +18339,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q876514",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18378,7 +18352,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q985775",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18391,8 +18365,8 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q1262612",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 0
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 1
  },
  {
   "name": "Naval Postgraduate School",
@@ -18404,7 +18378,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q1515048",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18417,7 +18391,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q1552757",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18430,8 +18404,8 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q1766396",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 0
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 1
  },
  {
   "name": "Nanjing Agricultural University",
@@ -18443,7 +18417,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q1804773",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18456,7 +18430,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q2140391",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18469,7 +18443,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q2303536",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18482,7 +18456,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q2655352",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18495,7 +18469,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q3133583",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18508,7 +18482,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q3332415",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18521,7 +18495,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q3551422",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18534,7 +18508,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q3558408",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18547,7 +18521,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q4118964",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18560,7 +18534,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q5507368",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18573,7 +18547,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q5637268",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18586,8 +18560,8 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q6579566",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 1
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
  },
  {
   "name": "Henan Polytechnic University",
@@ -18599,7 +18573,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q6764493",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18612,7 +18586,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q7057807",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18625,7 +18599,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q7566777",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18638,8 +18612,8 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q7800216",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 0
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 1
  },
  {
   "name": "University do Vale do Paraíba",
@@ -18651,7 +18625,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q7894998",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18664,7 +18638,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q7895142",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18677,7 +18651,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q8070672",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18690,7 +18664,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q10387825",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18703,7 +18677,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q10906763",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18716,7 +18690,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q15910315",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18729,7 +18703,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q15917857",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18742,7 +18716,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q15953966",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18755,21 +18729,8 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q24578999",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
- },
- {
-  "name": "SNAC",
-  "description": "online resource that helps users discover biographical and historical information about persons, families, and organizations that created or are documented in historical resources (primary source documents) and their connections to one another",
-  "auth": "Unknown",
-  "https": "Yes",
-  "cors": "Unknown",
-  "url": "https://openrefine.snaccooperative.org/",
-  "category": "Open Data",
-  "fonte_original": "Wikidata Q29861311",
-  "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 1
  },
  {
   "name": "Open Data Bonn",
@@ -18781,8 +18742,8 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q63429236",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 0
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 1
  },
  {
   "name": "LAB University of Applied Sciences",
@@ -18794,7 +18755,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q87105663",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18807,8 +18768,8 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q96988774",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 0
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 1
  },
  {
   "name": "Essen Open Data Portal",
@@ -18820,8 +18781,8 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q97104450",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 0
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 1
  },
  {
   "name": "Open Data Bielefeld",
@@ -18833,8 +18794,8 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q97362524",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 0
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 1
  },
  {
   "name": "USK Classification Database",
@@ -18846,7 +18807,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q105272106",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18859,8 +18820,8 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q127869136",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 1
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
  },
  {
   "name": "C-Hack",
@@ -18872,7 +18833,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q142457040",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18885,7 +18846,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q142457204",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18898,7 +18859,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q23110",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18911,7 +18872,7 @@
   "category": "Development",
   "fonte_original": "public-apis PR #10250",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18924,7 +18885,7 @@
   "category": "Government",
   "fonte_original": "public-apis PR #10257",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18937,21 +18898,8 @@
   "category": "Animals",
   "fonte_original": "public-apis PR #10256",
   "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
- },
- {
-  "name": "VisaPhotos",
-  "description": "Visa & passport photo specifications for 112 countries: dimensions, DPI, head-position ratios, background colors, glasses/headwear rules. Free JSON API, no key",
-  "auth": "No",
-  "https": "Yes",
-  "cors": "Yes",
-  "url": "https://visaphotos.fly.dev/api-docs/",
-  "category": "Photography",
-  "fonte_original": "public-apis PR #10255",
-  "adicionada_em": "2026-12-12",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 1
  },
  {
   "name": "The Dwell",
@@ -18963,7 +18911,7 @@
   "category": "Transportation",
   "fonte_original": "public-apis PR #10297",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18976,7 +18924,7 @@
   "category": "Games & Comics",
   "fonte_original": "public-apis PR #10283",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -18989,7 +18937,7 @@
   "category": "Animals",
   "fonte_original": "public-apis PR #10282",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19002,7 +18950,7 @@
   "category": "Open Data",
   "fonte_original": "public-apis PR #10281",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19015,7 +18963,7 @@
   "category": "Development",
   "fonte_original": "public-apis PR #10280",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19028,7 +18976,7 @@
   "category": "Science & Math",
   "fonte_original": "public-apis PR #10278",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19041,7 +18989,7 @@
   "category": "Open Data",
   "fonte_original": "public-apis PR #10277",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19054,8 +19002,8 @@
   "category": "Dictionaries",
   "fonte_original": "public-apis PR #10276",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 0
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 1
  },
  {
   "name": "Ukraine Builders",
@@ -19067,7 +19015,7 @@
   "category": "Business",
   "fonte_original": "public-apis PR #10272",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19080,7 +19028,7 @@
   "category": "News",
   "fonte_original": "public-apis PR #10270",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19093,7 +19041,7 @@
   "category": "Food & Drink",
   "fonte_original": "public-apis PR #10269",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19106,7 +19054,7 @@
   "category": "Finance",
   "fonte_original": "public-apis PR #10268",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19119,7 +19067,7 @@
   "category": "Shopping",
   "fonte_original": "public-apis PR #10267",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19132,7 +19080,7 @@
   "category": "Calendar",
   "fonte_original": "public-apis PR #10266",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19145,7 +19093,7 @@
   "category": "Development",
   "fonte_original": "public-api-lists PR #1120",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19158,8 +19106,8 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q4824612",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 0
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 1
  },
  {
   "name": "NPIData",
@@ -19171,7 +19119,7 @@
   "category": "Health",
   "fonte_original": "public-apis PR #10306",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19184,7 +19132,7 @@
   "category": "Finance",
   "fonte_original": "public-apis PR #10302",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19197,7 +19145,7 @@
   "category": "Calendar",
   "fonte_original": "public-apis PR #10301",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19210,7 +19158,7 @@
   "category": "Government",
   "fonte_original": "public-apis PR #10261",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19223,7 +19171,7 @@
   "category": "Development",
   "fonte_original": "public-apis PR #10341",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19236,7 +19184,7 @@
   "category": "Development",
   "fonte_original": "public-apis PR #10332",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19249,7 +19197,7 @@
   "category": "Machine Learning",
   "fonte_original": "public-apis PR #10328",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19262,7 +19210,7 @@
   "category": "Open Data",
   "fonte_original": "public-apis PR #10327",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19275,7 +19223,7 @@
   "category": "Vehicle",
   "fonte_original": "public-apis PR #10325",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19288,7 +19236,7 @@
   "category": "Transportation",
   "fonte_original": "public-apis PR #10323",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19301,7 +19249,7 @@
   "category": "Art & Design",
   "fonte_original": "public-apis PR #10321",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19314,7 +19262,7 @@
   "category": "Machine Learning",
   "fonte_original": "public-apis PR #10316",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19327,7 +19275,7 @@
   "category": "Games & Comics",
   "fonte_original": "public-apis PR #10315",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19340,7 +19288,7 @@
   "category": "Games & Comics",
   "fonte_original": "public-apis PR #10310",
   "adicionada_em": "2026-12-13",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19353,7 +19301,7 @@
   "category": "Open Data",
   "fonte_original": "public-apis PR #10355",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19366,60 +19314,8 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q1074103",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
- },
- {
-  "name": "Universidade do Extremo Sul Catarinense",
-  "description": "academic publisher",
-  "auth": "Unknown",
-  "https": "Yes",
-  "cors": "Unknown",
-  "url": "https://idp.unesc.net/idp/shibboleth",
-  "category": "Open Data",
-  "fonte_original": "Wikidata Q2495752",
-  "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 1
- },
- {
-  "name": "OpenHistoricalMap",
-  "description": "collaborative project to create a freely licensed online database of historical world geography based on OpenStreetMap technology",
-  "auth": "Unknown",
-  "https": "Yes",
-  "cors": "Unknown",
-  "url": "https://www.openhistoricalmap.org/",
-  "category": "Open Data",
-  "fonte_original": "Wikidata Q25384440",
-  "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 1
- },
- {
-  "name": "Listen Notes",
-  "description": "podcast search engine and database",
-  "auth": "Unknown",
-  "https": "Yes",
-  "cors": "Unknown",
-  "url": "https://www.listennotes.com/en/api/",
-  "category": "Open Data",
-  "fonte_original": "Wikidata Q104418762",
-  "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 1
- },
- {
-  "name": "Wikimedia Commons Query Service",
-  "description": "fork of WDQS for Wikimedia Commons",
-  "auth": "Unknown",
-  "https": "Yes",
-  "cors": "Unknown",
-  "url": "https://commons-query.wikimedia.org/sparql",
-  "category": "Open Data",
-  "fonte_original": "Wikidata Q107997224",
-  "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 1
  },
  {
   "name": "Drug Patent Cliffs",
@@ -19431,7 +19327,7 @@
   "category": "Patent",
   "fonte_original": "public-apis PR #10366",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19444,7 +19340,7 @@
   "category": "Open Data",
   "fonte_original": "public-apis PR #10365",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19457,7 +19353,7 @@
   "category": "Art & Design",
   "fonte_original": "public-apis PR #10361",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19470,7 +19366,7 @@
   "category": "Cryptocurrency",
   "fonte_original": "public-apis PR #10360",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19483,7 +19379,7 @@
   "category": "Open Data",
   "fonte_original": "public-apis PR #10359",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19496,7 +19392,7 @@
   "category": "Open Data",
   "fonte_original": "public-apis PR #10394",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19509,7 +19405,7 @@
   "category": "Open Data",
   "fonte_original": "public-apis PR #10393",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19522,7 +19418,7 @@
   "category": "Games & Comics",
   "fonte_original": "public-apis PR #10391",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19535,7 +19431,7 @@
   "category": "Shopping",
   "fonte_original": "public-apis PR #10385",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19548,7 +19444,7 @@
   "category": "Environment",
   "fonte_original": "public-apis PR #10378",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19561,7 +19457,7 @@
   "category": "Development",
   "fonte_original": "public-apis PR #10377",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19574,7 +19470,7 @@
   "category": "Government",
   "fonte_original": "public-apis PR #10375",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19587,7 +19483,7 @@
   "category": "Development",
   "fonte_original": "public-apis PR #10374",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19600,7 +19496,7 @@
   "category": "Environment",
   "fonte_original": "public-apis PR #10373",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19613,7 +19509,7 @@
   "category": "Art & Design",
   "fonte_original": "public-apis PR #10372",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -19626,7 +19522,7 @@
   "category": "Health",
   "fonte_original": "public-apis PR #10370",
   "adicionada_em": "2026-12-14",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20146,7 +20042,7 @@
   "category": "Blockchain",
   "fonte_original": "public-apis PR #10733",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20159,7 +20055,7 @@
   "category": "Development",
   "fonte_original": "public-apis PR #10725",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20172,7 +20068,7 @@
   "category": "Cryptocurrency",
   "fonte_original": "public-apis PR #10724",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20185,7 +20081,7 @@
   "category": "Geocoding",
   "fonte_original": "public-apis PR #10722",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20198,7 +20094,7 @@
   "category": "Science & Math",
   "fonte_original": "public-apis PR #10721",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20211,7 +20107,7 @@
   "category": "Science & Math",
   "fonte_original": "public-apis PR #10720",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20224,7 +20120,7 @@
   "category": "Finance",
   "fonte_original": "public-apis PR #10717",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20237,7 +20133,7 @@
   "category": "Email",
   "fonte_original": "public-apis PR #10715",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20250,7 +20146,7 @@
   "category": "Animals",
   "fonte_original": "public-apis PR #10711",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20263,7 +20159,7 @@
   "category": "Finance",
   "fonte_original": "public-apis PR #10710",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20276,7 +20172,7 @@
   "category": "Science & Math",
   "fonte_original": "public-apis PR #10703",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20289,7 +20185,7 @@
   "category": "Security",
   "fonte_original": "public-apis PR #10700",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20302,7 +20198,7 @@
   "category": "Health",
   "fonte_original": "public-apis PR #10698",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20315,7 +20211,7 @@
   "category": "Games & Comics",
   "fonte_original": "public-apis PR #10696",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20328,7 +20224,7 @@
   "category": "Government",
   "fonte_original": "public-apis PR #10692",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20341,7 +20237,7 @@
   "category": "Cryptocurrency",
   "fonte_original": "public-apis PR #10679",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20354,7 +20250,7 @@
   "category": "Jobs",
   "fonte_original": "public-apis PR #10673",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20367,7 +20263,7 @@
   "category": "Finance",
   "fonte_original": "public-apis PR #10670",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20380,7 +20276,7 @@
   "category": "Finance",
   "fonte_original": "public-apis PR #10665",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20393,7 +20289,7 @@
   "category": "Cryptocurrency",
   "fonte_original": "public-apis PR #10661",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20406,7 +20302,7 @@
   "category": "Test Data",
   "fonte_original": "public-apis PR #10660",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20419,7 +20315,7 @@
   "category": "Finance",
   "fonte_original": "public-apis PR #10659",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20432,7 +20328,7 @@
   "category": "Open Data",
   "fonte_original": "public-apis PR #10648",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20445,7 +20341,7 @@
   "category": "Cryptocurrency",
   "fonte_original": "public-apis PR #10647",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20458,7 +20354,7 @@
   "category": "Animals",
   "fonte_original": "public-apis PR #10646",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20471,7 +20367,7 @@
   "category": "Open Data",
   "fonte_original": "public-apis PR #10646",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20484,7 +20380,7 @@
   "category": "Geocoding",
   "fonte_original": "public-apis PR #10642",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20497,7 +20393,7 @@
   "category": "Cryptocurrency",
   "fonte_original": "public-apis PR #10637",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20510,7 +20406,7 @@
   "category": "Sports & Fitness",
   "fonte_original": "public-apis PR #10636",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20523,7 +20419,7 @@
   "category": "Government",
   "fonte_original": "public-apis PR #10631",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20536,7 +20432,7 @@
   "category": "Animals",
   "fonte_original": "public-apis PR #10629",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20549,7 +20445,7 @@
   "category": "Games & Comics",
   "fonte_original": "public-apis PR #10620",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20562,7 +20458,7 @@
   "category": "Sports & Fitness",
   "fonte_original": "public-apis PR #10618",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20575,7 +20471,7 @@
   "category": "Open Data",
   "fonte_original": "public-apis PR #10608",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20588,7 +20484,7 @@
   "category": "Science & Math",
   "fonte_original": "public-apis PR #10607",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20601,7 +20497,7 @@
   "category": "Science & Math",
   "fonte_original": "public-apis PR #10605",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20614,7 +20510,7 @@
   "category": "Text Analysis",
   "fonte_original": "public-apis PR #10604",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20627,7 +20523,7 @@
   "category": "Events",
   "fonte_original": "public-apis PR #10601",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20640,7 +20536,7 @@
   "category": "Jobs",
   "fonte_original": "public-apis PR #10599",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20653,7 +20549,7 @@
   "category": "Finance",
   "fonte_original": "public-apis PR #10598",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20666,7 +20562,7 @@
   "category": "Entertainment",
   "fonte_original": "public-apis PR #10591",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20679,7 +20575,7 @@
   "category": "Cryptocurrency",
   "fonte_original": "public-apis PR #10577",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20692,7 +20588,7 @@
   "category": "Transportation",
   "fonte_original": "public-apis PR #10572",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20705,7 +20601,7 @@
   "category": "Development",
   "fonte_original": "public-apis PR #10569",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20718,7 +20614,7 @@
   "category": "News",
   "fonte_original": "public-apis PR #10568",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20731,7 +20627,7 @@
   "category": "Email",
   "fonte_original": "public-apis PR #10560",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20744,7 +20640,7 @@
   "category": "Development",
   "fonte_original": "public-apis PR #10541",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20757,7 +20653,7 @@
   "category": "Development",
   "fonte_original": "public-apis PR #10534",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20770,7 +20666,7 @@
   "category": "Data Validation",
   "fonte_original": "public-apis PR #10532",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20783,7 +20679,7 @@
   "category": "Email",
   "fonte_original": "public-apis PR #10529",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20796,7 +20692,7 @@
   "category": "Open Data",
   "fonte_original": "public-apis PR #10526",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20809,7 +20705,7 @@
   "category": "Development",
   "fonte_original": "public-apis PR #10525",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20822,7 +20718,7 @@
   "category": "Text Analysis",
   "fonte_original": "public-apis PR #10523",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20835,7 +20731,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q748085",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20848,7 +20744,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q851413",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20861,7 +20757,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q856651",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20874,7 +20770,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q1256518",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20887,7 +20783,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q1633215",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20900,7 +20796,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q1742604",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20913,7 +20809,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q4667848",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20926,7 +20822,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q5071743",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20939,7 +20835,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q5121865",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20952,7 +20848,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q5509000",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20965,8 +20861,8 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q5639373",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
-  "falhas_seguidas": 0
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 1
  },
  {
   "name": "Institute for Social and Economic Change",
@@ -20978,7 +20874,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q6039639",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -20991,7 +20887,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q8070664",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -21004,7 +20900,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q29522510",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -21017,7 +20913,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q142690522",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -21030,7 +20926,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q142693512",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -21043,7 +20939,7 @@
   "category": "Open Data",
   "fonte_original": "Wikidata Q142774670",
   "adicionada_em": "2026-12-21",
-  "conferida_em": "2026-12-21",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  },
  {
@@ -22513,6 +22409,396 @@
   "fonte_original": "public-api-lists PR #1277",
   "adicionada_em": "2026-12-27",
   "conferida_em": "2026-12-27",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "WireRates",
+  "description": "Live international bank wire fees and specialist FX transfer quotes",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://wirerates.com/methodology/",
+  "category": "Currency Exchange",
+  "fonte_original": "public-apis PR #11088",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "PlayDailyNow",
+  "description": "Free daily browser puzzle, trivia, and cognitive benchmark games catalog",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://playdailynow.com/developers",
+  "category": "Games & Comics",
+  "fonte_original": "public-apis PR #11087",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "almanac",
+  "description": "Tides, lightning, beach water quality, air quality, buoys and storms by latitude and longitude",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://almanac.gshaw.ca",
+  "category": "Weather",
+  "fonte_original": "public-apis PR #11086",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "ExploitPulse (SentinelLedger)",
+  "description": "OSV.dev, CISA KEV and FIRST EPSS velocity JSON for 30 AI stack packages",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://shuteng8787-sudo.github.io/sentinelledger/d2/",
+  "category": "Security",
+  "fonte_original": "public-apis PR #11084",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "KG SERVICES Data",
+  "description": "UK and EU public tenders, clinical trials, planning, CQC care providers and food hygiene ratings",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://kg-services-data-api.apps.grok.bot",
+  "category": "Government",
+  "fonte_original": "public-apis PR #11080",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Agent Parts",
+  "description": "Find agent tools by interface and check MCP transport and authentication requirements",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://agentparts.dev/data/",
+  "category": "Development",
+  "fonte_original": "public-apis PR #11079",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "LanovaCrypto",
+  "description": "Token safety verdicts, rug-pull checks, and new-coin scan summaries",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://lanovacrypto.com/developers/",
+  "category": "Cryptocurrency",
+  "fonte_original": "public-apis PR #11078",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "RetailTicker",
+  "description": "New Zealand supermarket and pharmacy prices, weekly grocery basket index, and store coverage",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://retailticker.com/",
+  "category": "Shopping",
+  "fonte_original": "public-apis PR #11073",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Open Vinyl",
+  "description": "Free CC0 catalog of 8.1M vinyl pressings and 3.94M albums via barcode, ISRC, or search",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://openvinyl.dev",
+  "category": "Music",
+  "fonte_original": "public-apis PR #11070",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "DEEP Data",
+  "description": "Live weather, NHC storms, marine/tides, earthquakes, FX and Caribbean open data with citations",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://data.wearedeepworks.com/",
+  "category": "Weather",
+  "fonte_original": "public-apis PR #11063",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "SunsetToday",
+  "description": "Sunrise, sunset, twilight and golden-hour times by latitude/longitude",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://sunsettoday.co/sunset-sunrise-api/",
+  "category": "Weather",
+  "fonte_original": "public-apis PR #11062",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Waiting Times UK",
+  "description": "NHS England hospital referral-to-treatment waiting times (142 trusts, 23 specialties)",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://api.waitingtimesuk.co.uk/",
+  "category": "Health",
+  "fonte_original": "public-apis PR #11061",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Stroomscout",
+  "description": "Home battery prices, storage capacity and installation options in the Netherlands",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://stroomscout.nl/developers",
+  "category": "Shopping",
+  "fonte_original": "public-apis PR #11060",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Ovenindex",
+  "description": "Oven prices, specifications and spare parts in the Netherlands",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://ovenindex.nl/developers",
+  "category": "Shopping",
+  "fonte_original": "public-apis PR #11059",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Stofscout",
+  "description": "Prices, specifications and spare parts for robot and stick vacuums in the Netherlands",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://stofscout.nl/developers",
+  "category": "Shopping",
+  "fonte_original": "public-apis PR #11058",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Vinylscout",
+  "description": "Vinyl record prices and discounts across Dutch record shops",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://vinylscout.nl/developers",
+  "category": "Music",
+  "fonte_original": "public-apis PR #11057",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "What Can I Host",
+  "description": "Hardware requirements for self-hosted apps and server sizing for app stacks",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://whatcanihost.com/developers",
+  "category": "Development",
+  "fonte_original": "public-apis PR #11056",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "VPN Scouting",
+  "description": "VPN plan prices, subscription terms and privacy features by provider",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://vpnscouting.com/developers",
+  "category": "Security",
+  "fonte_original": "public-apis PR #11055",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Skip The Rest",
+  "description": "Find software for small teams and what it costs for your headcount, with the source of each price",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://skiptherest.com/api",
+  "category": "Business",
+  "fonte_original": "public-apis PR #11053",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "eGig",
+  "description": "Open jobs in India and remote, with pay, and freelance projects; also an MCP server",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://egig.in/developers",
+  "category": "Jobs",
+  "fonte_original": "public-apis PR #11052",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Zeisec",
+  "description": "Check a domain for email spoofing, security headers, lookalike domains and expiry dates",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://zeisec.com/developers/",
+  "category": "Security",
+  "fonte_original": "public-apis PR #11041",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "MTG Deck With",
+  "description": "Competitive Magic: The Gathering decks by card, format metagames and tournament decklists",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://mtg.deck-with.com/developers",
+  "category": "Games & Comics",
+  "fonte_original": "public-apis PR #11036",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "NextCurrency",
+  "description": "Stablecoin prices, supply by currency, exchange-rate tracking and card fees",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://nextcurrency.news/data-api",
+  "category": "Cryptocurrency",
+  "fonte_original": "public-apis PR #11035",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Indian Address Parser",
+  "description": "Parse free-text Indian addresses and validate PINs, districts, and states",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://indian-address-parser-api.vercel.app/docs",
+  "category": "Geocoding",
+  "fonte_original": "public-apis PR #11031",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "India NIC-2025",
+  "description": "Official MoSPI NIC-2025 (1,887 6-digit codes), NIC-2008, and 4-digit concordance crosswalk",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://india-nic-2025-api.vercel.app/docs",
+  "category": "Government",
+  "fonte_original": "public-apis PR #11029",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "India Census 2011 Demographics",
+  "description": "India 2011 Census Primary Census Abstract across 35 States/UTs and 640 Districts",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://india-census-2011-api.vercel.app/docs",
+  "category": "Government",
+  "fonte_original": "public-apis PR #11028",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "BestEOR",
+  "description": "2027 statutory employer payroll taxes across 60 countries and EOR pricing across 139 countries",
+  "auth": "No",
+  "https": "Yes",
+  "cors": "Yes",
+  "url": "https://besteor.co/openapi.json",
+  "category": "Business",
+  "fonte_original": "public-apis PR #11027",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Applied General Topology",
+  "description": "journal",
+  "auth": "Unknown",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://polipapers.upv.es/index.php/AGT/oai",
+  "category": "Open Data",
+  "fonte_original": "Wikidata Q15755768",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "University of Sargodha",
+  "description": "public university in Sargodha, Pakistan",
+  "auth": "Unknown",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://idp.uos.edu.pk/idp/shibboleth",
+  "category": "Open Data",
+  "fonte_original": "Wikidata Q7896271",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
+  "falhas_seguidas": 0
+ },
+ {
+  "name": "Infoscience",
+  "description": "repository of EPFL in Lausanne, Switzerland",
+  "auth": "Unknown",
+  "https": "Yes",
+  "cors": "Unknown",
+  "url": "https://infoscience.epfl.ch/server/oai/openaire4?verb=Identify",
+  "category": "Open Data",
+  "fonte_original": "Wikidata Q131716744",
+  "adicionada_em": "2026-12-28",
+  "conferida_em": "2026-12-28",
   "falhas_seguidas": 0
  }
 ]
