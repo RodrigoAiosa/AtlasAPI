@@ -1,4 +1,67 @@
 {
+ "visaphotos.fly.dev/api-docs": {
+  "url": "https://visaphotos.fly.dev/api-docs/",
+  "nome": "VisaPhotos",
+  "fonte": "public-api-lists PR #1121",
+  "status_http": "",
+  "motivo": "SSLError",
+  "recusada_em": "2026-12-29",
+  "vezes": 1
+ },
+ "openrefine.snaccooperative.org": {
+  "url": "https://openrefine.snaccooperative.org/",
+  "nome": "SNAC",
+  "fonte": "Wikidata Q29861311",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2026-12-29",
+  "vezes": 2
+ },
+ "openhistoricalmap.org": {
+  "url": "https://www.openhistoricalmap.org/",
+  "nome": "OpenHistoricalMap",
+  "fonte": "Wikidata Q25384440",
+  "status_http": 403,
+  "motivo": "acesso negado (pode ser bloqueio de robôs)",
+  "recusada_em": "2026-12-29",
+  "vezes": 5
+ },
+ "listennotes.com/en/api": {
+  "url": "https://www.listennotes.com/en/api/",
+  "nome": "Listen Notes",
+  "fonte": "Wikidata Q104418762",
+  "status_http": 403,
+  "motivo": "acesso negado (pode ser bloqueio de robôs)",
+  "recusada_em": "2026-12-29",
+  "vezes": 5
+ },
+ "idp.unesc.net/idp/shibboleth": {
+  "url": "https://idp.unesc.net/idp/shibboleth",
+  "nome": "Universidade do Extremo Sul Catarinense",
+  "fonte": "Wikidata Q2495752",
+  "status_http": 403,
+  "motivo": "acesso negado (pode ser bloqueio de robôs)",
+  "recusada_em": "2026-12-29",
+  "vezes": 5
+ },
+ "commons-query.wikimedia.org/sparql": {
+  "url": "https://commons-query.wikimedia.org/sparql",
+  "nome": "Wikimedia Commons Query Service",
+  "fonte": "Wikidata Q107997224",
+  "status_http": 429,
+  "motivo": "limite de acessos",
+  "recusada_em": "2026-12-29",
+  "vezes": 5
+ },
+ "arbitron.finance/data": {
+  "url": "https://arbitron.finance/data",
+  "nome": "Arbitron Finance",
+  "fonte": "public-apis PR #11146",
+  "status_http": 403,
+  "motivo": "acesso negado (pode ser bloqueio de robôs)",
+  "recusada_em": "2026-12-29",
+  "vezes": 1
+ },
  "zoo-animal-api.herokuapp.com": {
   "url": "https://zoo-animal-api.herokuapp.com/",
   "nome": "Zoo Animals",
@@ -10682,48 +10745,12 @@
   "recusada_em": "2026-12-14",
   "vezes": 11
  },
- "openhistoricalmap.org": {
-  "url": "https://www.openhistoricalmap.org/",
-  "nome": "OpenHistoricalMap",
-  "fonte": "Wikidata Q25384440",
-  "status_http": "403",
-  "motivo": "acesso negado (pode ser bloqueio de robôs)",
-  "recusada_em": "2026-12-13",
-  "vezes": 4
- },
- "listennotes.com/en/api": {
-  "url": "https://www.listennotes.com/en/api/",
-  "nome": "Listen Notes",
-  "fonte": "Wikidata Q104418762",
-  "status_http": "403",
-  "motivo": "acesso negado (pode ser bloqueio de robôs)",
-  "recusada_em": "2026-12-13",
-  "vezes": 4
- },
  "idp.ustc.edu.cn/idp/shibboleth": {
   "url": "https://idp.ustc.edu.cn/idp/shibboleth",
   "nome": "University of Science and Technology of China",
   "fonte": "Wikidata Q1074103",
   "status_http": "",
   "motivo": "ReadTimeout",
-  "recusada_em": "2026-12-13",
-  "vezes": 4
- },
- "idp.unesc.net/idp/shibboleth": {
-  "url": "https://idp.unesc.net/idp/shibboleth",
-  "nome": "Universidade do Extremo Sul Catarinense",
-  "fonte": "Wikidata Q2495752",
-  "status_http": "403",
-  "motivo": "acesso negado (pode ser bloqueio de robôs)",
-  "recusada_em": "2026-12-13",
-  "vezes": 4
- },
- "commons-query.wikimedia.org/sparql": {
-  "url": "https://commons-query.wikimedia.org/sparql",
-  "nome": "Wikimedia Commons Query Service",
-  "fonte": "Wikidata Q107997224",
-  "status_http": "429",
-  "motivo": "limite de acessos",
   "recusada_em": "2026-12-13",
   "vezes": 4
  },
@@ -10796,15 +10823,6 @@
   "fonte": "Wikidata Q1262612",
   "status_http": "",
   "motivo": "ConnectionError",
-  "recusada_em": "2026-12-10",
-  "vezes": 1
- },
- "openrefine.snaccooperative.org": {
-  "url": "https://openrefine.snaccooperative.org/",
-  "nome": "SNAC",
-  "fonte": "Wikidata Q29861311",
-  "status_http": "",
-  "motivo": "ConnectTimeout",
   "recusada_em": "2026-12-10",
   "vezes": 1
  },

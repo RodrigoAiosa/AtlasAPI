@@ -2137,3 +2137,34 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,300,recusada_status_300,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
 2026-12-28 05:43:25,20261228-054325-feeb,candidata,várias,,,,,422,recusada_status_422,1 APIs (a página não respondeu 200); lista completa em dados/robo_recusadas.json
 2026-12-28 05:43:25,20261228-054325-feeb,fim,,,,,,,concluida,30 APIs adicionadas (HTTP 200); 1167 recusadas; 12 em espera; 0 adiadas; 8 removidas na reconferência; total do robô: 1754
+2026-12-29 05:43:22,20261229-054322-ce64,inicio,,,,,,,catalogo_carregado,8305 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-29 05:43:22,20261229-054322-ce64,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,216 APIs na fonte; 135 sem chave; 22 ainda fora do catálogo
+2026-12-29 05:43:22,20261229-054322-ce64,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,210 APIs na fonte; 134 sem chave; 7 ainda fora do catálogo
+2026-12-29 05:43:22,20261229-054322-ce64,fonte,public-apis-dev/public-apis,,,,,,lida,2529 APIs na fonte; 971 sem chave; 0 ainda fora do catálogo
+2026-12-29 05:43:22,20261229-054322-ce64,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 10 ainda fora do catálogo
+2026-12-29 05:43:22,20261229-054322-ce64,fonte,Wikidata (endereços de API),,,,,,lida,106107 APIs na fonte; 106107 sem chave ou sem autenticação informada; 1166 ainda fora do catálogo
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,várias,,,,,,em_espera,1179 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
+2026-12-29 05:43:22,20261229-054322-ce64,reconferencia,várias,,,,,200,mantidas,25 APIs continuam respondendo 200
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11152,PubBias,https://pubbias.com/methodology,Health,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11150,Reading Marker,https://readingmarker.com/developers,Books,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11148,BBX DEX,https://dex.bbx.com/api-docs,Cryptocurrency,No,200,adicionada,redireciona para https://dex.bbx.com/api-docs/
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11140,Remote Jobs Aggregator,https://fireflyai.xyz/guides/remote-jobs-api.html,Jobs,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11139,AskANumber,https://askanumber.com/developers,Science & Math,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11138,Beamfar Website Check,https://beamfar.com/docs/api#without-a-key,Development,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11133,RWA LP,https://rwalp.app/docs,Cryptocurrency,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11130,BulkSearch,https://bulksearch.domains/docs,Development,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11121,IRB Risk Weight Calculator,https://rwacalculator.io/risk-weight-api,Finance,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11113,SVAMI Agentic ID,https://mytour.travel/aid,Open Data,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11111,OpenPageScore,https://openpagescore.com/api,Development,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11109,E-Invoice Gate,https://einvoice-gate.quynguyenbac.workers.dev/docs,Business,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11108,PredSpread (Diaphano Data),https://diaphano.us/markets/,Finance,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11104,uragent,https://uragent.org/data/,Machine Learning,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11102,GPX Toys,https://gpx.toys/gpx-api,Sports & Fitness,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11099,Ryujin Labs Startup Credits,https://www.ryujinlabs.org/founder-perks/openapi.json,Business,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11097,TicketMotion,https://www.ticketmotion.com/llms.txt,Events,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-apis PR #11090,StatedPrice,https://statedprice.com/for-agents#rest-api,Open Data,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,public-api-lists PR #1297,GlobalCostCalc,https://globalcostcalc.com/api-docs/,Finance,No,200,adicionada,
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,várias,,,,,403,recusada_status_403,4 APIs (acesso negado (pode ser bloqueio de robôs)); lista completa em dados/robo_recusadas.json
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,várias,,,,,,recusada_sem_resposta,2 APIs (o site não respondeu); lista completa em dados/robo_recusadas.json
+2026-12-29 05:43:22,20261229-054322-ce64,candidata,várias,,,,,429,recusada_status_429,1 APIs (limite de acessos); lista completa em dados/robo_recusadas.json
+2026-12-29 05:43:22,20261229-054322-ce64,fim,,,,,,,concluida,19 APIs adicionadas (HTTP 200); 7 recusadas; 1179 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1773
