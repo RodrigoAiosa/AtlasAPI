@@ -2168,3 +2168,46 @@ data_hora_brasilia,execucao,etapa,fonte,nome,url,categoria,autenticacao,status_h
 2026-12-29 05:43:22,20261229-054322-ce64,candidata,várias,,,,,,recusada_sem_resposta,2 APIs (o site não respondeu); lista completa em dados/robo_recusadas.json
 2026-12-29 05:43:22,20261229-054322-ce64,candidata,várias,,,,,429,recusada_status_429,1 APIs (limite de acessos); lista completa em dados/robo_recusadas.json
 2026-12-29 05:43:22,20261229-054322-ce64,fim,,,,,,,concluida,19 APIs adicionadas (HTTP 200); 7 recusadas; 1179 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1773
+2026-12-30 05:43:45,20261230-054345-9152,inicio,,,,,,,catalogo_carregado,8346 APIs no catálogo; fontes fora do ar: nenhuma
+2026-12-30 05:43:45,20261230-054345-9152,fonte,Propostas abertas em public-apis/public-apis,,,,,,lida,202 APIs na fonte; 124 sem chave; 31 ainda fora do catálogo
+2026-12-30 05:43:45,20261230-054345-9152,fonte,Propostas abertas em public-api-lists/public-api-lists,,,,,,lida,210 APIs na fonte; 137 sem chave; 10 ainda fora do catálogo
+2026-12-30 05:43:45,20261230-054345-9152,fonte,public-apis-dev/public-apis,,,,,,lida,2566 APIs na fonte; 989 sem chave; 0 ainda fora do catálogo
+2026-12-30 05:43:45,20261230-054345-9152,fonte,toddmotto/public-apis,,,,,,lida,1420 APIs na fonte; 669 sem chave; 10 ainda fora do catálogo
+2026-12-30 05:43:45,20261230-054345-9152,fonte,Wikidata (endereços de API),,,,,,lida,106108 APIs na fonte; 106108 sem chave ou sem autenticação informada; 1167 ainda fora do catálogo
+2026-12-30 05:43:45,20261230-054345-9152,candidata,várias,,,,,,em_espera,1184 APIs recusadas há menos de 7 dias; voltam a ser testadas depois desse prazo
+2026-12-30 05:43:45,20261230-054345-9152,reconferencia,várias,,,,,200,mantidas,13 APIs continuam respondendo 200
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11242,IPO Kundli,https://ipokundli.com/ipo-gmp-api,Finance,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11239,Sarvo Local,https://sarvo.ai/developers/,Business,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11235,Tidy Byte Tools,https://api.tidybytetools.com,Development,No,200,adicionada,redireciona para https://api.tidybytetools.com/
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11228,US Homeschool Laws,https://year-bound.github.io/homeschool-laws/,Government,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11227,LudoDB,https://www.ludodb.com/api,Games & Comics,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11223,TrackDealSignal Benchmarks,https://www.trackdealsignal.com/api/public/benchmarks,Business,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11220,JayuRyoushi,https://jayuryoushi.pro/trading-data-api,Finance,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11219,Does It Take Bitcoin?,https://data.bitcoinionaire.com/api.html,Shopping,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11218,Prefectures Tea,https://www.prefecturestea.com/api-docs,Food & Drink,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11214,Planindex,https://www.planindex.de/api/,Environment,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11213,R36S Game List,https://r36sgamelist.com/api-docs,Games & Comics,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11211,LinkOpen,https://linkopen.app/integrations/api,URL Shorteners,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11210,startx402,https://startx402.com/#open-data,Cryptocurrency,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11207,OpenSI Health,https://opensi.health/docs/api,Development,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11206,Jikan-Edge,https://jikan.lucashdo.com,Anime,No,200,adicionada,redireciona para https://jikan.lucashdo.com/
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11200,Chessigma,https://www.chessigma.com/developers,Games & Comics,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11199,FreshRemoteRoles,https://freshremoteroles.com/developers/api,Jobs,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11193,ChessHelper,https://chesshelper.ai/developers,Games & Comics,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11191,Insiders Trades,https://insiders-trades.com/docs/,Finance,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11183,Newsworthy,https://newsworthy-indol.vercel.app/llms.txt,News,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11182,VantaPrism,https://docs.vantaprism.io/free-osint-api/overview,Security,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11178,Gameprijs,https://gameprijs.nl/developers,Games & Comics,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11176,AI Play Chart,https://www.aiplaychart.com/api/,Games & Comics,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11173,Gavroux,https://gavroux.com/openapi.json,Security,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11165,RankInPublic,https://rankinpublic.xyz/agents,Business,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11161,UTXO Metrics,https://utxometrics.com/docs,Cryptocurrency,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-apis PR #11160,AlgoSys,https://algosys.ai/api/,Cryptocurrency,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-api-lists PR #1315,CS2Odds,https://cs2odds.com/api,Sports & Fitness,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-api-lists PR #1314,Piratage,https://www.piratage.fr/en/data,Government,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-api-lists PR #1310,CBAM Cost,https://customs-invoice.com/docs/api/cbam,Environment,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,public-api-lists PR #1309,Lister,https://www.lister.ai/api/v1,Open Data,No,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,Wikidata Q136346193,Markhöjdmodell Nedladdning,https://api.lantmateriet.se/stac-hojd/v1/,Open Data,Unknown,200,adicionada,
+2026-12-30 05:43:45,20261230-054345-9152,candidata,várias,,,,,403,recusada_status_403,1 APIs (acesso negado (pode ser bloqueio de robôs)); lista completa em dados/robo_recusadas.json
+2026-12-30 05:43:45,20261230-054345-9152,candidata,várias,,,,,,recusada_sem_resposta,1 APIs (o site não respondeu); lista completa em dados/robo_recusadas.json
+2026-12-30 05:43:45,20261230-054345-9152,fim,,,,,,,concluida,32 APIs adicionadas (HTTP 200); 2 recusadas; 1184 em espera; 0 adiadas; 0 removidas na reconferência; total do robô: 1805

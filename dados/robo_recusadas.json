@@ -1,4 +1,22 @@
 {
+ "wickwhale.com/developers": {
+  "url": "https://wickwhale.com/developers",
+  "nome": "WickWhale",
+  "fonte": "public-apis PR #11172",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2026-12-30",
+  "vezes": 1
+ },
+ "apexhierarchy.com/agents.md": {
+  "url": "https://apexhierarchy.com/agents.md",
+  "nome": "ApexHierarchy",
+  "fonte": "public-apis PR #11175",
+  "status_http": 403,
+  "motivo": "acesso negado (pode ser bloqueio de robôs)",
+  "recusada_em": "2026-12-30",
+  "vezes": 1
+ },
  "visaphotos.fly.dev/api-docs": {
   "url": "https://visaphotos.fly.dev/api-docs/",
   "nome": "VisaPhotos",
