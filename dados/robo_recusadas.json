@@ -1,4 +1,31 @@
 {
+ "optimalbeam.com/developers": {
+  "url": "https://optimalbeam.com/developers",
+  "nome": "Optimal Beam",
+  "fonte": "public-apis PR #11283",
+  "status_http": 403,
+  "motivo": "acesso negado (pode ser bloqueio de robôs)",
+  "recusada_em": "2026-12-31",
+  "vezes": 1
+ },
+ "indike.org/pramana/api": {
+  "url": "https://indike.org/pramana/api/",
+  "nome": "Pramāṇa",
+  "fonte": "Wikidata Q143391827",
+  "status_http": 404,
+  "motivo": "página não existe",
+  "recusada_em": "2026-12-31",
+  "vezes": 1
+ },
+ "aitraining.jobs/developers": {
+  "url": "https://aitraining.jobs/developers",
+  "nome": "AITraining.jobs",
+  "fonte": "public-apis PR #11293",
+  "status_http": 429,
+  "motivo": "limite de acessos",
+  "recusada_em": "2026-12-31",
+  "vezes": 1
+ },
  "wickwhale.com/developers": {
   "url": "https://wickwhale.com/developers",
   "nome": "WickWhale",
