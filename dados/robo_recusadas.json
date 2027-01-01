@@ -1,4 +1,247 @@
 {
+ "status.bckspc.de": {
+  "url": "https://status.bckspc.de/",
+  "nome": "backspace",
+  "fonte": "Wikidata Q131451039",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "sso.hochschule-rhein-waal.de/idp/shibboleth": {
+  "url": "https://sso.hochschule-rhein-waal.de/idp/shibboleth",
+  "nome": "Rhine-Waal University of Applied Sciences",
+  "fonte": "Wikidata Q1622138",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "sso.dshs-koeln.de/idp/shibboleth": {
+  "url": "https://sso.dshs-koeln.de/idp/shibboleth",
+  "nome": "German Sport University Cologne",
+  "fonte": "Wikidata Q315229",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "sso.cnes.fr": {
+  "url": "https://sso.cnes.fr",
+  "nome": "CNES",
+  "fonte": "Wikidata Q48756",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "sru.k10plus.de/opac-de-1": {
+  "url": "http://sru.k10plus.de/opac-de-1",
+  "nome": "Berlin State Library",
+  "fonte": "Wikidata Q170109",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "ratsinfo-online.net/landkreis-mol-bi/oparl/1.0/system.asp": {
+  "url": "https://ratsinfo-online.net/landkreis-mol-bi/oparl/1.0/system.asp",
+  "nome": "District Parliament Information System of the Märkisch-Oderland County",
+  "fonte": "Wikidata Q108408535",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 2
+ },
+ "opendata.mmdecin.cz/api/3/action/package_list": {
+  "url": "https://opendata.mmdecin.cz/api/3/action/package_list",
+  "nome": "Open data portal of the City of Zurich",
+  "fonte": "Wikidata Q96948812",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 2
+ },
+ "open.nrw/api/3/action/package_list": {
+  "url": "https://open.nrw/api/3/action/package_list",
+  "nome": "open.nrw",
+  "fonte": "Wikidata Q63432733",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "offenedaten.aachen.de/api/3/action/package_list": {
+  "url": "https://offenedaten.aachen.de/api/3/action/package_list",
+  "nome": "Aachen open data",
+  "fonte": "Wikidata Q97145394",
+  "status_http": "",
+  "motivo": "ReadTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "kenom.de/oai": {
+  "url": "https://www.kenom.de/oai/",
+  "nome": "KENOM",
+  "fonte": "Wikidata Q21040628",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "idp2.univ-paris8.fr/idp/shibboleth": {
+  "url": "https://idp2.univ-paris8.fr/idp/shibboleth",
+  "nome": "Paris 8 University",
+  "fonte": "Wikidata Q1194988",
+  "status_http": "",
+  "motivo": "ConnectionError",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "idp2.ensai.fr/idp/shibboleth": {
+  "url": "https://idp2.ensai.fr/idp/shibboleth",
+  "nome": "École nationale de la statistique et de l'analyse de l'information",
+  "fonte": "Wikidata Q3578127",
+  "status_http": "",
+  "motivo": "ReadTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "idp.uni-flensburg.de/idp/shibboleth": {
+  "url": "https://idp.uni-flensburg.de/idp/shibboleth",
+  "nome": "University of Flensburg",
+  "fonte": "Wikidata Q506436",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "idp.rz.uni-augsburg.de/simplesaml/saml2/idp/metadata.php": {
+  "url": "https://idp.rz.uni-augsburg.de/simplesaml/saml2/idp/metadata.php",
+  "nome": "University of Augsburg",
+  "fonte": "Wikidata Q616905",
+  "status_http": 426,
+  "motivo": "a página não respondeu 200",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "idp.oszk.hu/saml/saml2/idp/metadata.php": {
+  "url": "https://idp.oszk.hu/saml/saml2/idp/metadata.php",
+  "nome": "National Széchényi Library",
+  "fonte": "Wikidata Q1063819",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 2
+ },
+ "idp.lmc.ac.uk/idp/shibboleth": {
+  "url": "https://idp.lmc.ac.uk/idp/shibboleth",
+  "nome": "Lancaster and Morecambe College",
+  "fonte": "Wikidata Q16995868",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 2
+ },
+ "idp.jit.edu.cn/idp/shibboleth": {
+  "url": "https://idp.jit.edu.cn/idp/shibboleth",
+  "nome": "Jinling Institute of Technology",
+  "fonte": "Wikidata Q17040482",
+  "status_http": "",
+  "motivo": "ReadTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "idp.hfut.edu.cn/idp/shibboleth": {
+  "url": "https://idp.hfut.edu.cn/idp/shibboleth",
+  "nome": "Hefei University of Technology",
+  "fonte": "Wikidata Q5698213",
+  "status_http": "",
+  "motivo": "ReadTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "idp.ehesp.fr/idp/shibboleth": {
+  "url": "https://idp.ehesp.fr/idp/shibboleth",
+  "nome": "École des hautes études en santé publique",
+  "fonte": "Wikidata Q1587855",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "federation.ac-strasbourg.fr/idp/shibboleth": {
+  "url": "https://federation.ac-strasbourg.fr/idp/shibboleth",
+  "nome": "rectorat d'académie de Strasbourg",
+  "fonte": "Wikidata Q87763186",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 2
+ },
+ "caneid.miami.edu/idp/shibboleth": {
+  "url": "https://caneid.miami.edu/idp/shibboleth",
+  "nome": "University of Miami",
+  "fonte": "Wikidata Q738258",
+  "status_http": 403,
+  "motivo": "acesso negado (pode ser bloqueio de robôs)",
+  "recusada_em": "2027-01-01",
+  "vezes": 2
+ },
+ "calaix.gencat.cat/oai/request": {
+  "url": "http://calaix.gencat.cat/oai/request",
+  "nome": "Calaix",
+  "fonte": "Wikidata Q84496594",
+  "status_http": "",
+  "motivo": "SSLError",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "app.leacrm.com/api/mcp": {
+  "url": "https://app.leacrm.com/api/mcp",
+  "nome": "Lea CRM",
+  "fonte": "Wikidata Q140288269",
+  "status_http": 401,
+  "motivo": "pede autenticação",
+  "recusada_em": "2027-01-01",
+  "vezes": 3
+ },
+ "api.memobase.ch": {
+  "url": "https://api.memobase.ch/",
+  "nome": "Memobase",
+  "fonte": "Wikidata Q96192978",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "api.mangabaka.org/mcp": {
+  "url": "https://api.mangabaka.org/mcp",
+  "nome": "MangaBaka",
+  "fonte": "Wikidata Q138783822",
+  "status_http": 405,
+  "motivo": "método não aceito",
+  "recusada_em": "2027-01-01",
+  "vezes": 2
+ },
+ "api.giggy.ai/v1": {
+  "url": "https://api.giggy.ai/v1",
+  "nome": "Giggy",
+  "fonte": "Wikidata Q142115622",
+  "status_http": 404,
+  "motivo": "página não existe",
+  "recusada_em": "2027-01-01",
+  "vezes": 1
+ },
+ "amphibiaweb.org/amphib_names.json": {
+  "url": "https://amphibiaweb.org/amphib_names.json",
+  "nome": "AmphibiaWeb",
+  "fonte": "Wikidata Q47263042",
+  "status_http": "",
+  "motivo": "ConnectTimeout",
+  "recusada_em": "2027-01-01",
+  "vezes": 2
+ },
  "optimalbeam.com/developers": {
   "url": "https://optimalbeam.com/developers",
   "nome": "Optimal Beam",
@@ -10626,105 +10869,6 @@
   "status_http": 403,
   "motivo": "acesso negado (pode ser bloqueio de robôs)",
   "recusada_em": "2026-12-26",
-  "vezes": 1
- },
- "wetzipedia.ch/w/rest.php": {
-  "url": "https://www.wetzipedia.ch/w/rest.php",
-  "nome": "Wetzipedia",
-  "fonte": "Wikidata Q96473741",
-  "status_http": "",
-  "motivo": "ReadTimeout",
-  "recusada_em": "2026-12-25",
-  "vezes": 1
- },
- "ratsinfo-online.net/landkreis-mol-bi/oparl/1.0/system.asp": {
-  "url": "https://ratsinfo-online.net/landkreis-mol-bi/oparl/1.0/system.asp",
-  "nome": "District Parliament Information System of the Märkisch-Oderland County",
-  "fonte": "Wikidata Q108408535",
-  "status_http": "",
-  "motivo": "ConnectTimeout",
-  "recusada_em": "2026-12-25",
-  "vezes": 1
- },
- "opendata.mmdecin.cz/api/3/action/package_list": {
-  "url": "https://opendata.mmdecin.cz/api/3/action/package_list",
-  "nome": "Open data portal of the City of Zurich",
-  "fonte": "Wikidata Q96948812",
-  "status_http": "",
-  "motivo": "ConnectTimeout",
-  "recusada_em": "2026-12-25",
-  "vezes": 1
- },
- "idp.oszk.hu/saml/saml2/idp/metadata.php": {
-  "url": "https://idp.oszk.hu/saml/saml2/idp/metadata.php",
-  "nome": "National Széchényi Library",
-  "fonte": "Wikidata Q1063819",
-  "status_http": "",
-  "motivo": "ConnectTimeout",
-  "recusada_em": "2026-12-25",
-  "vezes": 1
- },
- "idp.lmc.ac.uk/idp/shibboleth": {
-  "url": "https://idp.lmc.ac.uk/idp/shibboleth",
-  "nome": "Lancaster and Morecambe College",
-  "fonte": "Wikidata Q16995868",
-  "status_http": "",
-  "motivo": "ConnectTimeout",
-  "recusada_em": "2026-12-25",
-  "vezes": 1
- },
- "federation.ac-strasbourg.fr/idp/shibboleth": {
-  "url": "https://federation.ac-strasbourg.fr/idp/shibboleth",
-  "nome": "rectorat d'académie de Strasbourg",
-  "fonte": "Wikidata Q87763186",
-  "status_http": "",
-  "motivo": "ConnectTimeout",
-  "recusada_em": "2026-12-25",
-  "vezes": 1
- },
- "chamapedia.ch/w/rest.php": {
-  "url": "https://www.chamapedia.ch/w/rest.php",
-  "nome": "Chamapedia",
-  "fonte": "Wikidata Q96473909",
-  "status_http": "",
-  "motivo": "ReadTimeout",
-  "recusada_em": "2026-12-25",
-  "vezes": 1
- },
- "caneid.miami.edu/idp/shibboleth": {
-  "url": "https://caneid.miami.edu/idp/shibboleth",
-  "nome": "University of Miami",
-  "fonte": "Wikidata Q738258",
-  "status_http": 403,
-  "motivo": "acesso negado (pode ser bloqueio de robôs)",
-  "recusada_em": "2026-12-25",
-  "vezes": 1
- },
- "app.leacrm.com/api/mcp": {
-  "url": "https://app.leacrm.com/api/mcp",
-  "nome": "Lea CRM",
-  "fonte": "Wikidata Q140288269",
-  "status_http": 401,
-  "motivo": "pede autenticação",
-  "recusada_em": "2026-12-25",
-  "vezes": 2
- },
- "api.mangabaka.org/mcp": {
-  "url": "https://api.mangabaka.org/mcp",
-  "nome": "MangaBaka",
-  "fonte": "Wikidata Q138783822",
-  "status_http": 405,
-  "motivo": "método não aceito",
-  "recusada_em": "2026-12-25",
-  "vezes": 1
- },
- "amphibiaweb.org/amphib_names.json": {
-  "url": "https://amphibiaweb.org/amphib_names.json",
-  "nome": "AmphibiaWeb",
-  "fonte": "Wikidata Q47263042",
-  "status_http": "",
-  "motivo": "ConnectTimeout",
-  "recusada_em": "2026-12-25",
   "vezes": 1
  },
  "api.twitter.com/2/users": {
